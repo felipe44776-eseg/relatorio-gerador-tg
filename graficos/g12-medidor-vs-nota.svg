@@ -1,0 +1,476 @@
+<svg role="img" aria-label="Dispersão: medidor interno contra a nota do juiz, 33 avaliações" xmlns:xlink="http://www.w3.org/1999/xlink" width="411.384961pt" height="277.166055pt" viewBox="0 0 411.384961 277.166055" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T21:37:14.330321</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 277.166055 
+L 411.384961 277.166055 
+L 411.384961 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.484961 243.696328 
+L 404.184961 243.696328 
+L 404.184961 21.936328 
+L 41.484961 21.936328 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="86.147347" y="254.476602" transform="rotate(-0 86.147347 254.476602)">60</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="161.0711" y="254.476602" transform="rotate(-0 161.0711 254.476602)">70</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="235.994853" y="254.476602" transform="rotate(-0 235.994853 254.476602)">80</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="310.918607" y="254.476602" transform="rotate(-0 310.918607 254.476602)">90</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="385.84236" y="254.476602" transform="rotate(-0 385.84236 254.476602)">100</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="222.834961" y="267.861367" transform="rotate(-0 222.834961 267.861367)">medidor interno do gerador (0 a 100)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 41.484961 230.956991 
+L 404.184961 230.956991 
+" clip-path="url(#p7ede6cc84d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="mb97afd2391" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb97afd2391" x="41.484961" y="230.956991" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="234.597128" transform="rotate(-0 34.484961 234.597128)">3,5</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 41.484961 198.042459 
+L 404.184961 198.042459 
+" clip-path="url(#p7ede6cc84d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mb97afd2391" x="41.484961" y="198.042459" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="201.682596" transform="rotate(-0 34.484961 201.682596)">4</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 41.484961 165.127927 
+L 404.184961 165.127927 
+" clip-path="url(#p7ede6cc84d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mb97afd2391" x="41.484961" y="165.127927" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="168.768063" transform="rotate(-0 34.484961 168.768063)">4,5</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 41.484961 132.213394 
+L 404.184961 132.213394 
+" clip-path="url(#p7ede6cc84d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mb97afd2391" x="41.484961" y="132.213394" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="135.853531" transform="rotate(-0 34.484961 135.853531)">5</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 41.484961 99.298862 
+L 404.184961 99.298862 
+" clip-path="url(#p7ede6cc84d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mb97afd2391" x="41.484961" y="99.298862" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="102.938999" transform="rotate(-0 34.484961 102.938999)">5,5</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <path d="M 41.484961 66.38433 
+L 404.184961 66.38433 
+" clip-path="url(#p7ede6cc84d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mb97afd2391" x="41.484961" y="66.38433" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="70.024467" transform="rotate(-0 34.484961 70.024467)">6</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_18">
+      <path d="M 41.484961 33.469798 
+L 404.184961 33.469798 
+" clip-path="url(#p7ede6cc84d)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mb97afd2391" x="41.484961" y="33.469798" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="37.109935" transform="rotate(-0 34.484961 37.109935)">6,5</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="14.480273" y="132.816328" transform="rotate(-90 14.480273 132.816328)">nota do juiz (0 a 10)</text>
+    </g>
+   </g>
+   <g id="tt0" class="marca"><title>#8 (v1 de #8): medidor 98, nota 4,5</title>
+    <defs>
+     <path id="m2bfa642ec5" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="371.326241" y="160.944213" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt1" class="marca"><title>#26 (light de #8): medidor 98, nota 4,5</title>
+    <defs>
+     <path id="m27f51fe174" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m27f51fe174" x="371.89038" y="168.022223" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt2" class="marca"><title>#49 (final de #8): medidor 96, nota 4,5</title>
+    <defs>
+     <path id="md894350143" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="355.124244" y="161.193419" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt3" class="marca"><title>#10 (v1 de #10): medidor 96, nota 4,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="354.01949" y="194.659072" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt4" class="marca"><title>#27 (light de #10): medidor 96, nota 4,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m27f51fe174" x="356.985737" y="198.380189" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt5" class="marca"><title>#41 (final de #10): medidor 98, nota 4,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="370.119732" y="200.376224" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt6" class="marca"><title>#11 (v1 de #11): medidor 100, nota 5,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="384.924056" y="132.791887" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt7" class="marca"><title>#28 (light de #11): medidor 100, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m27f51fe174" x="385.859399" y="98.735393" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt8" class="marca"><title>#42 (final de #11): medidor 100, nota 6,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="387.698597" y="63.301824" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt9" class="marca"><title>#12 (v1 de #12): medidor 98, nota 4,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="371.315316" y="159.97788" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt10" class="marca"><title>#29 (light de #12): medidor 96, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m27f51fe174" x="354.806352" y="102.87773" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt11" class="marca"><title>#43 (final de #12): medidor 98, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="371.279204" y="104.102362" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt12" class="marca"><title>#13 (v1 de #13): medidor 98, nota 3,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="369.118181" y="230.800172" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt13" class="marca"><title>#30 (light de #13): medidor 98, nota 4,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m27f51fe174" x="370.731011" y="193.648577" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt14" class="marca"><title>#44 (final de #13): medidor 98, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="371.341715" y="99.150166" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt15" class="marca"><title>#14 (v1 de #14): medidor 98, nota 3,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="370.845897" y="233.616328" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt16" class="marca"><title>#45 (final de #14): medidor 97, nota 4,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="361.536323" y="201.28228" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt17" class="marca"><title>#15 (v1 de #15): medidor 95, nota 4,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="349.099872" y="201.195864" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt18" class="marca"><title>#46 (final de #15): medidor 97, nota 4,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="362.876493" y="170.35492" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt19" class="marca"><title>#16 (v1 de #16): medidor 98, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="372.09403" y="102.938303" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt20" class="marca"><title>#47 (final de #16): medidor 99, nota 6,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="377.479368" y="62.378424" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt21" class="marca"><title>#17 (v1 de #17): medidor 97, nota 4,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="363.401912" y="161.471515" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt22" class="marca"><title>#48 (final de #17): medidor 98, nota 6,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="371.381016" y="63.837841" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt23" class="marca"><title>#18 (v1 de #18): medidor 100, nota 4,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="384.312026" y="164.694573" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt24" class="marca"><title>#50 (final de #18): medidor 100, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="385.871477" y="95.387674" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt25" class="marca"><title>#19 (v1 de #19): medidor 95, nota 4,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="347.860753" y="164.093788" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt26" class="marca"><title>#52 (final de #19): medidor 98, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="369.206483" y="100.482397" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt27" class="marca"><title>#21 (v1 de #21): medidor 97, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="362.702295" y="102.983186" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt28" class="marca"><title>#51 (final de #21): medidor 99, nota 6,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="379.535047" y="67.654081" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt29" class="marca"><title>#22 (v1 de #22): medidor 56, nota 6,0</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="57.971325" y="65.436479" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt30" class="marca"><title>#53 (final de #22): medidor 58, nota 6,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="71.556156" y="32.016328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt31" class="marca"><title>#23 (v1 de #23): medidor 99, nota 4,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#m2bfa642ec5" x="379.011001" y="168.806054" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt32" class="marca"><title>#54 (final de #23): medidor 99, nota 5,5</title>
+    <g clip-path="url(#p7ede6cc84d)">
+     <use xlink:href="#md894350143" x="378.126388" y="102.041944" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.484961 243.696328 
+L 41.484961 21.936328 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 41.484961 243.696328 
+L 404.184961 243.696328 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="41.484961" y="15.936328" transform="rotate(-0 41.484961 15.936328)">Medidor interno × nota do juiz: sem relação (ρ = 0,21, p = 0,24)</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_20">
+     <defs>
+      <path id="m3243d67f7d" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #9c9c9c"/>
+     </defs>
+     <g>
+      <use xlink:href="#m3243d67f7d" x="102.108961" y="204.659531" style="fill: #9c9c9c; stroke: #9c9c9c"/>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="118.308961" y="207.809531" transform="rotate(-0 118.308961 207.809531)">v1</text>
+    </g>
+    <g id="line2d_21">
+     <defs>
+      <path id="m9353b581d6" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #f47230"/>
+     </defs>
+     <g>
+      <use xlink:href="#m9353b581d6" x="102.108961" y="217.60582" style="fill: #f47230; stroke: #f47230"/>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="118.308961" y="220.75582" transform="rotate(-0 118.308961 220.75582)">light</text>
+    </g>
+    <g id="line2d_22">
+     <defs>
+      <path id="mddfe2e24d6" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #257de0"/>
+     </defs>
+     <g>
+      <use xlink:href="#mddfe2e24d6" x="102.108961" y="230.552285" style="fill: #257de0; stroke: #257de0"/>
+     </g>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="118.308961" y="233.702285" transform="rotate(-0 118.308961 233.702285)">final</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7ede6cc84d">
+   <rect x="41.484961" y="21.936328" width="362.7" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>

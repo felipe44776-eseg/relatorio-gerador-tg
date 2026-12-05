@@ -1,0 +1,398 @@
+<svg role="img" aria-label="Dispersão: custo acumulado de cada trabalho contra a nota final do juiz" xmlns:xlink="http://www.w3.org/1999/xlink" width="412.410707pt" height="277.702969pt" viewBox="0 0 412.410707 277.702969" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T21:37:14.435710</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 277.702969 
+L 412.410707 277.702969 
+L 412.410707 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.484961 243.696328 
+L 404.184961 243.696328 
+L 404.184961 21.936328 
+L 41.484961 21.936328 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="46.806605" y="254.476602" transform="rotate(-0 46.806605 254.476602)">180</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="88.671941" y="254.476602" transform="rotate(-0 88.671941 254.476602)">200</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="130.537277" y="254.476602" transform="rotate(-0 130.537277 254.476602)">220</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="172.402613" y="254.476602" transform="rotate(-0 172.402613 254.476602)">240</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="214.267949" y="254.476602" transform="rotate(-0 214.267949 254.476602)">260</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="256.133285" y="254.476602" transform="rotate(-0 256.133285 254.476602)">280</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="297.998621" y="254.476602" transform="rotate(-0 297.998621 254.476602)">300</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="339.863958" y="254.476602" transform="rotate(-0 339.863958 254.476602)">320</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="381.729294" y="254.476602" transform="rotate(-0 381.729294 254.476602)">340</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="222.834961" y="268.398281" transform="rotate(-0 222.834961 268.398281)">custo acumulado (original + cópias), US$ eq.</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_10">
+      <path d="M 41.484961 233.616328 
+L 404.184961 233.616328 
+" clip-path="url(#peaa4219acf)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_11">
+      <defs>
+       <path id="mf29f6fb6b8" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf29f6fb6b8" x="41.484961" y="233.616328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="237.256465" transform="rotate(-0 34.484961 237.256465)">4</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12">
+      <path d="M 41.484961 193.296328 
+L 404.184961 193.296328 
+" clip-path="url(#peaa4219acf)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mf29f6fb6b8" x="41.484961" y="193.296328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="196.936465" transform="rotate(-0 34.484961 196.936465)">4,5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_14">
+      <path d="M 41.484961 152.976328 
+L 404.184961 152.976328 
+" clip-path="url(#peaa4219acf)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mf29f6fb6b8" x="41.484961" y="152.976328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="156.616465" transform="rotate(-0 34.484961 156.616465)">5</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <path d="M 41.484961 112.656328 
+L 404.184961 112.656328 
+" clip-path="url(#peaa4219acf)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mf29f6fb6b8" x="41.484961" y="112.656328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="116.296465" transform="rotate(-0 34.484961 116.296465)">5,5</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_18">
+      <path d="M 41.484961 72.336328 
+L 404.184961 72.336328 
+" clip-path="url(#peaa4219acf)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mf29f6fb6b8" x="41.484961" y="72.336328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="75.976465" transform="rotate(-0 34.484961 75.976465)">6</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_20">
+      <path d="M 41.484961 32.016328 
+L 404.184961 32.016328 
+" clip-path="url(#peaa4219acf)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mf29f6fb6b8" x="41.484961" y="32.016328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="34.484961" y="35.656465" transform="rotate(-0 34.484961 35.656465)">6,5</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="14.480273" y="132.816328" transform="rotate(-90 14.480273 132.816328)">nota final do juiz</text>
+    </g>
+   </g>
+   <g id="tt0" class="marca"><title>#49 (de #8, monografia): US$ 322 eq. acumulados, nota 4,5</title>
+    <defs>
+     <path id="m29b416edbc" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m29b416edbc" x="343.802657" y="193.296328" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt1" class="marca"><title>#41 (de #10, artigo): US$ 204 eq. acumulados, nota 4,0</title>
+    <defs>
+     <path id="m7642c283da" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="96.757321" y="233.616328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt2" class="marca"><title>#42 (de #11, artigo): US$ 278 eq. acumulados, nota 6,0</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="251.410103" y="72.336328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt3" class="marca"><title>#43 (de #12, artigo): US$ 254 eq. acumulados, nota 5,5</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="201.768294" y="112.656328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt4" class="marca"><title>#44 (de #13, monografia): US$ 254 eq. acumulados, nota 5,5</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m29b416edbc" x="201.387407" y="112.656328" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt5" class="marca"><title>#45 (de #14, artigo): US$ 262 eq. acumulados, nota 4,0</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="218.20678" y="233.616328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt6" class="marca"><title>#46 (de #15, artigo): US$ 219 eq. acumulados, nota 4,5</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="128.70214" y="193.296328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt7" class="marca"><title>#47 (de #16, artigo): US$ 185 eq. acumulados, nota 6,0</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="57.971325" y="72.336328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt8" class="marca"><title>#48 (de #17, artigo): US$ 291 eq. acumulados, nota 6,0</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="278.918863" y="72.336328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt9" class="marca"><title>#50 (de #18, artigo): US$ 251 eq. acumulados, nota 5,5</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="194.426624" y="112.656328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt10" class="marca"><title>#52 (de #19, monografia): US$ 332 eq. acumulados, nota 5,5</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m29b416edbc" x="365.020497" y="112.656328" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt11" class="marca"><title>#51 (de #21, artigo): US$ 191 eq. acumulados, nota 6,0</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="69.477155" y="72.336328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt12" class="marca"><title>#53 (de #22, monografia): US$ 343 eq. acumulados, nota 6,5</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m29b416edbc" x="387.698597" y="32.016328" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt13" class="marca"><title>#54 (de #23, artigo): US$ 192 eq. acumulados, nota 5,5</title>
+    <g clip-path="url(#peaa4219acf)">
+     <use xlink:href="#m7642c283da" x="71.687455" y="112.656328" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.484961 243.696328 
+L 41.484961 21.936328 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 41.484961 243.696328 
+L 404.184961 243.696328 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="348.802657" y="190.296328" transform="rotate(-0 348.802657 190.296328)">#8</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="101.757321" y="230.616328" transform="rotate(-0 101.757321 230.616328)">#10</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="256.410103" y="69.336328" transform="rotate(-0 256.410103 69.336328)">#11</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="206.768294" y="109.656328" transform="rotate(-0 206.768294 109.656328)">#12</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="206.387407" y="109.656328" transform="rotate(-0 206.387407 109.656328)">#13</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="223.20678" y="230.616328" transform="rotate(-0 223.20678 230.616328)">#14</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="133.70214" y="190.296328" transform="rotate(-0 133.70214 190.296328)">#15</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="62.971325" y="69.336328" transform="rotate(-0 62.971325 69.336328)">#16</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="283.918863" y="69.336328" transform="rotate(-0 283.918863 69.336328)">#17</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="199.426624" y="109.656328" transform="rotate(-0 199.426624 109.656328)">#18</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="370.020497" y="109.656328" transform="rotate(-0 370.020497 109.656328)">#19</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="74.477155" y="69.336328" transform="rotate(-0 74.477155 69.336328)">#21</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="392.698597" y="29.016328" transform="rotate(-0 392.698597 29.016328)">#22</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="76.687455" y="109.656328" transform="rotate(-0 76.687455 109.656328)">#23</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="41.484961" y="15.936328" transform="rotate(-0 41.484961 15.936328)">Gastar mais não deu nota maior (ρ = 0,10, p = 0,73)</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_22">
+     <defs>
+      <path id="m695ccff624" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #257de0"/>
+     </defs>
+     <g>
+      <use xlink:href="#m695ccff624" x="334.862461" y="217.605645" style="fill: #257de0; stroke: #257de0"/>
+     </g>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="351.062461" y="220.755645" transform="rotate(-0 351.062461 220.755645)">Artigo</text>
+    </g>
+    <g id="line2d_23">
+     <defs>
+      <path id="m115982b9ec" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #f47230"/>
+     </defs>
+     <g>
+      <use xlink:href="#m115982b9ec" x="334.862461" y="230.552109" style="fill: #f47230; stroke: #f47230"/>
+     </g>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="351.062461" y="233.702109" transform="rotate(-0 351.062461 233.702109)">Monografia</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="peaa4219acf">
+   <rect x="41.484961" y="21.936328" width="362.7" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>

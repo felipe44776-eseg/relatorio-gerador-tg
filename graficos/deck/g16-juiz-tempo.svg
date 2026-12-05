@@ -1,0 +1,400 @@
+<svg role="img" aria-label="Dispersão: palavras do trabalho contra o tempo da avaliação do juiz" xmlns:xlink="http://www.w3.org/1999/xlink" width="389.385078pt" height="237.249059pt" viewBox="0 0 389.385078 237.249059" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T22:06:22.755832</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 237.249059 
+L 389.385078 237.249059 
+L 389.385078 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.045703 203.779528 
+L 308.189703 203.779528 
+L 308.189703 21.936328 
+L 47.045703 21.936328 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="84.891906" y="214.559802" transform="rotate(-0 84.891906 214.559802)">10</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="134.884249" y="214.559802" transform="rotate(-0 134.884249 214.559802)">15</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="184.876591" y="214.559802" transform="rotate(-0 184.876591 214.559802)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="234.868934" y="214.559802" transform="rotate(-0 234.868934 214.559802)">25</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="284.861276" y="214.559802" transform="rotate(-0 284.861276 214.559802)">30</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="177.617703" y="227.944567" transform="rotate(-0 177.617703 227.944567)">mil palavras no PDF avaliado</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 47.045703 182.665845 
+L 308.189703 182.665845 
+" clip-path="url(#pf0ddbab5fa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="m2d5929230a" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2d5929230a" x="47.045703" y="182.665845" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="40.045703" y="186.305982" transform="rotate(-0 40.045703 186.305982)">17,5</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 47.045703 161.252374 
+L 308.189703 161.252374 
+" clip-path="url(#pf0ddbab5fa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m2d5929230a" x="47.045703" y="161.252374" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="40.045703" y="164.89251" transform="rotate(-0 40.045703 164.89251)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 47.045703 139.838902 
+L 308.189703 139.838902 
+" clip-path="url(#pf0ddbab5fa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m2d5929230a" x="47.045703" y="139.838902" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="40.045703" y="143.479039" transform="rotate(-0 40.045703 143.479039)">22,5</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 47.045703 118.425431 
+L 308.189703 118.425431 
+" clip-path="url(#pf0ddbab5fa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m2d5929230a" x="47.045703" y="118.425431" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="40.045703" y="122.065567" transform="rotate(-0 40.045703 122.065567)">25</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 47.045703 97.011959 
+L 308.189703 97.011959 
+" clip-path="url(#pf0ddbab5fa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m2d5929230a" x="47.045703" y="97.011959" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="40.045703" y="100.652096" transform="rotate(-0 40.045703 100.652096)">27,5</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <path d="M 47.045703 75.598488 
+L 308.189703 75.598488 
+" clip-path="url(#pf0ddbab5fa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m2d5929230a" x="47.045703" y="75.598488" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="40.045703" y="79.238624" transform="rotate(-0 40.045703 79.238624)">30</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_18">
+      <path d="M 47.045703 54.185016 
+L 308.189703 54.185016 
+" clip-path="url(#pf0ddbab5fa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m2d5929230a" x="47.045703" y="54.185016" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="40.045703" y="57.825153" transform="rotate(-0 40.045703 57.825153)">32,5</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20">
+      <path d="M 47.045703 32.771545 
+L 308.189703 32.771545 
+" clip-path="url(#pf0ddbab5fa)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m2d5929230a" x="47.045703" y="32.771545" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="40.045703" y="36.411681" transform="rotate(-0 40.045703 36.411681)">35</text>
+     </g>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="14.480273" y="112.857928" transform="rotate(-90 14.480273 112.857928)">minutos da avaliação</text>
+    </g>
+   </g>
+   <g id="tt0" class="marca"><title>#8: 27.133 palavras, 24,1 min, US$ 22,8 eq.</title>
+    <defs>
+     <path id="mbcdec96277" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="256.195667" y="126.13428" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt1" class="marca"><title>#26: 28.451 palavras, 28,5 min, US$ 21,4 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="269.373649" y="88.446571" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt2" class="marca"><title>#49: 29.620 palavras, 33,9 min, US$ 24,1 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="281.061858" y="42.193472" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt3" class="marca"><title>#10: 7.945 palavras, 21,8 min, US$ 13,1 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="64.345053" y="145.834674" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt4" class="marca"><title>#27: 8.220 palavras, 22,4 min, US$ 14,8 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="67.094632" y="140.695441" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt5" class="marca"><title>#41: 9.450 palavras, 23,4 min, US$ 17,8 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="79.392748" y="132.130052" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt6" class="marca"><title>#11: 13.038 palavras, 28,4 min, US$ 18,4 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="115.267253" y="89.303109" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt7" class="marca"><title>#28: 12.675 palavras, 25,1 min, US$ 18,2 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="111.637809" y="117.568892" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt8" class="marca"><title>#42: 13.204 palavras, 24,3 min, US$ 16,9 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="116.926999" y="124.421203" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt9" class="marca"><title>#12: 12.174 palavras, 26,3 min, US$ 17,5 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="106.628577" y="107.290426" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt10" class="marca"><title>#29: 11.720 palavras, 22,5 min, US$ 16,8 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="102.089272" y="139.838902" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt11" class="marca"><title>#43: 12.366 palavras, 16,0 min, US$ 10,7 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="108.548283" y="195.513928" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt12" class="marca"><title>#13: 11.690 palavras, 25,1 min, US$ 17,8 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="101.789318" y="117.568892" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt13" class="marca"><title>#30: 10.925 palavras, 23,8 min, US$ 17,5 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="94.14049" y="128.703897" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt14" class="marca"><title>#44: 11.288 palavras, 26,1 min, US$ 23,2 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="97.769934" y="109.003503" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt15" class="marca"><title>#14: 11.621 palavras, 18,4 min, US$ 22,6 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="101.099424" y="174.956995" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt16" class="marca"><title>#45: 11.821 palavras, 19,5 min, US$ 31,0 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="103.099117" y="165.535068" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt17" class="marca"><title>#15: 11.113 palavras, 20,5 min, US$ 12,8 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="96.020202" y="156.969679" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt18" class="marca"><title>#46: 11.594 palavras, 23,3 min, US$ 15,0 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="100.829465" y="132.986591" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt19" class="marca"><title>#16: 8.303 palavras, 23,9 min, US$ 24,6 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="67.924505" y="127.847358" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt20" class="marca"><title>#47: 9.953 palavras, 20,8 min, US$ 14,6 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="84.421978" y="154.400063" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt21" class="marca"><title>#17: 11.294 palavras, 24,9 min, US$ 19,6 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="97.829924" y="119.28197" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt22" class="marca"><title>#48: 13.930 palavras, 22,4 min, US$ 16,1 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="124.185887" y="140.695441" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt23" class="marca"><title>#18: 13.066 palavras, 25,1 min, US$ 17,6 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="115.547211" y="117.568892" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt24" class="marca"><title>#50: 14.154 palavras, 22,3 min, US$ 15,8 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="126.425544" y="141.55198" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt25" class="marca"><title>#19: 27.495 palavras, 27,3 min, US$ 19,1 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="259.815113" y="98.725037" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt26" class="marca"><title>#52: 31.146 palavras, 28,1 min, US$ 21,5 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="296.319521" y="91.872726" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt27" class="marca"><title>#21: 7.402 palavras, 18,5 min, US$ 11,8 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="58.915885" y="174.100457" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt28" class="marca"><title>#51: 10.490 palavras, 26,5 min, US$ 18,0 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="89.791156" y="105.577348" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt29" class="marca"><title>#22: 26.454 palavras, 35,3 min, US$ 63,7 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="249.406707" y="30.201928" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt30" class="marca"><title>#53: 29.395 palavras, 23,5 min, US$ 16,3 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="278.812203" y="131.273514" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt31" class="marca"><title>#23: 10.084 palavras, 21,1 min, US$ 13,6 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="85.731777" y="151.830446" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt32" class="marca"><title>#54: 11.114 palavras, 22,1 min, US$ 15,2 eq.</title>
+    <g clip-path="url(#pf0ddbab5fa)">
+     <use xlink:href="#mbcdec96277" x="96.0302" y="143.265058" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 47.045703 203.779528 
+L 47.045703 21.936328 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 47.045703 203.779528 
+L 308.189703 203.779528 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="47.045703" y="15.936328" transform="rotate(-0 47.045703 15.936328)">Juiz: o tempo cresce com o tamanho do trabalho (ρ = 0,53)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf0ddbab5fa">
+   <rect x="47.045703" y="21.936328" width="261.144" height="181.8432"/>
+  </clipPath>
+ </defs>
+</svg>

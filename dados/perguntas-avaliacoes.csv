@@ -1,0 +1,34 @@
+﻿trabalho;pedido;versao;tema;modalidade;nota;encomenda;fidelidade;dados;referencias;merito;forma;palavras;paginas;paginasPedidas;razaoPaginas;custo;custoAcumulado;taxaFiel;refsErroPct;corpus;obrasComPdf;pendencias;medidor
+8;8;v1;Segurança da Informação na Indústria de Jogos Digitais;monografia;4,5;3,0;9,0;8,0;5,0;4,0;5,0;27133,0;86,0;45,0;1,91;268,0;268,0;0,9;46,4;35,0;23,0;24,0;98,0
+8;26;light;Segurança da Informação na Indústria de Jogos Digitais;monografia;4,5;3,5;8,5;8,0;6,0;4,0;5,0;28451,0;89,0;45,0;1,98;17,0;285,0;1,0;21,4;35,0;23,0;25,0;98,0
+8;49;final;Segurança da Informação na Indústria de Jogos Digitais;monografia;4,5;4,0;8,5;8,0;5,0;4,0;5,0;29620,0;91,0;45,0;2,02;37,0;322,0;0,9;33,3;36,0;33,0;20,0;96,0
+10;10;v1;Fatores tecnologicos associados à evolução tecnológica no contexto pós;artigo;4,0;2,0;8,0;8,0;7,0;3,0;4,0;7945,0;24,0;10,0;2,4;158,0;158,0;0,9;8,0;30,0;10,0;28,0;96,0
+10;27;light;Fatores tecnologicos associados à evolução tecnológica no contexto pós;artigo;4,0;2,5;8,5;8,0;6,5;3,5;6,0;8220,0;25,0;10,0;2,5;16,0;175,0;0,9;3,7;30,0;10,0;30,0;96,0
+10;41;final;Fatores tecnologicos associados à evolução tecnológica no contexto pós;artigo;4,0;3,0;8,5;8,0;7,0;3,5;5,5;9450,0;28,0;10,0;2,8;29,0;204,0;0,9;5,4;32,0;24,0;17,0;98,0
+11;11;v1;Desempenho de memória na visão computacional assistiva;artigo;5,0;4,0;8,0;7,5;6,0;4,5;4,5;13038,0;39,0;10,0;3,9;227,0;227,0;0,9;6,7;30,0;18,0;15,0;100,0
+11;28;light;Desempenho de memória na visão computacional assistiva;artigo;5,5;4,5;8,5;8,0;7,0;5,0;5,0;12675,0;38,0;10,0;3,8;27,0;254,0;0,9;9,7;30,0;18,0;15,0;100,0
+11;42;final;Desempenho de memória na visão computacional assistiva;artigo;6,0;4,5;8,5;8,0;7,5;5,0;4,5;13204,0;39,0;10,0;3,9;23,0;278,0;0,9;11,1;30,0;24,0;10,0;100,0
+12;12;v1;Aplicação de Inteligência Artificial na manutenção preditiva: possibil;artigo;4,5;3,0;9,0;8,5;7,0;5,0;4,0;12174,0;37,0;15,0;2,47;199,0;199,0;0,9;15,4;26,0;10,0;33,0;98,0
+12;29;light;Aplicação de Inteligência Artificial na manutenção preditiva: possibil;artigo;5,5;4,0;9,0;8,5;6,5;5,0;5,0;11720,0;35,0;15,0;2,33;17,0;216,0;1,0;15,4;26,0;10,0;35,0;96,0
+12;43;final;Aplicação de Inteligência Artificial na manutenção preditiva: possibil;artigo;5,5;3,5;8,5;9,0;6,5;5,0;4,5;12366,0;38,0;15,0;2,53;38,0;254,0;0,9;15,0;26,0;21,0;26,0;98,0
+13;13;v1;Engenharia de Dados e o seu papel na otimização e centralização dos da;monografia;3,5;2,5;8,0;8,0;6,0;3,5;4,0;11690,0;47,0;10,0;4,7;204,0;204,0;0,9;16,7;35,0;15,0;31,0;98,0
+13;30;light;Engenharia de Dados e o seu papel na otimização e centralização dos da;monografia;4,0;3,0;8,5;9,0;5,0;3,5;5,0;10925,0;45,0;10,0;4,5;16,0;220,0;0,9;17,5;35,0;15,0;33,0;98,0
+13;44;final;Engenharia de Dados e o seu papel na otimização e centralização dos da;monografia;5,5;3,5;8,5;8,0;6,5;4,5;6,0;11288,0;45,0;10,0;4,5;34,0;254,0;0,9;21,1;35,0;24,0;24,0;98,0
+14;14;v1;A Kalshy prova a SELIC, um estudo de caso.;artigo;3,5;2,5;8,0;6,0;7,0;3,0;4,5;11621,0;36,0;15,0;2,4;224,0;224,0;0,9;11,1;30,0;19,0;15,0;98,0
+14;45;final;A Kalshy prova a SELIC, um estudo de caso.;artigo;4,0;3,0;8,5;6,5;7,0;4,0;5,0;11821,0;37,0;15,0;2,47;19,0;262,0;1,0;12,9;30,0;25,0;9,0;97,0
+15;15;v1;Resfriamento a ar e líquido em Data Center de alta densidade: Uma comp;artigo;4,0;3,0;6,5;8,0;7,5;4,0;5,0;11113,0;33,0;15,0;2,2;192,0;192,0;0,9;3,8;18,0;5,0;19,0;95,0
+15;46;final;Resfriamento a ar e líquido em Data Center de alta densidade: Uma comp;artigo;4,5;3,0;7,5;8,0;7,5;4,0;5,5;11594,0;34,0;15,0;2,27;16,0;219,0;0,9;7,1;18,0;9,0;16,0;97,0
+16;16;v1;automação robótica de processos;artigo;5,5;4,0;8,0;7,0;6,5;4,5;4,5;8303,0;25,0;10,0;2,5;151,0;151,0;0,9;18,5;18,0;12,0;15,0;98,0
+16;47;final;automação robótica de processos;artigo;6,0;4,5;9,0;8,5;7,0;6,0;5,5;9953,0;29,0;10,0;2,9;25,0;185,0;0,9;20,0;20,0;19,0;10,0;99,0
+17;17;v1;Energia nuclear e novas tecnologias de reatores: uma avaliação do pote;artigo;4,5;2,5;8,0;8,5;7,0;4,5;4,5;11294,0;33,0;15,0;2,2;237,0;237,0;0,9;6,7;30,0;14,0;25,0;97,0
+17;48;final;Energia nuclear e novas tecnologias de reatores: uma avaliação do pote;artigo;6,0;3,0;9,0;8,0;7,0;5,0;5,0;13930,0;38,0;15,0;2,53;43,0;291,0;0,9;4,8;31,0;21,0;18,0;98,0
+18;18;v1;Simulador de Operações Logísticas;artigo;4,5;3,0;8,0;7,5;5,5;4,0;4,0;13066,0;40,0;10,0;4,0;217,0;217,0;0,9;20,0;30,0;20,0;24,0;100,0
+18;50;final;Simulador de Operações Logísticas;artigo;5,5;4,0;9,0;8,0;6,0;5,5;4,5;14154,0;42,0;10,0;4,2;26,0;251,0;1,0;12,8;32,0;24,0;14,0;100,0
+19;19;v1;Estudo de estratégias para mitigar os impactos da transição de coleçõe;monografia;4,5;4,0;7,5;5,0;7,0;3,5;4,0;27495,0;84,0;45,0;1,87;251,0;251,0;0,8;6,8;35,0;10,0;36,0;95,0
+19;52;final;Estudo de estratégias para mitigar os impactos da transição de coleçõe;monografia;5,5;4,5;7,5;8,5;6,5;4,5;4,0;31146,0;92,0;45,0;2,04;70,0;332,0;0,9;15,2;35,0;24,0;24,0;98,0
+21;21;v1;Avaliação Comparativa das técnicas de resfriamento de data centers de ;artigo;5,5;4,5;7,5;9,0;7,0;5,0;6,0;7402,0;22,0;10,0;2,2;148,0;148,0;0,9;20,8;30,0;6,0;29,0;97,0
+21;51;final;Avaliação Comparativa das técnicas de resfriamento de data centers de ;artigo;6,0;5,0;9,0;8,5;7,5;5,0;5,0;10490,0;28,0;10,0;2,8;34,0;191,0;0,9;6,1;30,0;15,0;21,0;99,0
+22;22;v1;Estudo de caso onde a Kalshy pode ser usada para prever a taxa SELIC;monografia;6,0;5,5;7,5;6,5;6,0;6,0;5,5;26454,0;80,0;45,0;1,78;278,0;278,0;0,9;28,9;35,0;14,0;35,0;56,0
+22;53;final;Estudo de caso onde a Kalshy pode ser usada para prever a taxa SELIC;monografia;6,5;5,0;9,0;7,5;7,0;6,5;5,5;29395,0;86,0;45,0;1,91;48,0;343,0;0,9;17,9;35,0;24,0;25,0;58,0
+23;23;v1;Estratégias de segurança da informação para prevenir o vazamento de bu;artigo;4,5;4,0;8,5;8,0;6,5;4,0;5,0;10084,0;27,0;15,0;1,8;166,0;166,0;1,0;41,7;18,0;16,0;11,0;99,0
+23;54;final;Estratégias de segurança da informação para prevenir o vazamento de bu;artigo;5,5;4,5;9,0;8,0;7,5;5,0;6,0;11114,0;30,0;15,0;2,0;18,0;192,0;0,9;23,1;19,0;19,0;8,0;99,0

@@ -1,0 +1,29 @@
+﻿trabalho;versao;pedido;tema;corpus;referencias;comPdf;soResumo;semTexto;obrasConferidas;conferidas;fiel;impreciso;distorcido;naoEncontrado;naoVerificavel
+8;v1;8;Segurança da Informação na Indústria de Jogos Digitais;35,0;46,0;23,0;5,0;0,0;35;159;150;9;0;0;0
+10;v1;10;Fatores tecnologicos associados à evolução tecnológica no contexto pós;30,0;29,0;10,0;5,0;0,0;23;85;74;6;0;0;5
+11;v1;11;Desempenho de memória na visão computacional assistiva;30,0;33,0;18,0;0,0;0,0;27;103;87;8;1;0;7
+12;v1;12;Aplicação de Inteligência Artificial na manutenção preditiva: possibil;26,0;43,0;10,0;13,0;1,0;34;123;108;10;0;0;5
+13;v1;13;Engenharia de Dados e o seu papel na otimização e centralização dos da;35,0;39,0;15,0;8,0;0,0;37;89;75;7;1;0;6
+14;v1;14;A Kalshy prova a SELIC, um estudo de caso.;30,0;31,0;19,0;2,0;0,0;28;142;121;15;0;0;6
+15;v1;15;Resfriamento a ar e líquido em Data Center de alta densidade: Uma comp;18,0;30,0;5,0;8,0;3,0;28;110;92;10;2;0;6
+16;v1;16;automação robótica de processos;18,0;31,0;12,0;3,0;0,0;28;92;77;9;0;1;5
+17;v1;17;Energia nuclear e novas tecnologias de reatores: uma avaliação do pote;30,0;35,0;14,0;3,0;0,0;28;116;98;11;1;0;6
+18;v1;18;Simulador de Operações Logísticas;30,0;38,0;20,0;0,0;0,0;32;87;74;9;0;0;4
+19;v1;19;Estudo de estratégias para mitigar os impactos da transição de coleçõe;35,0;52,0;10,0;20,0;2,0;38;187;157;25;3;0;2
+21;v1;21;Avaliação Comparativa das técnicas de resfriamento de data centers de ;30,0;27,0;6,0;9,0;6,0;28;95;80;8;1;0;6
+22;v1;22;Estudo de caso onde a Kalshy pode ser usada para prever a taxa SELIC;35,0;46,0;14,0;13,0;2,0;42;412;364;31;5;0;12
+23;v1;23;Estratégias de segurança da informação para prevenir o vazamento de bu;18,0;29,0;16,0;2,0;0,0;25;117;107;4;0;0;6
+8;final;49;Segurança da Informação na Indústria de Jogos Digitais;36,0;52,0;33,0;1,0;0,0;40;186;170;10;0;0;6
+10;final;41;Fatores tecnologicos associados à evolução tecnológica no contexto pós;32,0;41,0;24,0;2,0;1,0;31;144;135;8;0;0;1
+11;final;42;Desempenho de memória na visão computacional assistiva;30,0;39,0;24,0;0,0;0,0;31;108;93;7;1;0;7
+12;final;43;Aplicação de Inteligência Artificial na manutenção preditiva: possibil;26,0;44,0;21,0;3,0;1,0;30;91;78;7;0;0;6
+13;final;44;Engenharia de Dados e o seu papel na otimização e centralização dos da;35,0;43,0;24,0;3,0;0,0;37;94;82;7;0;0;5
+14;final;45;A Kalshy prova a SELIC, um estudo de caso.;30,0;34,0;25,0;0,0;0,0;33;205;193;6;0;0;6
+15;final;46;Resfriamento a ar e líquido em Data Center de alta densidade: Uma comp;18,0;32,0;9,0;6,0;3,0;27;105;90;9;1;0;5
+16;final;47;automação robótica de processos;20,0;39,0;19,0;1,0;0,0;32;107;94;7;0;0;6
+17;final;48;Energia nuclear e novas tecnologias de reatores: uma avaliação do pote;31,0;48,0;21,0;7,0;3,0;39;128;115;7;0;0;6
+18;final;50;Simulador de Operações Logísticas;32,0;42,0;24,0;0,0;0,0;29;81;74;3;0;0;4
+19;final;52;Estudo de estratégias para mitigar os impactos da transição de coleçõe;35,0;53,0;24,0;7,0;2,0;38;145;134;9;2;0;0
+21;final;51;Avaliação Comparativa das técnicas de resfriamento de data centers de ;30,0;36,0;15,0;3,0;12,0;29;110;100;5;1;0;4
+22;final;53;Estudo de caso onde a Kalshy pode ser usada para prever a taxa SELIC;35,0;47,0;24,0;5,0;1,0;31;147;139;8;0;0;0
+23;final;54;Estratégias de segurança da informação para prevenir o vazamento de bu;19,0;30,0;19,0;0,0;0,0;29;129;116;7;0;0;6

@@ -1,0 +1,7 @@
+﻿criterio;Encomenda;Fidelidade;Dados;Referências;Mérito;Forma
+Encomenda;1,0;0,17;0,04;0,11;0,73;0,28
+Fidelidade;0,17;1,0;0,26;-0,01;0,42;0,25
+Dados;0,04;0,26;1,0;0,05;0,25;0,1
+Referências;0,11;-0,01;0,05;1,0;0,18;0,18
+Mérito;0,73;0,42;0,25;0,18;1,0;0,24
+Forma;0,28;0,25;0,1;0,18;0,24;1,0

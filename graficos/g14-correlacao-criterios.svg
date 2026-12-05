@@ -1,0 +1,674 @@
+<svg role="img" aria-label="Mapa de calor: correlação de Spearman entre a nota e os critérios do juiz" xmlns:xlink="http://www.w3.org/1999/xlink" width="445.654063pt" height="347.405116pt" viewBox="0 0 445.654063 347.405116" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T21:37:14.533778</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 347.405116 
+L 445.654063 347.405116 
+L 445.654063 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 64.065625 298.408301 
+L 410.025625 298.408301 
+L 410.025625 21.208301 
+L 64.065625 21.208301 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="tt0" class="marca"><title>Nota × Nota: ρ = 1,00</title>
+    <path d="M 65.054082 22.000301 
+L 112.500025 22.000301 
+L 112.500025 60.016301 
+L 65.054082 60.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt1" class="marca"><title>Nota × Encomenda: ρ = 0,81</title>
+    <path d="M 114.476939 22.000301 
+L 161.922882 22.000301 
+L 161.922882 60.016301 
+L 114.476939 60.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #4992e3; stroke: #4992e3; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2" class="marca"><title>Nota × Mérito: ρ = 0,90</title>
+    <path d="M 163.899796 22.000301 
+L 211.345739 22.000301 
+L 211.345739 60.016301 
+L 163.899796 60.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #3888e1; stroke: #3888e1; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt3" class="marca"><title>Nota × Fidelidade: ρ = 0,35</title>
+    <path d="M 213.322654 22.000301 
+L 260.768596 22.000301 
+L 260.768596 60.016301 
+L 213.322654 60.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #a7c6ea; stroke: #a7c6ea; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt4" class="marca"><title>Nota × Forma: ρ = 0,24</title>
+    <path d="M 262.745511 22.000301 
+L 310.191454 22.000301 
+L 310.191454 60.016301 
+L 262.745511 60.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bdd3eb; stroke: #bdd3eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt5" class="marca"><title>Nota × Referências: ρ = 0,17</title>
+    <path d="M 312.168368 22.000301 
+L 359.614311 22.000301 
+L 359.614311 60.016301 
+L 312.168368 60.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #cddcec; stroke: #cddcec; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt6" class="marca"><title>Nota × Dados: ρ = 0,15</title>
+    <path d="M 361.591225 22.000301 
+L 409.037168 22.000301 
+L 409.037168 60.016301 
+L 361.591225 60.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #d0deed; stroke: #d0deed; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt7" class="marca"><title>Encomenda × Nota: ρ = 0,81</title>
+    <path d="M 65.054082 61.600301 
+L 112.500025 61.600301 
+L 112.500025 99.616301 
+L 65.054082 99.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #4992e3; stroke: #4992e3; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt8" class="marca"><title>Encomenda × Encomenda: ρ = 1,00</title>
+    <path d="M 114.476939 61.600301 
+L 161.922882 61.600301 
+L 161.922882 99.616301 
+L 114.476939 99.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt9" class="marca"><title>Encomenda × Mérito: ρ = 0,73</title>
+    <path d="M 163.899796 61.600301 
+L 211.345739 61.600301 
+L 211.345739 99.616301 
+L 163.899796 99.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #5b9be4; stroke: #5b9be4; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt10" class="marca"><title>Encomenda × Fidelidade: ρ = 0,17</title>
+    <path d="M 213.322654 61.600301 
+L 260.768596 61.600301 
+L 260.768596 99.616301 
+L 213.322654 99.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #cddcec; stroke: #cddcec; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt11" class="marca"><title>Encomenda × Forma: ρ = 0,28</title>
+    <path d="M 262.745511 61.600301 
+L 310.191454 61.600301 
+L 310.191454 99.616301 
+L 262.745511 99.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #b7cfeb; stroke: #b7cfeb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt12" class="marca"><title>Encomenda × Referências: ρ = 0,11</title>
+    <path d="M 312.168368 61.600301 
+L 359.614311 61.600301 
+L 359.614311 99.616301 
+L 312.168368 99.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #dae3ed; stroke: #dae3ed; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt13" class="marca"><title>Encomenda × Dados: ρ = 0,04</title>
+    <path d="M 361.591225 61.600301 
+L 409.037168 61.600301 
+L 409.037168 99.616301 
+L 361.591225 99.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #e6eaee; stroke: #e6eaee; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt14" class="marca"><title>Mérito × Nota: ρ = 0,90</title>
+    <path d="M 65.054082 101.200301 
+L 112.500025 101.200301 
+L 112.500025 139.216301 
+L 65.054082 139.216301 
+z
+" clip-path="url(#p8592133484)" style="fill: #3888e1; stroke: #3888e1; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt15" class="marca"><title>Mérito × Encomenda: ρ = 0,73</title>
+    <path d="M 114.476939 101.200301 
+L 161.922882 101.200301 
+L 161.922882 139.216301 
+L 114.476939 139.216301 
+z
+" clip-path="url(#p8592133484)" style="fill: #5b9be4; stroke: #5b9be4; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt16" class="marca"><title>Mérito × Mérito: ρ = 1,00</title>
+    <path d="M 163.899796 101.200301 
+L 211.345739 101.200301 
+L 211.345739 139.216301 
+L 163.899796 139.216301 
+z
+" clip-path="url(#p8592133484)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt17" class="marca"><title>Mérito × Fidelidade: ρ = 0,42</title>
+    <path d="M 213.322654 101.200301 
+L 260.768596 101.200301 
+L 260.768596 139.216301 
+L 213.322654 139.216301 
+z
+" clip-path="url(#p8592133484)" style="fill: #99bee9; stroke: #99bee9; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt18" class="marca"><title>Mérito × Forma: ρ = 0,24</title>
+    <path d="M 262.745511 101.200301 
+L 310.191454 101.200301 
+L 310.191454 139.216301 
+L 262.745511 139.216301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bdd3eb; stroke: #bdd3eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt19" class="marca"><title>Mérito × Referências: ρ = 0,18</title>
+    <path d="M 312.168368 101.200301 
+L 359.614311 101.200301 
+L 359.614311 139.216301 
+L 312.168368 139.216301 
+z
+" clip-path="url(#p8592133484)" style="fill: #cbdbec; stroke: #cbdbec; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt20" class="marca"><title>Mérito × Dados: ρ = 0,25</title>
+    <path d="M 361.591225 101.200301 
+L 409.037168 101.200301 
+L 409.037168 139.216301 
+L 361.591225 139.216301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bdd3eb; stroke: #bdd3eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt21" class="marca"><title>Fidelidade × Nota: ρ = 0,35</title>
+    <path d="M 65.054082 140.800301 
+L 112.500025 140.800301 
+L 112.500025 178.816301 
+L 65.054082 178.816301 
+z
+" clip-path="url(#p8592133484)" style="fill: #a7c6ea; stroke: #a7c6ea; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt22" class="marca"><title>Fidelidade × Encomenda: ρ = 0,17</title>
+    <path d="M 114.476939 140.800301 
+L 161.922882 140.800301 
+L 161.922882 178.816301 
+L 114.476939 178.816301 
+z
+" clip-path="url(#p8592133484)" style="fill: #cddcec; stroke: #cddcec; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt23" class="marca"><title>Fidelidade × Mérito: ρ = 0,42</title>
+    <path d="M 163.899796 140.800301 
+L 211.345739 140.800301 
+L 211.345739 178.816301 
+L 163.899796 178.816301 
+z
+" clip-path="url(#p8592133484)" style="fill: #99bee9; stroke: #99bee9; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt24" class="marca"><title>Fidelidade × Fidelidade: ρ = 1,00</title>
+    <path d="M 213.322654 140.800301 
+L 260.768596 140.800301 
+L 260.768596 178.816301 
+L 213.322654 178.816301 
+z
+" clip-path="url(#p8592133484)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt25" class="marca"><title>Fidelidade × Forma: ρ = 0,25</title>
+    <path d="M 262.745511 140.800301 
+L 310.191454 140.800301 
+L 310.191454 178.816301 
+L 262.745511 178.816301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bdd3eb; stroke: #bdd3eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt26" class="marca"><title>Fidelidade × Referências: ρ = -0,01</title>
+    <path d="M 312.168368 140.800301 
+L 359.614311 140.800301 
+L 359.614311 178.816301 
+L 312.168368 178.816301 
+z
+" clip-path="url(#p8592133484)" style="fill: #efeded; stroke: #efeded; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt27" class="marca"><title>Fidelidade × Dados: ρ = 0,26</title>
+    <path d="M 361.591225 140.800301 
+L 409.037168 140.800301 
+L 409.037168 178.816301 
+L 361.591225 178.816301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bad1eb; stroke: #bad1eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt28" class="marca"><title>Forma × Nota: ρ = 0,24</title>
+    <path d="M 65.054082 180.400301 
+L 112.500025 180.400301 
+L 112.500025 218.416301 
+L 65.054082 218.416301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bdd3eb; stroke: #bdd3eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt29" class="marca"><title>Forma × Encomenda: ρ = 0,28</title>
+    <path d="M 114.476939 180.400301 
+L 161.922882 180.400301 
+L 161.922882 218.416301 
+L 114.476939 218.416301 
+z
+" clip-path="url(#p8592133484)" style="fill: #b7cfeb; stroke: #b7cfeb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt30" class="marca"><title>Forma × Mérito: ρ = 0,24</title>
+    <path d="M 163.899796 180.400301 
+L 211.345739 180.400301 
+L 211.345739 218.416301 
+L 163.899796 218.416301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bdd3eb; stroke: #bdd3eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt31" class="marca"><title>Forma × Fidelidade: ρ = 0,25</title>
+    <path d="M 213.322654 180.400301 
+L 260.768596 180.400301 
+L 260.768596 218.416301 
+L 213.322654 218.416301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bdd3eb; stroke: #bdd3eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt32" class="marca"><title>Forma × Forma: ρ = 1,00</title>
+    <path d="M 262.745511 180.400301 
+L 310.191454 180.400301 
+L 310.191454 218.416301 
+L 262.745511 218.416301 
+z
+" clip-path="url(#p8592133484)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt33" class="marca"><title>Forma × Referências: ρ = 0,18</title>
+    <path d="M 312.168368 180.400301 
+L 359.614311 180.400301 
+L 359.614311 218.416301 
+L 312.168368 218.416301 
+z
+" clip-path="url(#p8592133484)" style="fill: #cbdbec; stroke: #cbdbec; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt34" class="marca"><title>Forma × Dados: ρ = 0,10</title>
+    <path d="M 361.591225 180.400301 
+L 409.037168 180.400301 
+L 409.037168 218.416301 
+L 361.591225 218.416301 
+z
+" clip-path="url(#p8592133484)" style="fill: #dbe4ee; stroke: #dbe4ee; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt35" class="marca"><title>Referências × Nota: ρ = 0,17</title>
+    <path d="M 65.054082 220.000301 
+L 112.500025 220.000301 
+L 112.500025 258.016301 
+L 65.054082 258.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #cddcec; stroke: #cddcec; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt36" class="marca"><title>Referências × Encomenda: ρ = 0,11</title>
+    <path d="M 114.476939 220.000301 
+L 161.922882 220.000301 
+L 161.922882 258.016301 
+L 114.476939 258.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #dae3ed; stroke: #dae3ed; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt37" class="marca"><title>Referências × Mérito: ρ = 0,18</title>
+    <path d="M 163.899796 220.000301 
+L 211.345739 220.000301 
+L 211.345739 258.016301 
+L 163.899796 258.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #cbdbec; stroke: #cbdbec; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt38" class="marca"><title>Referências × Fidelidade: ρ = -0,01</title>
+    <path d="M 213.322654 220.000301 
+L 260.768596 220.000301 
+L 260.768596 258.016301 
+L 213.322654 258.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #efeded; stroke: #efeded; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt39" class="marca"><title>Referências × Forma: ρ = 0,18</title>
+    <path d="M 262.745511 220.000301 
+L 310.191454 220.000301 
+L 310.191454 258.016301 
+L 262.745511 258.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #cbdbec; stroke: #cbdbec; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt40" class="marca"><title>Referências × Referências: ρ = 1,00</title>
+    <path d="M 312.168368 220.000301 
+L 359.614311 220.000301 
+L 359.614311 258.016301 
+L 312.168368 258.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt41" class="marca"><title>Referências × Dados: ρ = 0,05</title>
+    <path d="M 361.591225 220.000301 
+L 409.037168 220.000301 
+L 409.037168 258.016301 
+L 361.591225 258.016301 
+z
+" clip-path="url(#p8592133484)" style="fill: #e5e9ee; stroke: #e5e9ee; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt42" class="marca"><title>Dados × Nota: ρ = 0,15</title>
+    <path d="M 65.054082 259.600301 
+L 112.500025 259.600301 
+L 112.500025 297.616301 
+L 65.054082 297.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #d0deed; stroke: #d0deed; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt43" class="marca"><title>Dados × Encomenda: ρ = 0,04</title>
+    <path d="M 114.476939 259.600301 
+L 161.922882 259.600301 
+L 161.922882 297.616301 
+L 114.476939 297.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #e6eaee; stroke: #e6eaee; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt44" class="marca"><title>Dados × Mérito: ρ = 0,25</title>
+    <path d="M 163.899796 259.600301 
+L 211.345739 259.600301 
+L 211.345739 297.616301 
+L 163.899796 297.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bdd3eb; stroke: #bdd3eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt45" class="marca"><title>Dados × Fidelidade: ρ = 0,26</title>
+    <path d="M 213.322654 259.600301 
+L 260.768596 259.600301 
+L 260.768596 297.616301 
+L 213.322654 297.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #bad1eb; stroke: #bad1eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt46" class="marca"><title>Dados × Forma: ρ = 0,10</title>
+    <path d="M 262.745511 259.600301 
+L 310.191454 259.600301 
+L 310.191454 297.616301 
+L 262.745511 297.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #dbe4ee; stroke: #dbe4ee; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt47" class="marca"><title>Dados × Referências: ρ = 0,05</title>
+    <path d="M 312.168368 259.600301 
+L 359.614311 259.600301 
+L 359.614311 297.616301 
+L 312.168368 297.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #e5e9ee; stroke: #e5e9ee; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt48" class="marca"><title>Dados × Dados: ρ = 1,00</title>
+    <path d="M 361.591225 259.600301 
+L 409.037168 259.600301 
+L 409.037168 297.616301 
+L 361.591225 297.616301 
+z
+" clip-path="url(#p8592133484)" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; fill: #666666" transform="translate(70.267939 319.986961) rotate(-35)">Nota</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; fill: #666666" transform="translate(93.278263 338.481217) rotate(-35)">Encomenda</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; fill: #666666" transform="translate(163.658613 323.806622) rotate(-35)">Mérito</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; fill: #666666" transform="translate(198.043631 334.336231) rotate(-35)">Fidelidade</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; fill: #666666" transform="translate(261.59686 324.442037) rotate(-35)">Forma</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; fill: #666666" transform="translate(290.977371 338.475839) rotate(-35)">Referências</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; fill: #666666" transform="translate(360.429775 324.450999) rotate(-35)">Dados</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.565625" y="44.648438" transform="rotate(-0 60.565625 44.648438)">Nota</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.565625" y="84.248438" transform="rotate(-0 60.565625 84.248438)">Encomenda</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.565625" y="123.848438" transform="rotate(-0 60.565625 123.848438)">Mérito</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.565625" y="163.448438" transform="rotate(-0 60.565625 163.448438)">Fidelidade</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.565625" y="203.048438" transform="rotate(-0 60.565625 203.048438)">Forma</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.565625" y="242.648438" transform="rotate(-0 60.565625 242.648438)">Referências</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="60.565625" y="282.248438" transform="rotate(-0 60.565625 282.248438)">Dados</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="88.777054" y="43.208008" transform="rotate(-0 88.777054 43.208008)">1,00</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="138.199911" y="43.208008" transform="rotate(-0 138.199911 43.208008)">0,81</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="187.622768" y="43.208008" transform="rotate(-0 187.622768 43.208008)">0,90</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="237.045625" y="43.208008" transform="rotate(-0 237.045625 43.208008)">0,35</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="286.468482" y="43.208008" transform="rotate(-0 286.468482 43.208008)">0,24</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="335.891339" y="43.208008" transform="rotate(-0 335.891339 43.208008)">0,17</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="385.314196" y="43.208008" transform="rotate(-0 385.314196 43.208008)">0,15</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="88.777054" y="82.808008" transform="rotate(-0 88.777054 82.808008)">0,81</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="138.199911" y="82.808008" transform="rotate(-0 138.199911 82.808008)">1,00</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="187.622768" y="82.808008" transform="rotate(-0 187.622768 82.808008)">0,73</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="237.045625" y="82.808008" transform="rotate(-0 237.045625 82.808008)">0,17</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="286.468482" y="82.808008" transform="rotate(-0 286.468482 82.808008)">0,28</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="335.891339" y="82.808008" transform="rotate(-0 335.891339 82.808008)">0,11</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="385.314196" y="82.808008" transform="rotate(-0 385.314196 82.808008)">0,04</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="88.777054" y="122.408008" transform="rotate(-0 88.777054 122.408008)">0,90</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="138.199911" y="122.408008" transform="rotate(-0 138.199911 122.408008)">0,73</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="187.622768" y="122.408008" transform="rotate(-0 187.622768 122.408008)">1,00</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="237.045625" y="122.408008" transform="rotate(-0 237.045625 122.408008)">0,42</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="286.468482" y="122.408008" transform="rotate(-0 286.468482 122.408008)">0,24</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="335.891339" y="122.408008" transform="rotate(-0 335.891339 122.408008)">0,18</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="385.314196" y="122.408008" transform="rotate(-0 385.314196 122.408008)">0,25</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="88.777054" y="162.008008" transform="rotate(-0 88.777054 162.008008)">0,35</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="138.199911" y="162.008008" transform="rotate(-0 138.199911 162.008008)">0,17</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="187.622768" y="162.008008" transform="rotate(-0 187.622768 162.008008)">0,42</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="237.045625" y="162.008008" transform="rotate(-0 237.045625 162.008008)">1,00</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="286.468482" y="162.008008" transform="rotate(-0 286.468482 162.008008)">0,25</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="335.891339" y="162.008008" transform="rotate(-0 335.891339 162.008008)">-0,01</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="385.314196" y="162.008008" transform="rotate(-0 385.314196 162.008008)">0,26</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="88.777054" y="201.608008" transform="rotate(-0 88.777054 201.608008)">0,24</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="138.199911" y="201.608008" transform="rotate(-0 138.199911 201.608008)">0,28</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="187.622768" y="201.608008" transform="rotate(-0 187.622768 201.608008)">0,24</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="237.045625" y="201.608008" transform="rotate(-0 237.045625 201.608008)">0,25</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="286.468482" y="201.608008" transform="rotate(-0 286.468482 201.608008)">1,00</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="335.891339" y="201.608008" transform="rotate(-0 335.891339 201.608008)">0,18</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="385.314196" y="201.608008" transform="rotate(-0 385.314196 201.608008)">0,10</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="88.777054" y="241.208008" transform="rotate(-0 88.777054 241.208008)">0,17</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="138.199911" y="241.208008" transform="rotate(-0 138.199911 241.208008)">0,11</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="187.622768" y="241.208008" transform="rotate(-0 187.622768 241.208008)">0,18</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="237.045625" y="241.208008" transform="rotate(-0 237.045625 241.208008)">-0,01</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="286.468482" y="241.208008" transform="rotate(-0 286.468482 241.208008)">0,18</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="335.891339" y="241.208008" transform="rotate(-0 335.891339 241.208008)">1,00</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="385.314196" y="241.208008" transform="rotate(-0 385.314196 241.208008)">0,05</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="88.777054" y="280.808008" transform="rotate(-0 88.777054 280.808008)">0,15</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="138.199911" y="280.808008" transform="rotate(-0 138.199911 280.808008)">0,04</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="187.622768" y="280.808008" transform="rotate(-0 187.622768 280.808008)">0,25</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="237.045625" y="280.808008" transform="rotate(-0 237.045625 280.808008)">0,26</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="286.468482" y="280.808008" transform="rotate(-0 286.468482 280.808008)">0,10</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="335.891339" y="280.808008" transform="rotate(-0 335.891339 280.808008)">0,05</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="385.314196" y="280.808008" transform="rotate(-0 385.314196 280.808008)">1,00</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="64.065625" y="15.208301" transform="rotate(-0 64.065625 15.208301)">A nota acompanha encomenda e mérito (ρ de Spearman, 33 avaliações)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8592133484">
+   <rect x="64.065625" y="21.208301" width="345.96" height="277.2"/>
+  </clipPath>
+ </defs>
+</svg>

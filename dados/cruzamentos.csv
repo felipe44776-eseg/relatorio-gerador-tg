@@ -1,0 +1,22 @@
+﻿cruzamento;n;rho;p
+Nota final × custo acumulado de geração;14;0,1;0,727
+Nota v1 × custo da v1;14;0,06;0,839
+Nota do juiz × medidor interno;33;0,21;0,237
+Nota × razão páginas entregues/pedidas;33;-0,03;0,859
+Nota × taxa de fidelidade;33;0,18;0,328
+Nota × % de referências com erro;33;0,19;0,296
+Nota × % do corpus com texto integral;33;0,22;0,21
+Nota × obras com PDF no pacote do juiz;33;0,2;0,259
+Nota × pendências abertas;33;-0,15;0,412
+Nota × tamanho do corpus;33;-0,03;0,886
+Ganho de nota (v1→final) × PDFs importados;14;-0,08;0,774
+Ganho de nota × custo da pós-produção;14;0,15;0,604
+Ganho de nota × nota da v1;14;-0,11;0,712
+Custo do juiz × palavras do trabalho;33;0,42;0,015
+Tempo do juiz × palavras do trabalho;33;0,53;0,002
+Nota × critério Encomenda;33;0,81;0,0
+Nota × critério Fidelidade;33;0,35;0,044
+Nota × critério Dados;33;0,15;0,402
+Nota × critério Referências;33;0,17;0,356
+Nota × critério Mérito;33;0,9;0,0
+Nota × critério Forma;33;0,24;0,171

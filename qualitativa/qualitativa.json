@@ -1,0 +1,799 @@
+[
+ {
+  "final": 25,
+  "original": 9,
+  "dimensoes": {
+   "aderencia": "adequada",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "adequada"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Inserir quadro com os 16 estudos ou 37 membranas (suporte, camada intermediária, deposição, espessura, T, ΔP, seletividade, R) no lugar da prosa de 4.1 e 4.3 e derivar o Quadro 1 do corpus",
+   "Reescrever a seção 5 e o resumo a partir da pergunta da docente: suportes, depois influência como efeito do conjunto suporte e camadas",
+   "Descrever na seção 3 as expressões, datas, funil e motivos de exclusão (já registrados) e corrigir 'fixados antes da busca'",
+   "Cortar a maior parte das contagens do OpenAlex (Figuras 4 e 5 e frases em 2.3, 2.4.1, 4.4 e 4.5)",
+   "Corrigir remissão a 3.2, chamada duplicada, subscritos, paginação citada e aplicar critério único à razão R e às faixas"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "Pergunta trocada por comparação estatística entre classes com regra inviável para o corpus, prevista 'não avaliável' pelo crítico"
+   },
+   {
+    "etapa": "e2",
+    "problema": "Metade das obras sem texto integral na v1; PDFs só obtidos depois da entrega"
+   },
+   {
+    "etapa": "eD",
+    "problema": "Contagens bibliométricas forçadas na seção de resultados como frases sem função"
+   },
+   {
+    "etapa": "e4",
+    "problema": "Revisão sem quadro de extração dos estudos"
+   },
+   {
+    "etapa": "eP",
+    "problema": "Remendo sobre o desenho antigo, com remissão a numeração interna e página do PDF em vez da do periódico"
+   },
+   {
+    "etapa": "e7",
+    "problema": "Protocolo e funil de busca registrados não entram no texto"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0025.md"
+ },
+ {
+  "final": 40,
+  "original": 40,
+  "dimensoes": {
+   "aderencia": "adequada",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Reescrever o capítulo 4 e a 5.1 em prosa direta, com glossário, uma ressalva por seção e quadro de síntese sem símbolos",
+   "Completar a 3.2 com o funil (710/112/520/35/17) e as consultas guardadas pela e2",
+   "Baixar os 12 PDFs de acesso aberto bloqueados e refazer a contagem de obras diretas antes de manter a leitura ampla",
+   "Cortar as menções rituais ao IPCA e ao OpenAlex e usar a PMC de 2015 a 2025 para responder à P1",
+   "Numerar os dois quadros do capítulo 4, corrigir o Apêndice B e resolver a frase de fiore2016 (aspas e p. 25)"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "regra de classe direta com mínimo de três obras fixada sem teste de viabilidade do corpus; resultado nulo previsível"
+   },
+   {
+    "etapa": "e2",
+    "problema": "18 de 35 obras só com resumo, 12 com cópia aberta bloqueada, sem pedido ao humano nem alerta de concentração na LC Waikiki"
+   },
+   {
+    "etapa": "eD",
+    "problema": "Analista recebeu só os últimos 30 meses das séries (desde 2023-07), embora os CSV cubram 2015 a 2025"
+   },
+   {
+    "etapa": "e4",
+    "problema": "redator sem o funil e as consultas da e2; garantia de dados força citar séries em quase todo parágrafo"
+   },
+   {
+    "etapa": "e5",
+    "problema": "três rodadas acumularam ressalvas sem lente de legibilidade; bloqueante de similaridade da rodada 3 aceito e não aplicado"
+   },
+   {
+    "etapa": "e7",
+    "problema": "quadros do redator no capítulo 4 sem número e fora da lista; entrega com medidor 57"
+   }
+  ],
+  "concordaJuiz": "sem avaliacao",
+  "arquivo": "0040.md"
+ },
+ {
+  "final": 41,
+  "original": 10,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "fraca",
+   "forma": "fraca"
+  },
+  "pronto": "nao",
+  "melhorias": [
+   "Executar o protocolo (busca registrada, edições do IRDS e documentos T2/T3 até o mínimo de oito) ou reescrever como estudo de caso do documento da IBM",
+   "Converter as cinco rotas da seção 2.2 em resultado e resposta a 'quais fatores' nas Considerações finais",
+   "Alinhar o Quadro 1 ao texto da 4.1, numerar o mapa da 4.2 e corrigir o Resumo",
+   "Publicar em apêndice o livro de códigos (Q1–Q7, M1–M5, H0–H3) e o registro da busca",
+   "Reduzir o OpenAlex a um parágrafo e uma figura e reescrever 2.1 e 2.2 em prosa legível"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "pergunta comparativa fixada sem teste de viabilidade do corpus primário"
+   },
+   {
+    "etapa": "e2",
+    "problema": "busca não alcança literatura cinzenta (IRDS) e não há bloqueio com corpus abaixo do mínimo"
+   },
+   {
+    "etapa": "eP",
+    "problema": "parágrafo 4.1 reescrito sem reconferir o Quadro 1 da e6, gerando contradição"
+   },
+   {
+    "etapa": "eD",
+    "problema": "séries bibliométricas periféricas cobradas na seção 4 pelo checklist, com ressalva repetida"
+   },
+   {
+    "etapa": "e7",
+    "problema": "medidor 98/100 sem item para objetivos não executados"
+   },
+   {
+    "etapa": "e5",
+    "problema": "edições sucessivas comprimiram a prosa sem lente de legibilidade"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0041.md"
+ },
+ {
+  "final": 42,
+  "original": 11,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Inserir na 4.1 a matriz categoria × gargalo anunciada, com E1–E5 definidos e recalculada com jung2023 e sha2024",
+   "Refazer ou retirar o Apêndice B, anterior à pós-produção e em contradição com o corpo (critérios, 16 estudos, 1 lacuna, ids internos)",
+   "Eliminar as cinco remissões a figuras e tabela inexistentes e reduzir as séries do OpenAlex e do Banco Mundial a contexto",
+   "Reenquadrar título e pergunta em plataformas embarcadas ou reabrir a busca no estrato assistivo sem o filtro de memória",
+   "Registrar a busca e definir operacionalmente C1 e C3, julgando o C2 por estratégia"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "recorte assistivo fixado sem sondar a interseção memória × assistiva"
+   },
+   {
+    "etapa": "e2",
+    "problema": "filtro por termo de memória esvaziou o estrato assistivo, sem fluxo registrado"
+   },
+   {
+    "etapa": "eA",
+    "problema": "artefato não refeito depois dos PDFs da pós-produção; apêndice com ids internos"
+   },
+   {
+    "etapa": "e6",
+    "problema": "tabela e figuras anunciadas no texto não geradas, sem detecção no checklist"
+   },
+   {
+    "etapa": "e3",
+    "problema": "regras de inclusão e codificação alteradas na leitura sem ponto de controle nem reaplicação"
+   },
+   {
+    "etapa": "e7",
+    "problema": "medidor 100/100 sem item de coerência corpo × apêndice e remissões resolvidas"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0042.md"
+ },
+ {
+  "final": 43,
+  "original": 12,
+  "dimensoes": {
+   "aderencia": "adequada",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "adequada",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Reenquadrar como proposta de escala com aplicação exploratória, com critério de seleção declarado, hipóteses movidas para trabalhos futuros e Resumo sem frases de frequência",
+   "Unificar as contagens de estudos (13/16/19), corrigir o estrato de bromberger2024 na 4.4 e resolver 'Figura [n]'",
+   "Ampliar o Quadro 1 aos 19 estudos com estrato, nível, condições e força da afirmação",
+   "Ancorar MTBF, MTTR e disponibilidade em obra de confiabilidade e situar a escala N1–N4 na literatura de níveis de evidência",
+   "Tornar a seção 3 legível com um quadro de códigos e prosa sem siglas encadeadas"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "pergunta que exige revisão sistemática completa, incompatível com o corpus do pipeline"
+   },
+   {
+    "etapa": "e2",
+    "problema": "corpus sem obra de referência em confiabilidade e concentrado em teses"
+   },
+   {
+    "etapa": "eP",
+    "problema": "rodada com 11 PDFs alterou parágrafos sem reconciliar contagens entre seções"
+   },
+   {
+    "etapa": "e7",
+    "problema": "marcador 'Figura [n]' vazou e checklist o deu como conforme; medidor 98/100 sem item de objetivo respondido"
+   },
+   {
+    "etapa": "e4",
+    "problema": "título 'Teste de H1 e H2' planejado como se houvesse execução"
+   },
+   {
+    "etapa": "eD",
+    "problema": "listas de termos das séries não documentadas no apêndice"
+   }
+  ],
+  "concordaJuiz": "parcial",
+  "arquivo": "0043.md"
+ },
+ {
+  "final": 44,
+  "original": 13,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "fraca",
+   "dados": "fraca",
+   "merito": "fraca",
+   "forma": "adequada"
+  },
+  "pronto": "nao",
+  "melhorias": [
+   "Incorporar Reis e Housley, Rocha Filho e a documentação do Google Cloud, redefinindo engenharia de dados além dos pipelines",
+   "Identificar as nove obras e publicar a matriz obra × dimensão, aplicando os critérios (2) e (3) a todas",
+   "Responder ao 'quanto' com um quadro dos ganhos relatados pelas fontes, com ressalvas",
+   "Corrigir remissões (Quadro 3, condições a–c, chamadas narrativas), retirar o parágrafo final da 5.3 e corrigir a Figura 1 e o Quadro 1",
+   "Reduzir as séries do OpenAlex a contexto e reescrever a 3.2 em prosa legível"
+  ],
+  "causas": [
+   {
+    "etapa": "e2",
+    "problema": "obrigatórias sem DOI viraram pendência e ficaram fora sem busca por título, ISBN ou URL"
+   },
+   {
+    "etapa": "e1",
+    "problema": "pergunta estreitada para heterogeneidade em ETL, trocando 'o quanto' por 'como'"
+   },
+   {
+    "etapa": "e3",
+    "problema": "corpus abaixo do mínimo sem executar a ampliação declarada; critérios aplicados depois da leitura"
+   },
+   {
+    "etapa": "e4",
+    "problema": "redação perdeu a identidade de quatro obras do corpus"
+   },
+   {
+    "etapa": "eP",
+    "problema": "correções da Figura 1 e do Quadro 1 não aplicáveis pela pós-produção"
+   },
+   {
+    "etapa": "e7",
+    "problema": "medidor 98/100 sem itens de obrigatórias usadas e corpus nomeado"
+   }
+  ],
+  "concordaJuiz": "parcial",
+  "arquivo": "0044.md"
+ },
+ {
+  "final": 45,
+  "original": 14,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "fraca",
+   "forma": "fraca"
+  },
+  "pronto": "nao",
+  "melhorias": [
+   "Coletar contratos da Kalshi/Polymarket sobre o Copom, expectativas do Focus por reunião e comunicados de 2025-2026 e refazer a seção 4",
+   "Sem coleta, reenquadrar como proposta de protocolo e reduzir a seção 4 a uma página de verificação do instrumento",
+   "Datar as quatro altas da Selic de 2025 com a série já baixada e trocar o indicador máximo = mínimo do Quadro 4",
+   "Trocar os zeros da Tabela 2 por n/d e retirar remissões a tabelas inexistentes",
+   "Remover o vocabulário do processo (acervo desta versão, nesta versão, A1 cenário base) e as ressalvas repetidas"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "desenho empírico aprovado sem checar se os dados centrais são alcançáveis"
+   },
+   {
+    "etapa": "eD",
+    "problema": "obrigatória de dados tratada como obra sem DOI; sem adapters para preços de mercados de predição e Focus do BCB; menu sem análise de mudanças de patamar"
+   },
+   {
+    "etapa": "eA",
+    "problema": "artefato grava 0 para métrica indefinida e a pós-produção não corrige tabelas"
+   },
+   {
+    "etapa": "e5",
+    "problema": "vocabulário interno e remissões a tabelas inexistentes passam pela revisão"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0045.md"
+ },
+ {
+  "final": 46,
+  "original": 15,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "fraca",
+   "forma": "fraca"
+  },
+  "pronto": "nao",
+  "melhorias": [
+   "Trocar a revisão sistemática incompleta por pesquisa bibliográfica que estratifique por densidade em vez de excluir, recolocando Ahmadi, Bonnie e Oltmanns na síntese",
+   "Acrescentar seção de custo e impacto ambiental com os valores já lidos (Haghshenas, Bonnie, Oltmanns, Muneeshwaran)",
+   "Extrair a comparação pareada a 34 °C de Ramakrishnan e os valores do resumo de Heydari 2022",
+   "Reduzir as contagens do OpenAlex a um parágrafo ou trocá-las por dados do setor",
+   "Corrigir remissões à seção 3.2 inexistente e a contradição sobre os estudos incluídos por desvio"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "protocolo sistemático com critérios restritivos aprovado sem estimar rendimento nem cobrar todos os eixos da encomenda"
+   },
+   {
+    "etapa": "e4",
+    "problema": "redator não recebe o funil do levantamento e afirma que a busca não foi registrada"
+   },
+   {
+    "etapa": "e3",
+    "problema": "fichamento não extraiu os valores centrais das obras lidas"
+   },
+   {
+    "etapa": "eD",
+    "problema": "sem série pertinente, o painel virou bibliometria que ocupa o texto"
+   },
+   {
+    "etapa": "e5",
+    "problema": "remissões a seção inexistente e contradição entre texto e quadro passaram"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0046.md"
+ },
+ {
+  "final": 47,
+  "original": 16,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "forte",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Acrescentar seção que trate da RPA na migração planilha-Power BI, ler Gomes (2025) e trocar o título por um que descreva o artigo",
+   "Incluir Oliveira (2024) e Ribeiro (2024), obrigatórias, nas contagens das seções 4.1 e 4.2",
+   "Refazer o Quadro 1 com os oito ganhos estimados e corrigir as contagens que não fecham",
+   "Registrar strings, datas e funil da busca na seção 3",
+   "Retirar as Figuras 1 e 2 e a comparação Brasil/Portugal"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "reformulação afastou o termo central da encomenda (RPA) sem objetivo que o tratasse"
+   },
+   {
+    "etapa": "e2",
+    "problema": "obrigatórias sem DOI ficaram fora do levantamento e das contagens"
+   },
+   {
+    "etapa": "eP",
+    "problema": "estudos acrescentados atualizaram o texto, mas não o Quadro 1 nem frases antigas"
+   },
+   {
+    "etapa": "e5",
+    "problema": "sem lente de consistência numérica entre resumo, texto, quadro e conclusão"
+   },
+   {
+    "etapa": "eD",
+    "problema": "sem série pertinente, o painel virou bibliometria"
+   }
+  ],
+  "concordaJuiz": "parcial",
+  "arquivo": "0047.md"
+ },
+ {
+  "final": 48,
+  "original": 17,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "forte",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "nao",
+  "melhorias": [
+   "Acrescentar seções sobre evolução do investimento em P&D nuclear e percepção pública, reduzindo o tório a uma seção do potencial",
+   "Tratar as três obras obrigatórias ou declarar por que ficaram fora",
+   "Corrigir o Quadro 1 (emissões cerca de 4%, ganho de queima de 17,9%, grau de projeção nos rejeitos)",
+   "Codificar os cinco textos integrais não codificados e extrair a radiotoxicidade por horizonte de Stauff e Zhang",
+   "Reescrever a seção 4 sem o vocabulário de codificação e sem remissões à seção 3.2 inexistente"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "objetivos explícitos do solicitante descartados com uma oração e tema estreitado ao tório"
+   },
+   {
+    "etapa": "e2",
+    "problema": "obrigatórias sem DOI não entraram no corpus nem foram declaradas no texto"
+   },
+   {
+    "etapa": "eD",
+    "problema": "painel bibliométrico em vez de séries de investimento e opinião pública"
+   },
+   {
+    "etapa": "e3",
+    "problema": "textos integrais lidos e não codificados; métrica central de rejeitos não extraída"
+   },
+   {
+    "etapa": "eP",
+    "problema": "PDFs novos mudaram o texto, mas o Quadro 1 não foi refeito"
+   }
+  ],
+  "concordaJuiz": "parcial",
+  "arquivo": "0048.md"
+ },
+ {
+  "final": 49,
+  "original": 8,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "fraca",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "fraca",
+   "forma": "fraca"
+  },
+  "pronto": "nao",
+  "melhorias": [
+   "Codificar Klostermeyer et al. (2024) como exceção ao idioma e reescrever 4.3 a 4.5 com o que ela traz",
+   "Construir a matriz e as contagens com o material existente ou reduzir os objetivos a OE1-OE3, retirando 'Tabela n', 'nesta versão' e o futuro da 4.5",
+   "Reescrever a 3.2 com o funil real da busca (773/520/35) e uma contagem única do acervo",
+   "Criar quadro de recomendações por etapa e destinatário com nível de evidência e abrir a 5.1 por ele",
+   "Reduzir o painel do OpenAlex a 1.4 e 4.1, cortar médias repetidas e incluir lista de siglas"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "pergunta prática trocada por protocolo de codificação inexecutável pelo pipeline (orientador, normas, matriz), aprovado com 10 ressalvas"
+   },
+   {
+    "etapa": "e2",
+    "problema": "obrigatória não recuperada (sem DOI) e filtro pt aplicado contra ela"
+   },
+   {
+    "etapa": "eP",
+    "problema": "obrigatória lida na pós-produção, mas recusada nos resultados para preservar o critério de idioma"
+   },
+   {
+    "etapa": "e4",
+    "problema": "funil da e2 não chega ao redator do capítulo 3 e da 4.1"
+   },
+   {
+    "etapa": "eD",
+    "problema": "indicadores bibliométricos colados e repetidos em quase todas as seções"
+   },
+   {
+    "etapa": "e7",
+    "problema": "marcadores de bastidor ('Tabela n', 'nesta versão') não barrados"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0049.md"
+ },
+ {
+  "final": 50,
+  "original": 18,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "nao",
+  "melhorias": [
+   "Aplicar os critérios da seção 3 ao levantamento já feito e listar o corpus, ou reescrever o método como revisão narrativa sem os cinco [PENDENTE]",
+   "Entregar um protótipo mínimo de simulador com os três fatores em N2, ou trocar o título",
+   "Refazer o Quadro 2 só com os pares em N2 (Hosseinpanahi, Hao, Laman)",
+   "Ler Mohammed (2022), justificar a exclusão de El Harraki (2024) e classificar Mota dos Santos (2026) e Peng (2023)",
+   "Reduzir o Apêndice B ao que o corpo usa, citá-lo na 4.3 e corrigir o ano 2027"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "método documental com protocolo que o pipeline não executa, para uma encomenda que pedia modelo e simulação"
+   },
+   {
+    "etapa": "e2",
+    "problema": "a seleção real (30 de 240) não segue nem registra o protocolo do e1"
+   },
+   {
+    "etapa": "e0",
+    "problema": "obrigatórias escritas em várias linhas viraram itens separados; Mohammed (2022) nunca entrou no corpus"
+   },
+   {
+    "etapa": "eA",
+    "problema": "artefato sem função no argumento, com métricas constantes, identificadores internos e ano 2027"
+   },
+   {
+    "etapa": "eP",
+    "problema": "a pós-produção não edita quadros e a regra de dado do setor bloqueia cortes; o Quadro 2 ficou contraditório"
+   }
+  ],
+  "concordaJuiz": "parcial",
+  "arquivo": "0050.md"
+ },
+ {
+  "final": 51,
+  "original": 21,
+  "dimensoes": {
+   "aderencia": "adequada",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "adequada",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Apresentar a matriz de decisão como quadro de 4 famílias por 5 faixas, no lugar do parágrafo célula a célula da seção 4.4",
+   "Registrar os limiares abertos do corpus (Min, Alissa) e separar no resumo evidência de efeito da regra acima de 40 kW/rack",
+   "Ler as doze obras excluídas e registrar descritores, datas e contagens da busca",
+   "Admitir comparações relativas de custo no mesmo estudo (Min, Heydari 2023, Zhou, Ljungdahl)",
+   "Discutir a plausibilidade do resultado do ar em Mohammed e corrigir as contagens 15/3 contra 14/4"
+  ],
+  "causas": [
+   {
+    "etapa": "e2",
+    "problema": "doze registros sem texto excluídos sem tentativa de acesso registrada"
+   },
+   {
+    "etapa": "e1",
+    "problema": "regra de célula com faixa aberta gera lacuna na alta densidade por construção"
+   },
+   {
+    "etapa": "e6",
+    "problema": "a matriz prometida no objetivo não virou quadro"
+   },
+   {
+    "etapa": "eP",
+    "problema": "PDFs novos mudaram as contagens e as seções 4.1 e 5 ficaram divergentes"
+   },
+   {
+    "etapa": "eD",
+    "problema": "painel reduzido a uma contagem do OpenAlex"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0051.md"
+ },
+ {
+  "final": 52,
+  "original": 19,
+  "dimensoes": {
+   "aderencia": "adequada",
+   "problema": "forte",
+   "metodo": "fraca",
+   "fontes": "adequada",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Transformar o quadro-síntese da 4.5 em quadro e incluir na 4.1 um diagrama do fluxo com números reconciliados com a 5.2",
+   "Anexar strings, datas e funil do levantamento, ou rebaixar para revisão narrativa com codificação",
+   "Inventariar na 4.2 as práticas de fim de coleção que as próprias fontes descrevem",
+   "Ler as séries de 2015 a 2025 uma só vez e cortar as dez remissões a figuras inexistentes",
+   "Conferir a descrição do experimento de Gallien antes de manter a recomendação prática"
+  ],
+  "causas": [
+   {
+    "etapa": "eD",
+    "problema": "o Analista viu séries mensais truncadas em julho de 2023, embora os CSVs comecem em 2015"
+   },
+   {
+    "etapa": "e6",
+    "problema": "o texto anuncia figuras de vendas, IPCA e produção que não entraram no documento"
+   },
+   {
+    "etapa": "eP",
+    "problema": "o editor não cria quadro e a regra de dado do setor barra cortes; o quadro-síntese virou parágrafo"
+   },
+   {
+    "etapa": "e2",
+    "problema": "strings, datas e funil do levantamento não chegam ao texto"
+   },
+   {
+    "etapa": "e1",
+    "problema": "o protocolo prevê controles humanos (recodificação, orientação) que o pipeline não executa"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0052.md"
+ },
+ {
+  "final": 53,
+  "original": 22,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "forte",
+   "metodo": "fraca",
+   "fontes": "forte",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "fraca"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Refazer o Quadro 2 e a frase de 4.2.1 com L5–L7 e L15 e alinhar os rótulos divergentes (L3, M1, M4) em 4.3.2, 4.5 e 5.3",
+   "Inserir no capítulo 3 ou em apêndice as expressões, datas e funil da busca (já registrados no levantamento) e a matriz das partes I e II como quadro, com a lista do corpus",
+   "Trocar o título da capa (estudo de caso, Kalshy) por um que descreva a revisão entregue e dizer o que o caso exigiria",
+   "Substituir juros de empréstimos e contagens do OpenAlex pela leitura agregada da meta Selic em 4.4 (52 alterações, 22 acima de 50 pb) e, se possível, persistência ou Focus × decisão",
+   "Cortar repetições (reunião de setembro de 2024, aberturas e fechos de capítulo) e reunir os códigos num glossário"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "Caso trocado por revisão com aparato próprio e sem a verificação primária da lista de contratos, que deveria virar pendência humana"
+   },
+   {
+    "etapa": "e7",
+    "problema": "Título congelado do cadastro, em contradição com o método e com a grafia correta"
+   },
+   {
+    "etapa": "e2",
+    "problema": "Consultas, datas e funil registrados não chegam à redação; a pós-produção recusou supri-los"
+   },
+   {
+    "etapa": "eD",
+    "problema": "Sem séries do BCB (Focus) ou de derivativos; leitura da meta Selic recusada e série de empréstimos irrelevante aceita"
+   },
+   {
+    "etapa": "eP",
+    "problema": "Edições parágrafo a parágrafo sem reconciliar quadros e rótulos: Quadro 2 contradiz o texto"
+   },
+   {
+    "etapa": "e4",
+    "problema": "Matriz em prosa e excesso de códigos internos"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0053.md"
+ },
+ {
+  "final": 54,
+  "original": 23,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "adequada",
+   "metodo": "fraca",
+   "fontes": "fraca",
+   "dados": "adequada",
+   "merito": "fraca",
+   "forma": "adequada"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Responder à pergunta com quadro por origem dos controles candidatos, com tipo de evidência e condição do critério",
+   "Incluir Klostermeyer et al. (2024) no corpus como P1, com seus controles, e reescrever 2.3 e 4.3",
+   "Reescrever a seção 3 com o funil real (308/240/18) e apresentar a contagem por origem e categoria",
+   "Graduar o critério de transposição em níveis, para admitir acesso ao código-fonte e NDA como associações análogas",
+   "Tirar números do OpenAlex dos parágrafos sobre controles, corrigir 'classifica como português' e reduzir os códigos A/F/AF/N/X"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "recorte pt mantido apesar de sondagem vazia e critério de transposição binário travado"
+   },
+   {
+    "etapa": "e2",
+    "problema": "obrigatória não recuperada (sem DOI) e corpus sem obra de jogos"
+   },
+   {
+    "etapa": "eP",
+    "problema": "controles da obrigatória recusados nos resultados por causa do critério de idioma"
+   },
+   {
+    "etapa": "e4",
+    "problema": "funil da e2 não chega ao redator da metodologia"
+   },
+   {
+    "etapa": "e5",
+    "problema": "nenhuma lente confronta a resposta com a pergunta do solicitante"
+   },
+   {
+    "etapa": "eD",
+    "problema": "séries sem filtro de idioma rotuladas como em português e números colados em parágrafos alheios"
+   }
+  ],
+  "concordaJuiz": "sim",
+  "arquivo": "0054.md"
+ },
+ {
+  "final": 55,
+  "original": 55,
+  "dimensoes": {
+   "aderencia": "fraca",
+   "problema": "forte",
+   "metodo": "adequada",
+   "fontes": "fraca",
+   "dados": "fraca",
+   "merito": "adequada",
+   "forma": "adequada"
+  },
+  "pronto": "com ajustes",
+  "melhorias": [
+   "Trocar o título por um que não antecipe o resultado, com aval da docente",
+   "Levar as nove obrigatórias à seção 2 (Bowen e Carroll na 2.1; Ghemawat e Haddad e Tenca na 2.2; Ethos, Bicalho e Lourenço e Schröder na 2.3)",
+   "Tornar simétrico o critério de veredito e, se Serpa e Hubner caírem para parcial, escrever H1 não corroborada",
+   "Pôr na seção 3 e na 4.1 o funil (138/15/118/20/6) e as consultas guardadas",
+   "Reduzir o OpenAlex a um parágrafo e à Figura 2 e corrigir a leitura do 12,2%"
+  ],
+  "causas": [
+   {
+    "etapa": "e1",
+    "problema": "recorte excluiu as formulações anteriores a 2000, inclusive as obrigatórias Bowen e Carroll; H1 operacionalizada de forma assimétrica"
+   },
+   {
+    "etapa": "e2",
+    "problema": "obrigatória sem DOI vira pendência e não entra no corpus: 7 de 9 nunca chegaram à redação, e Carroll, só com resumo, não foi cobrado"
+   },
+   {
+    "etapa": "e7",
+    "problema": "título congelado da encomenda mantido apesar da recomendação da e1 e da conclusão contrária"
+   },
+   {
+    "etapa": "e4",
+    "problema": "redator sem funil.json e consultas.json, embora o plano pedisse registros por base"
+   },
+   {
+    "etapa": "eD",
+    "problema": "contagens do OpenAlex periféricas repetidas na seção 4; leituras a conferir da lente de dados não aplicadas"
+   }
+  ],
+  "concordaJuiz": "sem avaliacao",
+  "arquivo": "0055.md"
+ }
+]

@@ -1,0 +1,373 @@
+<svg role="img" aria-label="Barras horizontais: custo equivalente dos 12 agentes mais caros" xmlns:xlink="http://www.w3.org/1999/xlink" width="581.468785pt" height="341.077973pt" viewBox="0 0 581.468785 341.077973" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T21:37:13.311029</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 341.077973 
+L 581.468785 341.077973 
+L 581.468785 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 105.745625 303.571528 
+L 552.145625 303.571528 
+L 552.145625 21.936328 
+L 105.745625 21.936328 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 105.745625 303.571528 
+L 105.745625 21.936328 
+" clip-path="url(#p52dd4bcc0e)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m2d53bd8452" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2d53bd8452" x="105.745625" y="303.571528" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="105.745625" y="317.851802" transform="rotate(-0 105.745625 317.851802)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 170.048549 303.571528 
+L 170.048549 21.936328 
+" clip-path="url(#p52dd4bcc0e)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m2d53bd8452" x="170.048549" y="303.571528" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="170.048549" y="317.851802" transform="rotate(-0 170.048549 317.851802)">200</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 234.351472 303.571528 
+L 234.351472 21.936328 
+" clip-path="url(#p52dd4bcc0e)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m2d53bd8452" x="234.351472" y="303.571528" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="234.351472" y="317.851802" transform="rotate(-0 234.351472 317.851802)">400</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 298.654396 303.571528 
+L 298.654396 21.936328 
+" clip-path="url(#p52dd4bcc0e)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m2d53bd8452" x="298.654396" y="303.571528" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="298.654396" y="317.851802" transform="rotate(-0 298.654396 317.851802)">600</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 362.957319 303.571528 
+L 362.957319 21.936328 
+" clip-path="url(#p52dd4bcc0e)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m2d53bd8452" x="362.957319" y="303.571528" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="362.957319" y="317.851802" transform="rotate(-0 362.957319 317.851802)">800</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 427.260243 303.571528 
+L 427.260243 21.936328 
+" clip-path="url(#p52dd4bcc0e)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m2d53bd8452" x="427.260243" y="303.571528" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="427.260243" y="317.851802" transform="rotate(-0 427.260243 317.851802)">1.000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 491.563166 303.571528 
+L 491.563166 21.936328 
+" clip-path="url(#p52dd4bcc0e)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m2d53bd8452" x="491.563166" y="303.571528" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="491.563166" y="317.851802" transform="rotate(-0 491.563166 317.851802)">1.200</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="328.945625" y="331.773481" transform="rotate(-0 328.945625 331.773481)">US$ equivalentes</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="287.215593" transform="rotate(-0 102.245625 287.215593)">critico-fichas</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_16"/>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="265.181858" transform="rotate(-0 102.245625 265.181858)">avaliador-pos</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17"/>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="243.148123" transform="rotate(-0 102.245625 243.148123)">sintetizador</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18"/>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="221.114389" transform="rotate(-0 102.245625 221.114389)">revisor-argumento</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="199.080654" transform="rotate(-0 102.245625 199.080654)">leitor</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_20"/>
+     <g id="text_14">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="177.046919" transform="rotate(-0 102.245625 177.046919)">revisor-fontes</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_21"/>
+     <g id="text_15">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="155.013184" transform="rotate(-0 102.245625 155.013184)">orientador-projeto</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_22"/>
+     <g id="text_16">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="132.979449" transform="rotate(-0 102.245625 132.979449)">fichador</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_23"/>
+     <g id="text_17">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="110.945714" transform="rotate(-0 102.245625 110.945714)">arquiteto-argumentativo</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_24"/>
+     <g id="text_18">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="88.911979" transform="rotate(-0 102.245625 88.911979)">editor-pos</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_25"/>
+     <g id="text_19">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="66.878244" transform="rotate(-0 102.245625 66.878244)">redator</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_26"/>
+     <g id="text_20">
+      <text style="font-size: 9px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="102.245625" y="44.844509" transform="rotate(-0 102.245625 44.844509)">editor</text>
+     </g>
+    </g>
+   </g>
+   <g id="tt0" class="marca"><title>critico-fichas: US$ 108 eq. · 57 chamadas (com as tentativas que falharam) · 6,2 min por chamada concluída</title>
+    <path d="M 105.745625 290.769928 
+L 140.568208 290.769928 
+L 140.568208 277.109012 
+L 105.745625 277.109012 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt1" class="marca"><title>avaliador-pos: US$ 109 eq. · 50 chamadas (com as tentativas que falharam) · 10,3 min por chamada concluída</title>
+    <path d="M 105.745625 268.736193 
+L 140.833347 268.736193 
+L 140.833347 255.075278 
+L 105.745625 255.075278 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt2" class="marca"><title>sintetizador: US$ 146 eq. · 60 chamadas (com as tentativas que falharam) · 11,1 min por chamada concluída</title>
+    <path d="M 105.745625 246.702458 
+L 152.686401 246.702458 
+L 152.686401 233.041543 
+L 105.745625 233.041543 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt3" class="marca"><title>revisor-argumento: US$ 186 eq. · 296 chamadas (com as tentativas que falharam) · 4,2 min por chamada concluída</title>
+    <path d="M 105.745625 224.668723 
+L 165.561782 224.668723 
+L 165.561782 211.007808 
+L 105.745625 211.007808 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt4" class="marca"><title>leitor: US$ 198 eq. · 416 chamadas (com as tentativas que falharam) · 1,6 min por chamada concluída</title>
+    <path d="M 105.745625 202.634988 
+L 169.482545 202.634988 
+L 169.482545 188.974073 
+L 105.745625 188.974073 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt5" class="marca"><title>revisor-fontes: US$ 202 eq. · 296 chamadas (com as tentativas que falharam) · 1,1 min por chamada concluída</title>
+    <path d="M 105.745625 180.601253 
+L 170.758265 180.601253 
+L 170.758265 166.940338 
+L 105.745625 166.940338 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt6" class="marca"><title>orientador-projeto: US$ 203 eq. · 77 chamadas (com as tentativas que falharam) · 19,2 min por chamada concluída</title>
+    <path d="M 105.745625 158.567518 
+L 170.896306 158.567518 
+L 170.896306 144.906603 
+L 105.745625 144.906603 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt7" class="marca"><title>fichador: US$ 401 eq. · 441 chamadas (com as tentativas que falharam) · 4,1 min por chamada concluída</title>
+    <path d="M 105.745625 136.533784 
+L 234.797112 136.533784 
+L 234.797112 122.872868 
+L 105.745625 122.872868 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt8" class="marca"><title>arquiteto-argumentativo: US$ 424 eq. · 148 chamadas (com as tentativas que falharam) · 18,4 min por chamada concluída</title>
+    <path d="M 105.745625 114.500049 
+L 242.136735 114.500049 
+L 242.136735 100.839133 
+L 105.745625 100.839133 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt9" class="marca"><title>editor-pos: US$ 431 eq. · 529 chamadas (com as tentativas que falharam) · 4,3 min por chamada concluída</title>
+    <path d="M 105.745625 92.466314 
+L 244.236693 92.466314 
+L 244.236693 78.805398 
+L 105.745625 78.805398 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt10" class="marca"><title>redator: US$ 568 eq. · 2506 chamadas (com as tentativas que falharam) · 1,3 min por chamada concluída</title>
+    <path d="M 105.745625 70.432579 
+L 288.250451 70.432579 
+L 288.250451 56.771663 
+L 105.745625 56.771663 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="tt11" class="marca"><title>editor: US$ 1.322 eq. · 1508 chamadas (com as tentativas que falharam) · 5,2 min por chamada concluída</title>
+    <path d="M 105.745625 48.398844 
+L 530.888482 48.398844 
+L 530.888482 34.737928 
+L 105.745625 34.737928 
+z
+" clip-path="url(#p52dd4bcc0e)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 105.745625 303.571528 
+L 552.145625 303.571528 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="143.783354" y="286.367366" transform="rotate(-0 143.783354 286.367366)">US$ 108</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="144.048493" y="264.333631" transform="rotate(-0 144.048493 264.333631)">US$ 109</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="155.901547" y="242.299896" transform="rotate(-0 155.901547 242.299896)">US$ 146</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="168.776928" y="220.266161" transform="rotate(-0 168.776928 220.266161)">US$ 186</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="172.697691" y="198.232426" transform="rotate(-0 172.697691 198.232426)">US$ 198</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="173.973411" y="176.198691" transform="rotate(-0 173.973411 176.198691)">US$ 202</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="174.111453" y="154.164956" transform="rotate(-0 174.111453 154.164956)">US$ 203</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="238.012258" y="132.131221" transform="rotate(-0 238.012258 132.131221)">US$ 401</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="245.351881" y="110.097486" transform="rotate(-0 245.351881 110.097486)">US$ 424</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="247.451839" y="88.063751" transform="rotate(-0 247.451839 88.063751)">US$ 431</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="291.465597" y="66.030016" transform="rotate(-0 291.465597 66.030016)">US$ 568</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="534.103628" y="43.996281" transform="rotate(-0 534.103628 43.996281)">US$ 1.322</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="105.745625" y="15.936328" transform="rotate(-0 105.745625 15.936328)">Os 12 papéis (agentes) que mais consumiram</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p52dd4bcc0e">
+   <rect x="105.745625" y="21.936328" width="446.4" height="281.6352"/>
+  </clipPath>
+ </defs>
+</svg>

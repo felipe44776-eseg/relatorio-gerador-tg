@@ -1,0 +1,99 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Como a análise foi feita</title><style>
+:root{--marinho:#000653;--lav1:#E3E2FD;--lav2:#ECEDFF}*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 Arial,Helvetica,sans-serif;color:#191919;background:#fff}
+header{background:var(--marinho);color:#fff;padding:22px 16px}header div{max-width:980px;margin:0 auto}
+header h1{margin:0;font-size:26px}header p{margin:4px 0 0;opacity:.9;font-size:14px}
+main{max-width:980px;margin:0 auto;padding:12px 16px 64px}a{color:#1b2bb0}
+.cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:18px 0}
+.cartao{background:var(--lav2);border-left:5px solid var(--marinho);border-radius:8px;padding:12px 16px}
+.cartao h2{font-size:18px;margin:0 0 4px}.cartao p{margin:4px 0}
+table{border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid #e3e3ea;padding:5px 8px;text-align:left}th{background:var(--lav2)}
+code{background:var(--lav2);padding:1px 5px;border-radius:4px}pre{background:#f4f4fa;padding:10px;overflow:auto}
+.nota{color:#555;font-size:14px}
+</style></head><body><header><div><h1>Como a análise foi feita</h1><p>Metodologia Científica · ESEG · Docente: Lina Cardona · Autores: Felipe Marins e Tadeu Graça</p></div></header>
+<main><p class="nota"><a href="index.html">Início</a> · <a href="relatorio.html">Relatório</a> · <a href="software.html">O software</a> · <a href="processo.html">Como a análise foi feita</a> · <a href="apresentacao-resumo/apresentacao-resumo-eseg.html">Apresentação Resumo ESEG</a></p><p class="nota">Os caminhos de <code>scripts/</code>, <code>apps/</code>, <code>docs/</code> e <code>data/</code> citados aqui são do código e dos dados de trabalho (repositório privado) e não estão no site. Do que esta página cita, o site publica <code>relatorio.html</code>, <code>apresentacao/</code>, <code>apresentacao-resumo/</code>, <code>graficos/</code>, <code>dados/</code>, <code>qualitativa/</code>, <code>analises.json</code> e <code>perguntas.json</code>.</p><h1>Relatório de uso e criação do gerador de TG (03/12/2026)</h1>
+<p>Pedido dos autores (02–03/12/2026): fazer todas as análises possíveis e trazer números cruzados das avaliações; fazer gráficos do consumo, do resultado e dos números gerais; documentar o processo; escrever a primeira versão de uma apresentação sobre como usamos o próprio método SDD para criar os trabalhos; e fazer a análise qualitativa dos trabalhos, dizendo a qualidade de cada um e o que poderia melhorar.</p>
+<p>Nomes de estudantes não aparecem em nenhum arquivo daqui.</p>
+<h2>Entregáveis</h2>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>O que é</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>relatorio.html</code></td>
+<td>Relatório autocontido (abre no navegador, sem internet): resumo, <strong>perguntas do projeto</strong> (17 perguntas com resposta curta, números e componentes interativos: explorador de cruzamentos com Spearman ao vivo, custo em 3D, revisão do juiz v1 → light → final, agentes por etapa, funil da extensão e das fontes), jornada, consumo, resultado do juiz, números cruzados, análise qualitativa com uma ficha por trabalho, o que melhorar no gerador e o processo da análise. Na seção Consumo, um gráfico de pontos interativo do custo de cada trabalho (eixo escolhido, filtros, balão com os números e tabela ordenável ligada aos pontos), montado por <code>montar_relatorio.py</code> a partir de <code>_pedidos.pkl</code></td>
+</tr>
+<tr>
+<td><code>apresentacao/sdd-gerador-tg.html</code></td>
+<td>Primeira versão do deck "SDD na prática" (19 slides, 1280×720; setas navegam, <code>N</code> mostra as notas do apresentador, <code>F</code> abre em tela cheia). O PDF fica em <code>apresentacao/sdd-gerador-tg.pdf</code>. Roteiro em <code>apresentacao/ROTEIRO-DECK.md</code>; para a v2, edite <code>_fonte/deck.template.html</code> e rode <code>_fonte/montar.py</code>. Os gráficos dos slides 13 e 15 vêm de <code>graficos/deck/</code>, com letra maior para projeção, gerados com <code>GRAFICOS_DECK=1 python scripts/relatorio/graficos.py</code></td>
+</tr>
+<tr>
+<td><code>qualitativa/NNNN.md</code></td>
+<td>Análise qualitativa de cada versão final (17 trabalhos); <code>qualitativa.json</code> junta os blocos estruturados</td>
+</tr>
+<tr>
+<td><code>graficos/*.svg</code></td>
+<td>19 gráficos, com o valor de cada marca ao passar o mouse</td>
+</tr>
+<tr>
+<td><code>dados/*.csv</code></td>
+<td>Tabelas para o Excel (separador ";", vírgula decimal)</td>
+</tr>
+<tr>
+<td><code>analises.json</code></td>
+<td>Números das seções gerais do relatório (pedidos, consumo, resultado do juiz, cruzamentos, código)</td>
+</tr>
+<tr>
+<td><code>perguntas.json</code></td>
+<td>Números da seção "Perguntas do projeto" (<code>scripts/relatorio/perguntas.py</code>); as tabelas vão para <code>dados/perguntas-*.csv</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Como foi feito</h2>
+<ol>
+<li><strong>Dados.</strong> <code>scripts/relatorio/analisar.py</code> lê, sem alterar nada:</li>
+<li>o registro de execução de cada pedido (<code>data/pedidos/NNNN/logs/execucao.ndjson</code>);</li>
+<li>os dossiês, <code>pendencias.json</code> e <code>corpus.json</code>;</li>
+<li>o registro do juiz (<code>data/juiz/execucoes.ndjson</code>) e, de cada avaliação, <code>notas.json</code>, <code>metricas.json</code> e <code>relatorio.md</code>;</li>
+<li>o histórico do git, só do gerador: até o último commit que altera algo fora do relatório (<code>scripts/relatorio/</code>, <code>site/</code>) e dos arquivos de raiz, com arquivos e linhas lidos da versão commitada desse commit.</li>
+<li><strong>Consumo sem contar duas vezes.</strong> A cópia de um pedido herda o registro do original, então dela só conta o que veio depois da criação (<code>copiaDe.em</code>). O registro global (<code>data/logs/execucao.ndjson</code>) foi usado como conferência: bate pedido a pedido, menos no #4, cujas etapas rodaram num script isolado e só aparecem no registro do próprio pedido.</li>
+<li><strong>Cruzamentos.</strong> Correlação de Spearman (por postos), com n e valor p, entre nota, critérios, custo, medidor, extensão, fidelidade, referências, corpus, pendências, PDFs importados e custo da pós-produção; Mann-Whitney para artigo × monografia; nota da v1 antes e depois das correções do plano do juiz (commit <code>b31633c</code>, pelo <code>commitGeradorNoExport</code> de cada avaliação).</li>
+<li><strong>Tipos de problema.</strong> Palavras-chave nos títulos dos cinco problemas mais graves de cada parecer (contagem aproximada, explicada no relatório).</li>
+<li><strong>Gráficos.</strong> <code>scripts/relatorio/graficos.py</code>, com a paleta validada pelo método de visualização (<code>validate_palette.js</code>: os três tons passam em todos os pares, inclusive para daltonismo; contraste baixo compensado com rótulos e tabelas). Cada gráfico foi renderizado no Edge headless e conferido na imagem; foram corrigidos rótulos sobrepostos, eixos com ponto decimal, uma legenda sobre os pontos e a linha da cota.</li>
+<li><strong>Análise qualitativa.</strong> Seis agentes de leitura em paralelo, de 2 a 5 trabalhos cada, com o roteiro <code>qualitativa/ROTEIRO.md</code>:</li>
+<li>só leitura e sem dados pessoais;</li>
+<li>ordem encomenda → trabalho inteiro → impressões próprias → pareceres do juiz;</li>
+<li>sete dimensões, com evidência por seção e trecho;</li>
+<li>o que melhorar no trabalho e a etapa do gerador que causou cada problema;</li>
+<li>extensão não penalizada em si, por decisão dos autores.</li>
+</ol>
+<p>Uma ficha foi lida por inteiro como amostra. O defeito que dois agentes apontaram (o Analista de dados só vê os 30 últimos valores de cada série) foi conferido no código: <code>apps/runner/src/etapas/eD.ts:102</code>, <code>MAX_VALORES_NO_PROMPT = 30</code>.
+7. <strong>Relatório.</strong> <code>scripts/relatorio/montar_relatorio.py</code> junta números, gráficos e fichas num HTML único. Ele foi conferido no desktop (1200 px) e no celular (390 px).
+8. <strong>Apresentação.</strong> Roteiro escrito a partir dos números do relatório e montado pelo agente de decks, com a identidade da ESEG.</p>
+<h2>Como refazer</h2>
+<p>Na raiz do projeto, nesta ordem (nenhum chama modelo nem altera pedido):</p>
+<pre><code class="language-bash">python scripts/relatorio/analisar.py
+python scripts/relatorio/perguntas.py
+python scripts/relatorio/graficos.py
+python scripts/relatorio/montar_relatorio.py
+</code></pre>
+<p>A análise qualitativa e o deck não se refazem por script: dependem dos agentes e do roteiro. Depois de mudar o deck, <code>python data/relatorio/apresentacao/_fonte/montar.py</code> e o PDF pelo Edge.</p>
+<p>Para publicar: <code>python scripts/relatorio/publicar_site.py</code> monta <code>site/</code> (só o que é publicável), varre nomes e e-mails dos cadastros e de qualquer endereço (achado aborta) e publica em https://felipe44776-eseg.github.io/relatorio-gerador-tg/.</p>
+<h2>Correção das horas (03/12/2026)</h2>
+<p>A primeira versão somava a duração de toda chamada, inclusive das que falharam, e dava 710 h de modelo. Em quatro noites (#7 em 07–08/10, #15 em 11–12/11, #21 em 18–19/11, #22 em 19–20/11, conferidas no log de energia do Windows) o computador suspendeu com chamadas em andamento; o teto de 30 ou 60 min só disparou na volta, e a chamada ficou registrada com a suspensão inteira, sem tokens e sem custo. Desde então, horas de modelo contam só chamadas com resultado <code>ok</code> (434 h); o tempo das falhas fica à parte (<code>horasRegistradasEmFalhas</code>, 276 h: 247 h em 31 chamadas presas mais de 1 h, 14 delas nessas quatro noites, com 221 h, e 29 h em 132 outras falhas, por erro, limite de uso ou cancelamento).</p>
+<h2>Perguntas do projeto (03/12/2026)</h2>
+<p><code>perguntas.py</code> lê os mesmos pickles de <code>analisar.py</code> e acrescenta: os achados da revisão interna por rodada (<code>05-revisao/rodada-NN/achados.json</code>), as conferências do juiz (<code>verificacoes.csv</code>, <code>notas.json</code>, <code>relatorio.md</code>), o medidor (<code>logs/metricas.ndjson</code>), o funil da extensão (orçamento do projeto, plano do arquiteto, Markdown da redação, da revisão e da entrega, e a primeira versão de cada parágrafo) e o papel de cada agente (<code>apps/runner/agentes/*.md</code>). <code>secao_perguntas.py</code> monta a seção (HTML, CSS e JS sem dependência externa). A classificação dos problemas do juiz fica em <code>comum.py</code>, usada pelos dois scripts.</p>
+<p>Perguntas 16 e 17 (pedido dos autores, 03/12): por que a encomenda fica fraca e que dificuldades de cada etapa geraram os problemas. Leem também o crítico e a aprovação da Etapa 1 (<code>01-delineamento/projeto.json</code> e <code>gates.json</code>), o motivo da nota de encomenda (<code>notas.json</code>) e as causas das fichas (<code>qualitativa.json</code>). Os temas por etapa são escritos à mão em <code>perguntas.py</code>, e o script confere que cada trabalho citado tem causa naquela etapa e que toda causa caiu em um tema. Tabelas em <code>dados/perguntas-encomenda.csv</code> e <code>dados/perguntas-dificuldades-etapas.csv</code>.</p>
+<h2>Limites</h2>
+<ul>
+<li>Um só avaliador externo, o juiz (um modelo); a leitura qualitativa também foi feita por modelos.</li>
+<li>Poucos casos (14 trabalhos com juiz), temas diferentes e versões dependentes: as correlações são tendência, não prova.</li>
+<li>Custo em US$ equivalentes (preço de tabela da API); o gasto real foi a assinatura.</li>
+<li>Não há comparação com os TGs dos colegas: essa é a etapa final do projeto, separada do gerador.</li>
+<li>O defeito de <code>eD.ts:102</code> e o restante do backlog estão registrados, não corrigidos: mudar o gerador depende de pedido dos autores.</li>
+</ul><p class="nota"><a href="index.html">Início</a> · <a href="relatorio.html">Relatório</a> · <a href="software.html">O software</a> · <a href="processo.html">Como a análise foi feita</a> · <a href="apresentacao-resumo/apresentacao-resumo-eseg.html">Apresentação Resumo ESEG</a></p></main></body></html>

@@ -1,0 +1,601 @@
+<svg role="img" aria-label="Barras horizontais: custo equivalente de cada trabalho original concluído" xmlns:xlink="http://www.w3.org/1999/xlink" width="527.606823pt" height="410.400345pt" viewBox="0 0 527.606823 410.400345" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T22:06:20.831764</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 410.400345 
+L 527.606823 410.400345 
+L 527.606823 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 178.260234 372.893704 
+L 499.668234 372.893704 
+L 499.668234 21.936328 
+L 178.260234 21.936328 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 178.260234 372.893704 
+L 178.260234 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m4e8883c5c2" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="178.260234" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="178.260234" y="387.173978" transform="rotate(-0 178.260234 387.173978)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 215.344963 372.893704 
+L 215.344963 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="215.344963" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="215.344963" y="387.173978" transform="rotate(-0 215.344963 387.173978)">50</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 252.429692 372.893704 
+L 252.429692 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="252.429692" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="252.429692" y="387.173978" transform="rotate(-0 252.429692 387.173978)">100</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 289.514421 372.893704 
+L 289.514421 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="289.514421" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="289.514421" y="387.173978" transform="rotate(-0 289.514421 387.173978)">150</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 326.59915 372.893704 
+L 326.59915 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="326.59915" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="326.59915" y="387.173978" transform="rotate(-0 326.59915 387.173978)">200</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 363.683878 372.893704 
+L 363.683878 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="363.683878" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="363.683878" y="387.173978" transform="rotate(-0 363.683878 387.173978)">250</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 400.768607 372.893704 
+L 400.768607 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="400.768607" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="400.768607" y="387.173978" transform="rotate(-0 400.768607 387.173978)">300</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 437.853336 372.893704 
+L 437.853336 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="437.853336" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="437.853336" y="387.173978" transform="rotate(-0 437.853336 387.173978)">350</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 474.938065 372.893704 
+L 474.938065 21.936328 
+" clip-path="url(#p67393da0e6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m4e8883c5c2" x="474.938065" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="474.938065" y="387.173978" transform="rotate(-0 474.938065 387.173978)">400</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="338.964234" y="401.095657" transform="rotate(-0 338.964234 401.095657)">US$ equivalentes (preço de tabela da API; o gasto real é a assinatura)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_19"/>
+     <g id="text_11">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="355.238599" transform="rotate(-0 174.760234 355.238599)">#55 A importância da Responsabilidade…</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_20"/>
+     <g id="text_12">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="339.765652" transform="rotate(-0 174.760234 339.765652)">#6 Aumento da vigilância na internet…</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_21"/>
+     <g id="text_13">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="324.292706" transform="rotate(-0 174.760234 324.292706)">#4 Consumo de água e energia por dat…</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_22"/>
+     <g id="text_14">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="308.819759" transform="rotate(-0 174.760234 308.819759)">#5 A aplicação da inteligência artif…</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23"/>
+     <g id="text_15">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="293.346812" transform="rotate(-0 174.760234 293.346812)">#21 Avaliação Comparativa das técnica…</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_24"/>
+     <g id="text_16">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="277.873866" transform="rotate(-0 174.760234 277.873866)">#16 automação robótica de processos</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_25"/>
+     <g id="text_17">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="262.400919" transform="rotate(-0 174.760234 262.400919)">#10 Fatores tecnologicos associados à…</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_26"/>
+     <g id="text_18">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="246.927972" transform="rotate(-0 174.760234 246.927972)">#23 Estratégias de segurança da infor…</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_27"/>
+     <g id="text_19">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="231.455026" transform="rotate(-0 174.760234 231.455026)">#15 Resfriamento a ar e líquido em Da…</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_28"/>
+     <g id="text_20">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="215.982079" transform="rotate(-0 174.760234 215.982079)">#12 Aplicação de Inteligência Artific…</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_29"/>
+     <g id="text_21">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="200.509132" transform="rotate(-0 174.760234 200.509132)">#13 Engenharia de Dados e o seu papel…</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_30"/>
+     <g id="text_22">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="185.036186" transform="rotate(-0 174.760234 185.036186)">#40 Estratégias de escoamento de esto…</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_31"/>
+     <g id="text_23">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="169.565646" transform="rotate(-0 174.760234 169.565646)">#18 Simulador de Operações Logísticas</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_32"/>
+     <g id="text_24">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="154.090292" transform="rotate(-0 174.760234 154.090292)">#14 A Kalshy prova a SELIC, um estudo…</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_33"/>
+     <g id="text_25">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="138.617346" transform="rotate(-0 174.760234 138.617346)">#11 Desempenho de memória na visão co…</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_34"/>
+     <g id="text_26">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="123.144399" transform="rotate(-0 174.760234 123.144399)">#17 Energia nuclear e novas tecnologi…</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_35"/>
+     <g id="text_27">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="107.671452" transform="rotate(-0 174.760234 107.671452)">#19 Estudo de estratégias para mitiga…</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_36"/>
+     <g id="text_28">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="92.198506" transform="rotate(-0 174.760234 92.198506)">#8 Segurança da Informação na Indúst…</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_37"/>
+     <g id="text_29">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="76.725559" transform="rotate(-0 174.760234 76.725559)">#9 Revisão bibliografica sobre os di…</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_38"/>
+     <g id="text_30">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="61.252612" transform="rotate(-0 174.760234 61.252612)">#22 Estudo de caso onde a Kalshy pode…</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_39"/>
+     <g id="text_31">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="174.760234" y="45.779666" transform="rotate(-0 174.760234 45.779666)">#7 Raizes linguisticas</text>
+     </g>
+    </g>
+   </g>
+   <g id="tt0" class="marca"><title>#55 · artigo · perfil médio · 10 páginas pedidas
+US$ 93 eq. · 174 chamadas · 8,1 h de modelo</title>
+    <path d="M 178.260234 356.941096 
+L 247.522668 356.941096 
+L 247.522668 347.347869 
+L 178.260234 347.347869 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt1" class="marca"><title>#6 · monografia · perfil médio · 30 páginas pedidas
+US$ 94 eq. · 251 chamadas · 8,0 h de modelo</title>
+    <path d="M 178.260234 341.468149 
+L 248.067837 341.468149 
+L 248.067837 331.874923 
+L 178.260234 331.874923 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="tt2" class="marca"><title>#4 · monografia · perfil médio · 45 páginas pedidas
+US$ 107 eq. · 271 chamadas · 10,9 h de modelo</title>
+    <path d="M 178.260234 325.995203 
+L 257.445594 325.995203 
+L 257.445594 316.401976 
+L 178.260234 316.401976 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="tt3" class="marca"><title>#5 · monografia · perfil médio · 30 páginas pedidas
+US$ 109 eq. · 270 chamadas · 8,5 h de modelo</title>
+    <path d="M 178.260234 310.522256 
+L 259.07698 310.522256 
+L 259.07698 300.929029 
+L 178.260234 300.929029 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="tt4" class="marca"><title>#21 · artigo · perfil alto · 10 páginas pedidas
+US$ 148 eq. · 251 chamadas · 13,3 h de modelo</title>
+    <path d="M 178.260234 295.04931 
+L 288.246168 295.04931 
+L 288.246168 285.456083 
+L 178.260234 285.456083 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt5" class="marca"><title>#16 · artigo · perfil alto · 10 páginas pedidas
+US$ 151 eq. · 264 chamadas · 16,5 h de modelo</title>
+    <path d="M 178.260234 279.576363 
+L 290.60558 279.576363 
+L 290.60558 269.983136 
+L 178.260234 269.983136 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt6" class="marca"><title>#10 · artigo · perfil alto · 10 páginas pedidas
+US$ 158 eq. · 276 chamadas · 13,2 h de modelo</title>
+    <path d="M 178.260234 264.103416 
+L 295.737651 264.103416 
+L 295.737651 254.510189 
+L 178.260234 254.510189 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt7" class="marca"><title>#23 · artigo · perfil alto · 15 páginas pedidas
+US$ 166 eq. · 262 chamadas · 14,2 h de modelo</title>
+    <path d="M 178.260234 248.63047 
+L 301.236998 248.63047 
+L 301.236998 239.037243 
+L 178.260234 239.037243 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt8" class="marca"><title>#15 · artigo · perfil alto · 15 páginas pedidas
+US$ 192 eq. · 309 chamadas · 17,5 h de modelo</title>
+    <path d="M 178.260234 233.157523 
+L 320.367719 233.157523 
+L 320.367719 223.564296 
+L 178.260234 223.564296 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt9" class="marca"><title>#12 · artigo · perfil alto · 15 páginas pedidas
+US$ 199 eq. · 321 chamadas · 18,9 h de modelo</title>
+    <path d="M 178.260234 217.684576 
+L 325.899441 217.684576 
+L 325.899441 208.091349 
+L 178.260234 208.091349 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt10" class="marca"><title>#13 · monografia · perfil alto · 10 páginas pedidas
+US$ 204 eq. · 326 chamadas · 17,2 h de modelo</title>
+    <path d="M 178.260234 202.21163 
+L 329.310219 202.21163 
+L 329.310219 192.618403 
+L 178.260234 192.618403 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="tt11" class="marca"><title>#40 · monografia · perfil alto · 45 páginas pedidas
+US$ 217 eq. · 455 chamadas · 16,7 h de modelo</title>
+    <path d="M 178.260234 186.738683 
+L 339.4348 186.738683 
+L 339.4348 177.145456 
+L 178.260234 177.145456 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="tt12" class="marca"><title>#18 · artigo · perfil alto · 10 páginas pedidas
+US$ 217 eq. · 334 chamadas · 18,1 h de modelo</title>
+    <path d="M 178.260234 171.265736 
+L 339.502987 171.265736 
+L 339.502987 161.672509 
+L 178.260234 161.672509 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt13" class="marca"><title>#14 · artigo · perfil alto · 15 páginas pedidas
+US$ 224 eq. · 339 chamadas · 18,7 h de modelo</title>
+    <path d="M 178.260234 155.79279 
+L 344.314162 155.79279 
+L 344.314162 146.199563 
+L 178.260234 146.199563 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt14" class="marca"><title>#11 · artigo · perfil alto · 10 páginas pedidas
+US$ 227 eq. · 301 chamadas · 18,7 h de modelo</title>
+    <path d="M 178.260234 140.319843 
+L 346.727653 140.319843 
+L 346.727653 130.726616 
+L 178.260234 130.726616 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt15" class="marca"><title>#17 · artigo · perfil alto · 15 páginas pedidas
+US$ 237 eq. · 314 chamadas · 20,4 h de modelo</title>
+    <path d="M 178.260234 124.846896 
+L 353.721955 124.846896 
+L 353.721955 115.253669 
+L 178.260234 115.253669 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt16" class="marca"><title>#19 · monografia · perfil alto · 45 páginas pedidas
+US$ 251 eq. · 455 chamadas · 20,9 h de modelo</title>
+    <path d="M 178.260234 109.37395 
+L 364.10511 109.37395 
+L 364.10511 99.780723 
+L 178.260234 99.780723 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="tt17" class="marca"><title>#8 · monografia · perfil alto · 45 páginas pedidas
+US$ 268 eq. · 494 chamadas · 22,8 h de modelo</title>
+    <path d="M 178.260234 93.901003 
+L 377.049044 93.901003 
+L 377.049044 84.307776 
+L 178.260234 84.307776 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="tt18" class="marca"><title>#9 · artigo · perfil alto · 10 páginas pedidas
+US$ 271 eq. · 423 chamadas · 23,0 h de modelo</title>
+    <path d="M 178.260234 78.428056 
+L 379.102414 78.428056 
+L 379.102414 68.834829 
+L 178.260234 68.834829 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #257de0"/>
+   </g>
+   <g id="tt19" class="marca"><title>#22 · monografia · perfil alto · 45 páginas pedidas
+US$ 278 eq. · 509 chamadas · 26,0 h de modelo</title>
+    <path d="M 178.260234 62.95511 
+L 384.591764 62.95511 
+L 384.591764 53.361883 
+L 178.260234 53.361883 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="tt20" class="marca"><title>#7 · monografia · perfil alto · 50 páginas pedidas
+US$ 413 eq. · 530 chamadas · 37,4 h de modelo</title>
+    <path d="M 178.260234 47.482163 
+L 484.363092 47.482163 
+L 484.363092 37.888936 
+L 178.260234 37.888936 
+z
+" clip-path="url(#p67393da0e6)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 178.260234 372.893704 
+L 499.668234 372.893704 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="250.489446" y="354.572378" transform="rotate(-0 250.489446 354.572378)">US$ 93</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="251.034615" y="339.099432" transform="rotate(-0 251.034615 339.099432)">US$ 94</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="260.412372" y="323.626485" transform="rotate(-0 260.412372 323.626485)">US$ 107</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="262.043758" y="308.153538" transform="rotate(-0 262.043758 308.153538)">US$ 109</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="291.212946" y="292.680592" transform="rotate(-0 291.212946 292.680592)">US$ 148</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="293.572358" y="277.207645" transform="rotate(-0 293.572358 277.207645)">US$ 151</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="298.704429" y="261.734698" transform="rotate(-0 298.704429 261.734698)">US$ 158</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="304.203777" y="246.261752" transform="rotate(-0 304.203777 246.261752)">US$ 166</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="323.334497" y="230.788805" transform="rotate(-0 323.334497 230.788805)">US$ 192</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="328.866219" y="215.315858" transform="rotate(-0 328.866219 215.315858)">US$ 199</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="332.276998" y="199.842912" transform="rotate(-0 332.276998 199.842912)">US$ 204</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="342.401578" y="184.369965" transform="rotate(-0 342.401578 184.369965)">US$ 217</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="342.469765" y="168.897018" transform="rotate(-0 342.469765 168.897018)">US$ 217</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="347.28094" y="153.424072" transform="rotate(-0 347.28094 153.424072)">US$ 224</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="349.694431" y="137.951125" transform="rotate(-0 349.694431 137.951125)">US$ 227</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="356.688733" y="122.478178" transform="rotate(-0 356.688733 122.478178)">US$ 237</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="367.071888" y="107.005232" transform="rotate(-0 367.071888 107.005232)">US$ 251</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="380.015822" y="91.532285" transform="rotate(-0 380.015822 91.532285)">US$ 268</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="382.069192" y="76.059338" transform="rotate(-0 382.069192 76.059338)">US$ 271</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="387.558542" y="60.586392" transform="rotate(-0 387.558542 60.586392)">US$ 278</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="487.32987" y="45.113445" transform="rotate(-0 487.32987 45.113445)">US$ 413</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="178.260234" y="15.936328" transform="rotate(-0 178.260234 15.936328)">Custo de geração dos 21 trabalhos feitos do zero</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_4">
+     <path d="M 421.345734 349.953021 
+L 439.345734 349.953021 
+L 439.345734 343.653021 
+L 421.345734 343.653021 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_54">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="446.545734" y="349.953021" transform="rotate(-0 446.545734 349.953021)">Artigo</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 421.345734 362.899485 
+L 439.345734 362.899485 
+L 439.345734 356.599485 
+L 421.345734 356.599485 
+z
+" style="fill: #f47230; stroke: #f47230; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_55">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="446.545734" y="362.899485" transform="rotate(-0 446.545734 362.899485)">Monografia</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p67393da0e6">
+   <rect x="178.260234" y="21.936328" width="321.408" height="350.957376"/>
+  </clipPath>
+ </defs>
+</svg>

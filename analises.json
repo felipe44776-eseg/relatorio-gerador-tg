@@ -1,0 +1,807 @@
+{
+ "geradoEm": "2026-12-04T21:27-03:00",
+ "conferencia": {
+  "fonte": "registro de cada pedido (cópias desde a criação); registro global como conferência",
+  "chamadasPedidos": 8065,
+  "chamadasGlobal": 7874,
+  "usdPedidos": 5017.0,
+  "usdGlobal": 4942.1,
+  "diferencas": {
+   "4": {
+    "pedidos": 106.8,
+    "global": 31.9
+   }
+  }
+ },
+ "pedidos": {
+  "total": 55,
+  "porStatus": {
+   "concluido": 50,
+   "cancelado": 4,
+   "pausado": 1
+  },
+  "originais": 25,
+  "originaisConcluidos": 21,
+  "copias": 30,
+  "porModalidade": {
+   "artigo": 35,
+   "monografia": 20
+  },
+  "primeiro": "2026-09-25",
+  "ultimo": "2026-12-02",
+  "cadastros": 19,
+  "cadastrosComPedido": 18,
+  "cadastrosSemPedido": 1
+ },
+ "consumo": {
+  "chamadas": 8065,
+  "usd": 5017.0,
+  "horasModelo": 434.3,
+  "horasRegistradasEmFalhas": 276.0,
+  "falhasMaisDe1h": 31,
+  "horasFalhasMaisDe1h": 246.7,
+  "tokSaidaMi": 182.1,
+  "tokRaciocinioMi": 152.8,
+  "tokEntradaTotalMi": 189.9,
+  "tokEntradaSemCacheMi": 0.2,
+  "tokCacheLeituraMi": 17.8,
+  "tokCacheCriacaoMi": 171.9,
+  "tokTotalMi": 372.0,
+  "tokChamadasComTokens": 7902,
+  "cacheLeituraPct": 9.4,
+  "reaproveitadas": 2732,
+  "reaproveitamentoPct": 25.3,
+  "erros": 101,
+  "limites": 61,
+  "canarios": 52,
+  "originalConcluidoMedio": {
+   "usd": 201.1,
+   "chamadas": 339,
+   "horasModelo": 17.6,
+   "paralelismo": 2.4,
+   "horasAtivas": 7.5,
+   "diasCalendario": 1.5
+  },
+  "porModalidadePerfil": {
+   "artigo · perfil alto": {
+    "n": 11,
+    "usd": 199.1,
+    "usdPorPaginaPedida": 16.8
+   },
+   "artigo · perfil médio": {
+    "n": 1,
+    "usd": 93.4,
+    "usdPorPaginaPedida": 9.3
+   },
+   "monografia · perfil alto": {
+    "n": 6,
+    "usd": 271.7,
+    "usdPorPaginaPedida": 8.5
+   },
+   "monografia · perfil médio": {
+    "n": 3,
+    "usd": 103.3,
+    "usdPorPaginaPedida": 3.0
+   }
+  },
+  "cotaJanelas": {
+   "maximos": [
+    88,
+    73,
+    69,
+    25,
+    75,
+    100,
+    83,
+    97,
+    100,
+    99,
+    10
+   ],
+   "em100": 2,
+   "em99": 1
+  },
+  "copiaMedia": {
+   "usd": 25.9,
+   "n": 29
+  },
+  "usdOriginais": 4262.3,
+  "usdCopias": 754.8,
+  "porEtapaOriginais": {
+   "e5": {
+    "usd": 1920.4,
+    "chamadas": 2512,
+    "pctUsd": 45.1
+   },
+   "e4": {
+    "usd": 1195.8,
+    "chamadas": 3048,
+    "pctUsd": 28.1
+   },
+   "e3": {
+    "usd": 700.9,
+    "chamadas": 1021,
+    "pctUsd": 16.4
+   },
+   "e1": {
+    "usd": 297.0,
+    "chamadas": 191,
+    "pctUsd": 7.0
+   },
+   "e2": {
+    "usd": 59.1,
+    "chamadas": 196,
+    "pctUsd": 1.4
+   },
+   "e6": {
+    "usd": 34.8,
+    "chamadas": 52,
+    "pctUsd": 0.8
+   },
+   "eA": {
+    "usd": 24.0,
+    "chamadas": 16,
+    "pctUsd": 0.6
+   },
+   "eD": {
+    "usd": 17.4,
+    "chamadas": 77,
+    "pctUsd": 0.4
+   },
+   "e7": {
+    "usd": 12.9,
+    "chamadas": 46,
+    "pctUsd": 0.3
+   }
+  },
+  "agentesTop": {
+   "editor": {
+    "usd": 1322.3,
+    "chamadas": 1508,
+    "minMedio": 5.2
+   },
+   "redator": {
+    "usd": 567.6,
+    "chamadas": 2506,
+    "minMedio": 1.3
+   },
+   "editor-pos": {
+    "usd": 430.7,
+    "chamadas": 529,
+    "minMedio": 4.3
+   },
+   "arquiteto-argumentativo": {
+    "usd": 424.2,
+    "chamadas": 148,
+    "minMedio": 18.4
+   },
+   "fichador": {
+    "usd": 401.4,
+    "chamadas": 441,
+    "minMedio": 4.1
+   },
+   "orientador-projeto": {
+    "usd": 202.6,
+    "chamadas": 77,
+    "minMedio": 19.2
+   },
+   "revisor-fontes": {
+    "usd": 202.2,
+    "chamadas": 296,
+    "minMedio": 1.1
+   },
+   "leitor": {
+    "usd": 198.2,
+    "chamadas": 416,
+    "minMedio": 1.6
+   },
+   "revisor-argumento": {
+    "usd": 186.0,
+    "chamadas": 296,
+    "minMedio": 4.2
+   },
+   "sintetizador": {
+    "usd": 146.0,
+    "chamadas": 60,
+    "minMedio": 11.1
+   },
+   "avaliador-pos": {
+    "usd": 109.1,
+    "chamadas": 50,
+    "minMedio": 10.3
+   },
+   "critico-fichas": {
+    "usd": 108.3,
+    "chamadas": 57,
+    "minMedio": 6.2
+   }
+  },
+  "porEsforco": {
+   "high": {
+    "chamadas": 1294,
+    "usd": 602.5
+   },
+   "max": {
+    "chamadas": 254,
+    "usd": 671.5
+   },
+   "medium": {
+    "chamadas": 309,
+    "usd": 39.3
+   },
+   "xhigh": {
+    "chamadas": 6208,
+    "usd": 3703.7
+   }
+  },
+  "porModelo": {
+   "claude-opus-5-5": {
+    "chamadas": 7851,
+    "usd": 5008.9
+   },
+   "claude-sonnet-5": {
+    "chamadas": 51,
+    "usd": 8.1
+   },
+   "nan": {
+    "chamadas": 163,
+    "usd": 0.0
+   }
+  },
+  "diasComChamada": 32,
+  "diaMaisCaro": {
+   "dia": "2026-11-11",
+   "usd": 638.4
+  }
+ },
+ "juiz": {
+  "chamadas": 39,
+  "usd": 730.1,
+  "horas": 15.6,
+  "erros": 3,
+  "avaliacoes": 34,
+  "usdPorAvaliacao": 19.4,
+  "minPorAvaliacao": 24.1,
+  "turnos": 5160,
+  "tokEntradaTotalMi": 630.7,
+  "tokCacheLeituraMi": 613.3,
+  "tokSaidaMi": 5.6,
+  "tokRaciocinioMi": 3.3,
+  "tokTotalMi": 636.3,
+  "tokChamadasComTokens": 39
+ },
+ "tokens": {
+  "totalMi": 1008.3,
+  "totalBi": 1.01,
+  "entradaTotalMi": 820.6,
+  "saidaMi": 187.7,
+  "raciocinioMi": 156.1,
+  "raciocinioPctSaida": 83.2,
+  "raciocinioPctTotal": 15.5,
+  "juizPctTotal": 63.1,
+  "juizCacheLeituraPctTotal": 60.8,
+  "chamadasComTokens": {
+   "gerador": 7902,
+   "geradorChamadas": 8065,
+   "juiz": 39,
+   "juizChamadas": 39
+  },
+  "nota": "Total = entrada total + saída. Entrada total = entrada sem cache + leitura de cache + criação de cache: no registro do gerador é o próprio tokens_entrada (o cache já está dentro; os campos de cache são o detalhe), no do juiz é a soma dos três campos. A saída já inclui o raciocínio (thinking_tokens é parte de output_tokens; em nenhuma chamada o raciocínio passa da saída), que por isso não se soma de novo. Cada turno conta o contexto que lê: o gerador faz uma chamada por turno, e o juiz trabalha em muitos turnos, relendo o contexto em cache a cada um, o que explica a entrada dele. Entram só as chamadas com tokens registrados: chamada que falha não devolve tokens."
+ },
+ "custo": {
+  "usdTotal": 5747.1,
+  "usdGerador": 5017.0,
+  "usdJuiz": 730.1,
+  "nota": "Dólares equivalentes ao preço de tabela da API (o gasto real foi a assinatura). Total = gerador (consumo.usd, 8065 chamadas do registro de execução) + juiz (juiz.usd, 39 chamadas do execucoes.ndjson)."
+ },
+ "escala": {
+  "tokens": {
+   "totalBi": 1.01,
+   "totalMi": 1008.3,
+   "raciocinioMi": 156.1,
+   "geradorMi": 372.0,
+   "geradorRaciocinioMi": 152.8,
+   "juizMi": 636.3,
+   "juizRaciocinioMi": 3.3,
+   "nota": "Definição em tokens.nota: entrada total (com o cache) mais saída, que já inclui o raciocínio; gerador e juiz somados, todas as chamadas com tokens registrados."
+  },
+  "porPalavraEntregue": {
+   "entregues": 15,
+   "pedidos": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    25
+   ],
+   "palavras": 230634,
+   "paginas": 689,
+   "tokensPorPalavra": 4372,
+   "raciocinioPorPalavra": 677,
+   "nota": "Tokens do gerador e do juiz ÷ palavras dos 15 PDFs entregues (as 14 versões finais da turma e a do #9, pedido 25), contadas com PyMuPDF; os tokens cobrem todo o projeto, testes e cópias incluídos."
+  },
+  "texto": {
+   "palavrasPorToken": 0.353,
+   "chamadasRedator": 2488,
+   "tokensVisiveisRedatorMi": 2.9,
+   "palavrasPorPagina": 335,
+   "palavrasPorPaginaModalidade": {
+    "artigo": 344,
+    "monografia": 324
+   },
+   "palavrasTrabalhoMedio": 15376,
+   "paginasTrabalhoMedio": 45.9,
+   "raciocinio": {
+    "tokensMi": 156.1,
+    "palavrasMi": 55.1,
+    "paginas": 164579,
+    "paginasMil": 164.6,
+    "trabalhos": 3583,
+    "trabalhosMil": 3.6
+   },
+   "saida": {
+    "tokensMi": 187.7,
+    "palavrasMi": 66.2,
+    "paginas": 197863,
+    "paginasMil": 197.9,
+    "trabalhos": 4308,
+    "trabalhosMil": 4.3
+   },
+   "nota": "Palavras por token: 2488 chamadas do redator, cada uma com a saída gravada no cache; palavras de tudo o que o modelo escreveu na saída ÷ tokens de saída visível (saída − raciocínio), com a estrutura JSON nos tokens. O mesmo fator vale para o raciocínio, que não tem estrutura JSON: a equivalência fica do lado de baixo. Palavras por página e trabalho médio: os 15 PDFs entregues (PyMuPDF), formato da ESEG (artigo e monografia)."
+  },
+  "tempo": {
+   "horasModelo": 434.3,
+   "diasIninterruptos": 18.1,
+   "primeiro": "2026-09-25",
+   "ultimo": "2026-12-02",
+   "diasCalendario": 69,
+   "diasComChamada": 32,
+   "horasRelogio": 188.6,
+   "diasRelogio": 7.9,
+   "paralelismo": 2.3,
+   "horasRelogioPorTrabalho": 7.5,
+   "trabalhosBase": 21,
+   "juiz": {
+    "horas": 15.6,
+    "dias": 0.7,
+    "chamadas": 39
+   },
+   "nota": "Horas de modelo: soma das durações das chamadas concluídas do gerador (as que falharam ficam fora); dias ininterruptos = horas ÷ 24. Horas de relógio: tempo com pelo menos uma chamada em andamento (união dos intervalos). Paralelismo = horas de modelo ÷ horas de relógio. Por trabalho: média dos originais concluídos. Calendário: da primeira à última chamada do gerador, contando os dois dias."
+  },
+  "leitura": {
+   "leituras": 599,
+   "paginasLidas": 12167,
+   "obras": 576,
+   "paginasObrasDistintas": 11700,
+   "paginasLidasPorPaginaEntregue": 17.7,
+   "afirmacoesConferidas": 3697,
+   "afirmacoesV1": 1917,
+   "afirmacoesFinal": 1780,
+   "numerosRefeitos": 1162,
+   "numerosRefeitosFinal": 545,
+   "nota": "Fichas feitas no texto integral, no fichamento e na pós-produção. Leitura: cada ficha conta uma vez (a cópia herda a do original); a mesma obra lida em dois trabalhos conta duas vezes. Obra distinta: conta uma vez, com a união das páginas lidas. Por página entregue: páginas lidas ÷ páginas dos 15 PDFs entregues. Afirmações e números refeitos: v1 e versão final dos 14 trabalhos."
+  },
+  "trabalho": {
+   "chamadasGerador": 8065,
+   "chamadasJuiz": 39,
+   "chamadas": 8104,
+   "agentes": 32,
+   "pedidos": 55,
+   "exports": 51,
+   "palavrasExports": 637453,
+   "paginasPdfExports": 2377,
+   "exportsComPdf": 51,
+   "nota": "Agentes: papéis distintos com chamada registrada no gerador, sem o canário. Palavras: texto de cada export (tcc.md, sem as referências). Páginas: PDF de cada export, pelo dossiê; a cópia que remonta o PDF conta de novo."
+  }
+ },
+ "resultado": {
+  "v1": {
+   "n": 14,
+   "nota": 4.6,
+   "notaMediana": 4.5,
+   "aprovados": 3,
+   "criterios": {
+    "Encomenda": 3.4,
+    "Fidelidade": 8.0,
+    "Dados": 7.5,
+    "Referências": 6.5,
+    "Mérito": 4.2,
+    "Forma": 4.6
+   },
+   "criterioMinimo": {
+    "Encomenda": 13,
+    "Mérito": 1
+   },
+   "conferidas": 1917,
+   "fiel": 1664,
+   "impreciso": 162,
+   "distorcido": 14,
+   "naoEncontrado": 1,
+   "naoVerificavel": 76,
+   "taxaFiel": 90.4,
+   "citDiretas": 149,
+   "citDiretasFiel": 143,
+   "numerosRefeitos": 617,
+   "numerosDivergentes": 4,
+   "refsConferidas": 433,
+   "refsErro": 76,
+   "refsErroPct": 17.6,
+   "citadasSemRef": 16,
+   "razaoPaginas": 2.6,
+   "medidor": 94.6
+  },
+  "light": {
+   "n": 5,
+   "nota": 4.7,
+   "notaMediana": 4.5,
+   "aprovados": 2,
+   "criterios": {
+    "Encomenda": 3.5,
+    "Fidelidade": 8.6,
+    "Dados": 8.3,
+    "Referências": 6.2,
+    "Mérito": 4.2,
+    "Forma": 5.2
+   },
+   "criterioMinimo": {
+    "Encomenda": 5
+   },
+   "conferidas": 567,
+   "fiel": 505,
+   "impreciso": 31,
+   "distorcido": 1,
+   "naoEncontrado": 0,
+   "naoVerificavel": 30,
+   "taxaFiel": 94.0,
+   "citDiretas": 69,
+   "citDiretasFiel": 67,
+   "numerosRefeitos": 242,
+   "numerosDivergentes": 0,
+   "refsConferidas": 179,
+   "refsErro": 26,
+   "refsErroPct": 14.5,
+   "citadasSemRef": 8,
+   "razaoPaginas": 3.0,
+   "medidor": 97.6
+  },
+  "final": {
+   "n": 14,
+   "nota": 5.4,
+   "notaMediana": 5.5,
+   "aprovados": 10,
+   "criterios": {
+    "Encomenda": 3.9,
+    "Fidelidade": 8.6,
+    "Dados": 8.0,
+    "Referências": 6.8,
+    "Mérito": 4.8,
+    "Forma": 5.1
+   },
+   "criterioMinimo": {
+    "Encomenda": 13,
+    "Forma": 1
+   },
+   "conferidas": 1780,
+   "fiel": 1613,
+   "impreciso": 100,
+   "distorcido": 5,
+   "naoEncontrado": 0,
+   "naoVerificavel": 62,
+   "taxaFiel": 93.9,
+   "citDiretas": 170,
+   "citDiretasFiel": 164,
+   "numerosRefeitos": 545,
+   "numerosDivergentes": 2,
+   "refsConferidas": 518,
+   "refsErro": 78,
+   "refsErroPct": 15.1,
+   "citadasSemRef": 9,
+   "razaoPaginas": 2.8,
+   "medidor": 95.4
+  },
+  "subiram": 12,
+  "iguais": 2,
+  "cairam": 0,
+  "ganhoMedio": 0.8,
+  "custoPorPontoMediano": 55.0,
+  "modalidade": {
+   "artigo": {
+    "n": 10,
+    "notaV1": 4.5,
+    "notaFinal": 5.3
+   },
+   "monografia": {
+    "n": 4,
+    "notaV1": 4.6,
+    "notaFinal": 5.5
+   }
+  },
+  "modalidadeMannWhitneyP": 0.883,
+  "geradorComJ2": {
+   "False": {
+    "n": 10,
+    "nota": 4.35,
+    "encomenda": 2.95,
+    "trabalhos": [
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   "True": {
+    "n": 4,
+    "nota": 5.13,
+    "encomenda": 4.5,
+    "trabalhos": [
+     19,
+     21,
+     22,
+     23
+    ]
+   }
+  }
+ },
+ "cruzamentos": [
+  {
+   "cruzamento": "Nota final × custo acumulado de geração",
+   "n": 14,
+   "rho": 0.1,
+   "p": 0.727
+  },
+  {
+   "cruzamento": "Nota v1 × custo da v1",
+   "n": 14,
+   "rho": 0.06,
+   "p": 0.839
+  },
+  {
+   "cruzamento": "Nota do juiz × medidor interno",
+   "n": 33,
+   "rho": 0.21,
+   "p": 0.237
+  },
+  {
+   "cruzamento": "Nota × razão páginas entregues/pedidas",
+   "n": 33,
+   "rho": -0.03,
+   "p": 0.859
+  },
+  {
+   "cruzamento": "Nota × taxa de fidelidade",
+   "n": 33,
+   "rho": 0.18,
+   "p": 0.328
+  },
+  {
+   "cruzamento": "Nota × % de referências com erro",
+   "n": 33,
+   "rho": 0.19,
+   "p": 0.296
+  },
+  {
+   "cruzamento": "Nota × % do corpus com texto integral",
+   "n": 33,
+   "rho": 0.22,
+   "p": 0.21
+  },
+  {
+   "cruzamento": "Nota × obras com PDF no pacote do juiz",
+   "n": 33,
+   "rho": 0.2,
+   "p": 0.259
+  },
+  {
+   "cruzamento": "Nota × pendências abertas",
+   "n": 33,
+   "rho": -0.15,
+   "p": 0.412
+  },
+  {
+   "cruzamento": "Nota × tamanho do corpus",
+   "n": 33,
+   "rho": -0.03,
+   "p": 0.886
+  },
+  {
+   "cruzamento": "Ganho de nota (v1→final) × PDFs importados",
+   "n": 14,
+   "rho": -0.08,
+   "p": 0.774
+  },
+  {
+   "cruzamento": "Ganho de nota × custo da pós-produção",
+   "n": 14,
+   "rho": 0.15,
+   "p": 0.604
+  },
+  {
+   "cruzamento": "Ganho de nota × nota da v1",
+   "n": 14,
+   "rho": -0.11,
+   "p": 0.712
+  },
+  {
+   "cruzamento": "Custo do juiz × palavras do trabalho",
+   "n": 33,
+   "rho": 0.42,
+   "p": 0.015
+  },
+  {
+   "cruzamento": "Tempo do juiz × palavras do trabalho",
+   "n": 33,
+   "rho": 0.53,
+   "p": 0.002
+  },
+  {
+   "cruzamento": "Nota × critério Encomenda",
+   "n": 33,
+   "rho": 0.81,
+   "p": 0.0
+  },
+  {
+   "cruzamento": "Nota × critério Fidelidade",
+   "n": 33,
+   "rho": 0.35,
+   "p": 0.044
+  },
+  {
+   "cruzamento": "Nota × critério Dados",
+   "n": 33,
+   "rho": 0.15,
+   "p": 0.402
+  },
+  {
+   "cruzamento": "Nota × critério Referências",
+   "n": 33,
+   "rho": 0.17,
+   "p": 0.356
+  },
+  {
+   "cruzamento": "Nota × critério Mérito",
+   "n": 33,
+   "rho": 0.9,
+   "p": 0.0
+  },
+  {
+   "cruzamento": "Nota × critério Forma",
+   "n": 33,
+   "rho": 0.24,
+   "p": 0.171
+  }
+ ],
+ "correlacaoCriterios": {
+  "Encomenda": {
+   "Encomenda": 1.0,
+   "Fidelidade": 0.17,
+   "Dados": 0.04,
+   "Referências": 0.11,
+   "Mérito": 0.73,
+   "Forma": 0.28
+  },
+  "Fidelidade": {
+   "Encomenda": 0.17,
+   "Fidelidade": 1.0,
+   "Dados": 0.26,
+   "Referências": -0.01,
+   "Mérito": 0.42,
+   "Forma": 0.25
+  },
+  "Dados": {
+   "Encomenda": 0.04,
+   "Fidelidade": 0.26,
+   "Dados": 1.0,
+   "Referências": 0.05,
+   "Mérito": 0.25,
+   "Forma": 0.1
+  },
+  "Referências": {
+   "Encomenda": 0.11,
+   "Fidelidade": -0.01,
+   "Dados": 0.05,
+   "Referências": 1.0,
+   "Mérito": 0.18,
+   "Forma": 0.18
+  },
+  "Mérito": {
+   "Encomenda": 0.73,
+   "Fidelidade": 0.42,
+   "Dados": 0.25,
+   "Referências": 0.18,
+   "Mérito": 1.0,
+   "Forma": 0.24
+  },
+  "Forma": {
+   "Encomenda": 0.28,
+   "Fidelidade": 0.25,
+   "Dados": 0.1,
+   "Referências": 0.18,
+   "Mérito": 0.24,
+   "Forma": 1.0
+  }
+ },
+ "problemas": {
+  "v1": {
+   "Pergunta da encomenda não respondida ou trocada": 14,
+   "Método não executado ou não reproduzível": 11,
+   "Contradição interna (contagens, quadro × texto)": 11,
+   "Extensão e legibilidade": 4,
+   "Fonte obrigatória ausente ou minimizada": 5,
+   "Leitura errada ou seletiva, evidência não usada": 7,
+   "Remissão a parte inexistente ou texto corrompido": 9,
+   "Referências e citações com erro": 6
+  },
+  "final": {
+   "Pergunta da encomenda não respondida ou trocada": 13,
+   "Método não executado ou não reproduzível": 14,
+   "Contradição interna (contagens, quadro × texto)": 10,
+   "Extensão e legibilidade": 12,
+   "Fonte obrigatória ausente ou minimizada": 4,
+   "Leitura errada ou seletiva, evidência não usada": 8,
+   "Remissão a parte inexistente ou texto corrompido": 7,
+   "Referências e citações com erro": 4
+  },
+  "n": 14
+ },
+ "fortes": {
+  "v1": {
+   "Fidelidade e rastreabilidade das fontes": 13,
+   "Dados e números corretos": 9,
+   "Honestidade e calibração das conclusões": 13,
+   "Estrutura, forma e normas": 0,
+   "Síntese e mérito técnico": 3
+  },
+  "final": {
+   "Fidelidade e rastreabilidade das fontes": 14,
+   "Dados e números corretos": 11,
+   "Honestidade e calibração das conclusões": 14,
+   "Estrutura, forma e normas": 0,
+   "Síntese e mérito técnico": 3
+  }
+ },
+ "codigo": {
+  "commits": 126,
+  "primeiro": "2026-09-24",
+  "ultimo": "2026-12-01",
+  "arquivosCodigo": 130,
+  "linhasCodigo": 25339,
+  "arquivosTeste": 31,
+  "declaracoesDeTeste": 177,
+  "declaracoesDeTesteNota": "declarações it(…)/test(…) nos arquivos .test.ts, não os testes que o vitest executa: testes gerados em laço contam uma vez",
+  "linhasDocs": 2020,
+  "commitsPorSemana": {
+   "2026-09-21/2026-09-27": 60,
+   "2026-09-28/2026-10-04": 23,
+   "2026-10-05/2026-10-11": 4,
+   "2026-10-12/2026-10-18": 2,
+   "2026-10-26/2026-11-01": 1,
+   "2026-11-02/2026-11-08": 2,
+   "2026-11-09/2026-11-15": 22,
+   "2026-11-16/2026-11-22": 2,
+   "2026-11-23/2026-11-29": 6,
+   "2026-11-30/2026-12-06": 4
+  },
+  "corte": "1dba193",
+  "commitsDepoisDoCorte": 8,
+  "exclui": [
+   "scripts/relatorio/",
+   "site/"
+  ]
+ }
+}

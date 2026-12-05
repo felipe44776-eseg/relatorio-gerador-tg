@@ -1,0 +1,255 @@
+<svg role="img" aria-label="Barras empilhadas: vereditos do juiz sobre as afirmações conferidas, v1 e final" xmlns:xlink="http://www.w3.org/1999/xlink" width="490.985156pt" height="234.175193pt" viewBox="0 0 490.985156 234.175193" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T21:37:14.148951</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 234.175193 
+L 490.985156 234.175193 
+L 490.985156 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.04375 149.448328 
+L 475.44375 149.448328 
+L 475.44375 21.936328 
+L 29.04375 21.936328 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="tt0" class="marca"><title>Versão final · Fiel: 1.613 de 1.780 afirmações (90,6%)</title>
+    <path d="M 29.04375 143.652328 
+L 433.562402 143.652328 
+L 433.562402 102.519425 
+L 29.04375 102.519425 
+z
+" clip-path="url(#p3e364da372)" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt1" class="marca"><title>Versão final · Impreciso: 100 de 1.780 afirmações (5,6%)</title>
+    <path d="M 433.562402 143.652328 
+L 458.641053 143.652328 
+L 458.641053 102.519425 
+L 433.562402 102.519425 
+z
+" clip-path="url(#p3e364da372)" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2" class="marca"><title>Versão final · Distorcido ou não encontrado: 5 de 1.780 afirmações (0,3%)</title>
+    <path d="M 458.641053 143.652328 
+L 459.894986 143.652328 
+L 459.894986 102.519425 
+L 458.641053 102.519425 
+z
+" clip-path="url(#p3e364da372)" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt3" class="marca"><title>Versão final · Não verificável (sem texto): 62 de 1.780 afirmações (3,5%)</title>
+    <path d="M 459.894986 143.652328 
+L 475.44375 143.652328 
+L 475.44375 102.519425 
+L 459.894986 102.519425 
+z
+" clip-path="url(#p3e364da372)" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt4" class="marca"><title>v1 · Fiel: 1.664 de 1.917 afirmações (86,8%)</title>
+    <path d="M 29.04375 68.865231 
+L 416.529196 68.865231 
+L 416.529196 27.732328 
+L 29.04375 27.732328 
+z
+" clip-path="url(#p3e364da372)" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt5" class="marca"><title>v1 · Impreciso: 162 de 1.917 afirmações (8,5%)</title>
+    <path d="M 416.529196 68.865231 
+L 454.25314 68.865231 
+L 454.25314 27.732328 
+L 416.529196 27.732328 
+z
+" clip-path="url(#p3e364da372)" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt6" class="marca"><title>v1 · Distorcido ou não encontrado: 15 de 1.917 afirmações (0,8%)</title>
+    <path d="M 454.25314 68.865231 
+L 457.746097 68.865231 
+L 457.746097 27.732328 
+L 454.25314 27.732328 
+z
+" clip-path="url(#p3e364da372)" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt7" class="marca"><title>v1 · Não verificável (sem texto): 76 de 1.917 afirmações (4,0%)</title>
+    <path d="M 457.746097 68.865231 
+L 475.44375 68.865231 
+L 475.44375 27.732328 
+L 457.746097 27.732328 
+z
+" clip-path="url(#p3e364da372)" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m85b9cded6a" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m85b9cded6a" x="29.04375" y="149.448328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="29.04375" y="163.728602" transform="rotate(-0 29.04375 163.728602)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m85b9cded6a" x="118.32375" y="149.448328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="118.32375" y="163.728602" transform="rotate(-0 118.32375 163.728602)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m85b9cded6a" x="207.60375" y="149.448328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="207.60375" y="163.728602" transform="rotate(-0 207.60375 163.728602)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m85b9cded6a" x="296.88375" y="149.448328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="296.88375" y="163.728602" transform="rotate(-0 296.88375 163.728602)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m85b9cded6a" x="386.16375" y="149.448328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="386.16375" y="163.728602" transform="rotate(-0 386.16375 163.728602)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m85b9cded6a" x="475.44375" y="149.448328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="475.44375" y="163.728602" transform="rotate(-0 475.44375 163.728602)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="252.24375" y="177.113367" transform="rotate(-0 252.24375 177.113367)">% das afirmações conferidas pelo juiz (inclui as não verificáveis, de obra sem texto)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="25.54375" y="126.726013" transform="rotate(-0 25.54375 126.726013)">final</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="25.54375" y="51.938916" transform="rotate(-0 25.54375 51.938916)">v1</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 29.04375 149.448328 
+L 475.44375 149.448328 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="231.303076" y="125.414978" transform="rotate(-0 231.303076 125.414978)">91%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="222.786473" y="50.627881" transform="rotate(-0 222.786473 50.627881)">87%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="435.391168" y="50.627881" transform="rotate(-0 435.391168 50.627881)">8%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="29.04375" y="15.936328" transform="rotate(-0 29.04375 15.936328)">Fidelidade às fontes: 1.917 e 1.780 afirmações conferidas</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_4">
+     <path d="M 36.042656 221.480974 
+L 54.042656 221.480974 
+L 54.042656 215.180974 
+L 36.042656 215.180974 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="61.242656" y="221.480974" transform="rotate(-0 61.242656 221.480974)">Fiel</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 93.743906 221.480974 
+L 111.743906 221.480974 
+L 111.743906 215.180974 
+L 93.743906 215.180974 
+z
+" style="fill: #00b894; stroke: #00b894; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="118.943906" y="221.480974" transform="rotate(-0 118.943906 221.480974)">Impreciso</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 175.951875 221.480974 
+L 193.951875 221.480974 
+L 193.951875 215.180974 
+L 175.951875 215.180974 
+z
+" style="fill: #f47230; stroke: #f47230; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="201.151875" y="221.480974" transform="rotate(-0 201.151875 221.480974)">Distorcido ou não encontrado</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 336.718594 221.480974 
+L 354.718594 221.480974 
+L 354.718594 215.180974 
+L 336.718594 215.180974 
+z
+" style="fill: #9c9c9c; stroke: #9c9c9c; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="361.918594" y="221.480974" transform="rotate(-0 361.918594 221.480974)">Não verificável (sem texto)</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3e364da372">
+   <rect x="29.04375" y="21.936328" width="446.4" height="127.512"/>
+  </clipPath>
+ </defs>
+</svg>

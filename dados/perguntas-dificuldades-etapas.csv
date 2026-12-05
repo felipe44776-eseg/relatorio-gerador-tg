@@ -1,0 +1,59 @@
+﻿etapa;trabalho;versaoFinal;problema
+e1;8;49;pergunta prática trocada por protocolo de codificação inexecutável pelo pipeline (orientador, normas, matriz), aprovado com 10 ressalvas
+e1;9;25;Pergunta trocada por comparação estatística entre classes com regra inviável para o corpus, prevista 'não avaliável' pelo crítico
+e1;10;41;pergunta comparativa fixada sem teste de viabilidade do corpus primário
+e1;11;42;recorte assistivo fixado sem sondar a interseção memória × assistiva
+e1;12;43;pergunta que exige revisão sistemática completa, incompatível com o corpus do pipeline
+e1;13;44;pergunta estreitada para heterogeneidade em ETL, trocando 'o quanto' por 'como'
+e1;14;45;desenho empírico aprovado sem checar se os dados centrais são alcançáveis
+e1;15;46;protocolo sistemático com critérios restritivos aprovado sem estimar rendimento nem cobrar todos os eixos da encomenda
+e1;16;47;reformulação afastou o termo central da encomenda (RPA) sem objetivo que o tratasse
+e1;17;48;objetivos explícitos do solicitante descartados com uma oração e tema estreitado ao tório
+e1;18;50;método documental com protocolo que o pipeline não executa, para uma encomenda que pedia modelo e simulação
+e1;19;52;o protocolo prevê controles humanos (recodificação, orientação) que o pipeline não executa
+e1;21;51;regra de célula com faixa aberta gera lacuna na alta densidade por construção
+e1;22;53;Caso trocado por revisão com aparato próprio e sem a verificação primária da lista de contratos, que deveria virar pendência humana
+e1;23;54;recorte pt mantido apesar de sondagem vazia e critério de transposição binário travado
+e1;40;40;"regra de classe direta com mínimo de três obras fixada sem teste de viabilidade do corpus; resultado nulo previsível"
+e1;55;55;"recorte excluiu as formulações anteriores a 2000, inclusive as obrigatórias Bowen e Carroll; H1 operacionalizada de forma assimétrica"
+e2;8;49;obrigatória não recuperada (sem DOI) e filtro pt aplicado contra ela
+e2;9;25;"Metade das obras sem texto integral na v1; PDFs só obtidos depois da entrega"
+e2;10;41;busca não alcança literatura cinzenta (IRDS) e não há bloqueio com corpus abaixo do mínimo
+e2;11;42;filtro por termo de memória esvaziou o estrato assistivo, sem fluxo registrado
+e2;12;43;corpus sem obra de referência em confiabilidade e concentrado em teses
+e2;13;44;obrigatórias sem DOI viraram pendência e ficaram fora sem busca por título, ISBN ou URL
+e2;16;47;obrigatórias sem DOI ficaram fora do levantamento e das contagens
+e2;17;48;obrigatórias sem DOI não entraram no corpus nem foram declaradas no texto
+e2;18;50;a seleção real (30 de 240) não segue nem registra o protocolo do e1
+e2;19;52;strings, datas e funil do levantamento não chegam ao texto
+e2;21;51;doze registros sem texto excluídos sem tentativa de acesso registrada
+e2;22;53;"Consultas, datas e funil registrados não chegam à redação; a pós-produção recusou supri-los"
+e2;23;54;obrigatória não recuperada (sem DOI) e corpus sem obra de jogos
+e2;40;40;18 de 35 obras só com resumo, 12 com cópia aberta bloqueada, sem pedido ao humano nem alerta de concentração na LC Waikiki
+e2;55;55;obrigatória sem DOI vira pendência e não entra no corpus: 7 de 9 nunca chegaram à redação, e Carroll, só com resumo, não foi cobrado
+eD;8;49;indicadores bibliométricos colados e repetidos em quase todas as seções
+eD;9;25;Contagens bibliométricas forçadas na seção de resultados como frases sem função
+eD;10;41;séries bibliométricas periféricas cobradas na seção 4 pelo checklist, com ressalva repetida
+eD;12;43;listas de termos das séries não documentadas no apêndice
+eD;14;45;"obrigatória de dados tratada como obra sem DOI; sem adapters para preços de mercados de predição e Focus do BCB; menu sem análise de mudanças de patamar"
+eD;15;46;sem série pertinente, o painel virou bibliometria que ocupa o texto
+eD;16;47;sem série pertinente, o painel virou bibliometria
+eD;17;48;painel bibliométrico em vez de séries de investimento e opinião pública
+eD;19;52;o Analista viu séries mensais truncadas em julho de 2023, embora os CSVs comecem em 2015
+eD;21;51;painel reduzido a uma contagem do OpenAlex
+eD;22;53;"Sem séries do BCB (Focus) ou de derivativos; leitura da meta Selic recusada e série de empréstimos irrelevante aceita"
+eD;23;54;séries sem filtro de idioma rotuladas como em português e números colados em parágrafos alheios
+eD;40;40;Analista recebeu só os últimos 30 meses das séries (desde 2023-07), embora os CSV cubram 2015 a 2025
+eD;55;55;"contagens do OpenAlex periféricas repetidas na seção 4; leituras a conferir da lente de dados não aplicadas"
+eP;8;49;obrigatória lida na pós-produção, mas recusada nos resultados para preservar o critério de idioma
+eP;9;25;Remendo sobre o desenho antigo, com remissão a numeração interna e página do PDF em vez da do periódico
+eP;10;41;parágrafo 4.1 reescrito sem reconferir o Quadro 1 da e6, gerando contradição
+eP;12;43;rodada com 11 PDFs alterou parágrafos sem reconciliar contagens entre seções
+eP;13;44;correções da Figura 1 e do Quadro 1 não aplicáveis pela pós-produção
+eP;16;47;estudos acrescentados atualizaram o texto, mas não o Quadro 1 nem frases antigas
+eP;17;48;PDFs novos mudaram o texto, mas o Quadro 1 não foi refeito
+eP;18;50;"a pós-produção não edita quadros e a regra de dado do setor bloqueia cortes; o Quadro 2 ficou contraditório"
+eP;19;52;"o editor não cria quadro e a regra de dado do setor barra cortes; o quadro-síntese virou parágrafo"
+eP;21;51;PDFs novos mudaram as contagens e as seções 4.1 e 5 ficaram divergentes
+eP;22;53;Edições parágrafo a parágrafo sem reconciliar quadros e rótulos: Quadro 2 contradiz o texto
+eP;23;54;controles da obrigatória recusados nos resultados por causa do critério de idioma

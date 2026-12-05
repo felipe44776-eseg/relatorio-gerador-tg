@@ -1,0 +1,515 @@
+<svg role="img" aria-label="Colunas: custo equivalente do gerador por dia" xmlns:xlink="http://www.w3.org/1999/xlink" width="566.51726pt" height="230.517094pt" viewBox="0 0 566.51726 230.517094" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T21:37:13.423068</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 230.517094 
+L 566.51726 230.517094 
+L 566.51726 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.804492 210.432328 
+L 547.004492 210.432328 
+L 547.004492 21.936328 
+L 44.804492 21.936328 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="110.10111" y="221.212602" transform="rotate(-0 110.10111 221.212602)">01/out</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="203.002801" y="221.212602" transform="rotate(-0 203.002801 221.212602)">15/out</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="315.811997" y="221.212602" transform="rotate(-0 315.811997 221.212602)">01/nov</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="408.713689" y="221.212602" transform="rotate(-0 408.713689 221.212602)">15/nov</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="514.88705" y="221.212602" transform="rotate(-0 514.88705 221.212602)">01/dez</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 44.804492 210.432328 
+L 547.004492 210.432328 
+" clip-path="url(#pa4348097e3)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="mc6451188b8" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc6451188b8" x="44.804492" y="210.432328" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="37.804492" y="214.072465" transform="rotate(-0 37.804492 214.072465)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 44.804492 185.408273 
+L 547.004492 185.408273 
+" clip-path="url(#pa4348097e3)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mc6451188b8" x="44.804492" y="185.408273" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="37.804492" y="189.048409" transform="rotate(-0 37.804492 189.048409)">100</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 44.804492 160.384217 
+L 547.004492 160.384217 
+" clip-path="url(#pa4348097e3)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mc6451188b8" x="44.804492" y="160.384217" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="37.804492" y="164.024354" transform="rotate(-0 37.804492 164.024354)">200</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 44.804492 135.360162 
+L 547.004492 135.360162 
+" clip-path="url(#pa4348097e3)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mc6451188b8" x="44.804492" y="135.360162" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="37.804492" y="139.000299" transform="rotate(-0 37.804492 139.000299)">300</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 44.804492 110.336107 
+L 547.004492 110.336107 
+" clip-path="url(#pa4348097e3)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mc6451188b8" x="44.804492" y="110.336107" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="37.804492" y="113.976243" transform="rotate(-0 37.804492 113.976243)">400</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <path d="M 44.804492 85.312051 
+L 547.004492 85.312051 
+" clip-path="url(#pa4348097e3)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mc6451188b8" x="44.804492" y="85.312051" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="37.804492" y="88.952188" transform="rotate(-0 37.804492 88.952188)">500</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_18">
+      <path d="M 44.804492 60.287996 
+L 547.004492 60.287996 
+" clip-path="url(#pa4348097e3)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mc6451188b8" x="44.804492" y="60.287996" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="37.804492" y="63.928132" transform="rotate(-0 37.804492 63.928132)">600</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20">
+      <path d="M 44.804492 35.26394 
+L 547.004492 35.26394 
+" clip-path="url(#pa4348097e3)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mc6451188b8" x="44.804492" y="35.26394" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="37.804492" y="38.904077" transform="rotate(-0 37.804492 38.904077)">700</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="15.017188" y="116.184328" transform="rotate(-90 15.017188 116.184328)">US$ equivalentes por dia</text>
+    </g>
+   </g>
+   <g id="tt0" class="marca"><title>25/09: US$ 61 eq. · 78 chamadas</title>
+    <path d="M 67.631765 210.432328 
+L 72.940433 210.432328 
+L 72.940433 195.07579 
+L 67.631765 195.07579 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt1" class="marca"><title>26/09: US$ 73 eq. · 215 chamadas</title>
+    <path d="M 74.2676 210.432328 
+L 79.576268 210.432328 
+L 79.576268 192.281109 
+L 74.2676 192.281109 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt2" class="marca"><title>30/09: US$ 57 eq. · 158 chamadas</title>
+    <path d="M 100.81094 210.432328 
+L 106.119608 210.432328 
+L 106.119608 196.18321 
+L 100.81094 196.18321 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt3" class="marca"><title>01/10: US$ 146 eq. · 363 chamadas</title>
+    <path d="M 107.446775 210.432328 
+L 112.755444 210.432328 
+L 112.755444 173.862253 
+L 107.446775 173.862253 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt4" class="marca"><title>07/10: US$ 40 eq. · 71 chamadas</title>
+    <path d="M 147.261786 210.432328 
+L 152.570454 210.432328 
+L 152.570454 200.476631 
+L 147.261786 200.476631 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt5" class="marca"><title>08/10: US$ 152 eq. · 292 chamadas</title>
+    <path d="M 153.897621 210.432328 
+L 159.206289 210.432328 
+L 159.206289 172.291418 
+L 153.897621 172.291418 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt6" class="marca"><title>09/10: US$ 70 eq. · 61 chamadas</title>
+    <path d="M 160.533456 210.432328 
+L 165.842124 210.432328 
+L 165.842124 193.018539 
+L 160.533456 193.018539 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt7" class="marca"><title>10/10: US$ 83 eq. · 55 chamadas</title>
+    <path d="M 167.169291 210.432328 
+L 172.477959 210.432328 
+L 172.477959 189.714765 
+L 167.169291 189.714765 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt8" class="marca"><title>11/10: US$ 68 eq. · 51 chamadas</title>
+    <path d="M 173.805126 210.432328 
+L 179.113795 210.432328 
+L 179.113795 193.384154 
+L 173.805126 193.384154 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt9" class="marca"><title>27/10: US$ 4 eq. · 3 chamadas</title>
+    <path d="M 279.978488 210.432328 
+L 285.287156 210.432328 
+L 285.287156 209.450566 
+L 279.978488 209.450566 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt10" class="marca"><title>28/10: US$ 35 eq. · 71 chamadas</title>
+    <path d="M 286.614323 210.432328 
+L 291.922991 210.432328 
+L 291.922991 201.628081 
+L 286.614323 201.628081 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt11" class="marca"><title>29/10: US$ 229 eq. · 420 chamadas</title>
+    <path d="M 293.250158 210.432328 
+L 298.558826 210.432328 
+L 298.558826 153.148921 
+L 293.250158 153.148921 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt12" class="marca"><title>04/11: US$ 13 eq. · 8 chamadas</title>
+    <path d="M 333.065169 210.432328 
+L 338.373837 210.432328 
+L 338.373837 207.140552 
+L 333.065169 207.140552 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt13" class="marca"><title>05/11: US$ 36 eq. · 67 chamadas</title>
+    <path d="M 339.701004 210.432328 
+L 345.009672 210.432328 
+L 345.009672 201.305843 
+L 339.701004 201.305843 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt14" class="marca"><title>06/11: US$ 56 eq. · 93 chamadas</title>
+    <path d="M 346.336839 210.432328 
+L 351.645507 210.432328 
+L 351.645507 196.457083 
+L 346.336839 196.457083 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt15" class="marca"><title>07/11: US$ 243 eq. · 382 chamadas</title>
+    <path d="M 352.972674 210.432328 
+L 358.281342 210.432328 
+L 358.281342 149.607119 
+L 352.972674 149.607119 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt16" class="marca"><title>08/11: US$ 260 eq. · 401 chamadas</title>
+    <path d="M 359.608509 210.432328 
+L 364.917177 210.432328 
+L 364.917177 145.256357 
+L 359.608509 145.256357 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt17" class="marca"><title>10/11: US$ 109 eq. · 124 chamadas</title>
+    <path d="M 372.880179 210.432328 
+L 378.188847 210.432328 
+L 378.188847 183.237017 
+L 372.880179 183.237017 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt18" class="marca"><title>11/11: US$ 638 eq. · 1040 chamadas</title>
+    <path d="M 379.516014 210.432328 
+L 384.824682 210.432328 
+L 384.824682 50.689955 
+L 379.516014 50.689955 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt19" class="marca"><title>12/11: US$ 280 eq. · 450 chamadas</title>
+    <path d="M 386.151849 210.432328 
+L 391.460518 210.432328 
+L 391.460518 140.276605 
+L 386.151849 140.276605 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt20" class="marca"><title>13/11: US$ 518 eq. · 754 chamadas</title>
+    <path d="M 392.787685 210.432328 
+L 398.096353 210.432328 
+L 398.096353 80.723603 
+L 392.787685 80.723603 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt21" class="marca"><title>14/11: US$ 61 eq. · 56 chamadas</title>
+    <path d="M 399.42352 210.432328 
+L 404.732188 210.432328 
+L 404.732188 195.058659 
+L 399.42352 195.058659 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt22" class="marca"><title>16/11: US$ 37 eq. · 35 chamadas</title>
+    <path d="M 412.69519 210.432328 
+L 418.003858 210.432328 
+L 418.003858 201.259213 
+L 412.69519 201.259213 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt23" class="marca"><title>17/11: US$ 17 eq. · 59 chamadas</title>
+    <path d="M 419.331025 210.432328 
+L 424.639693 210.432328 
+L 424.639693 206.054706 
+L 419.331025 206.054706 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt24" class="marca"><title>18/11: US$ 200 eq. · 346 chamadas</title>
+    <path d="M 425.96686 210.432328 
+L 431.275528 210.432328 
+L 431.275528 160.440629 
+L 425.96686 160.440629 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt25" class="marca"><title>19/11: US$ 287 eq. · 563 chamadas</title>
+    <path d="M 432.602695 210.432328 
+L 437.911363 210.432328 
+L 437.911363 138.54377 
+L 432.602695 138.54377 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt26" class="marca"><title>20/11: US$ 21 eq. · 39 chamadas</title>
+    <path d="M 439.23853 210.432328 
+L 444.547198 210.432328 
+L 444.547198 205.095006 
+L 439.23853 205.095006 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt27" class="marca"><title>23/11: US$ 109 eq. · 138 chamadas</title>
+    <path d="M 459.146036 210.432328 
+L 464.454704 210.432328 
+L 464.454704 183.106213 
+L 459.146036 183.106213 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt28" class="marca"><title>24/11: US$ 224 eq. · 320 chamadas</title>
+    <path d="M 465.781871 210.432328 
+L 471.090539 210.432328 
+L 471.090539 154.492847 
+L 465.781871 154.492847 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt29" class="marca"><title>25/11: US$ 41 eq. · 62 chamadas</title>
+    <path d="M 472.417706 210.432328 
+L 477.726374 210.432328 
+L 477.726374 200.256006 
+L 472.417706 200.256006 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt30" class="marca"><title>01/12: US$ 362 eq. · 713 chamadas</title>
+    <path d="M 512.232716 210.432328 
+L 517.541384 210.432328 
+L 517.541384 119.859989 
+L 512.232716 119.859989 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="tt31" class="marca"><title>02/12: US$ 485 eq. · 577 chamadas</title>
+    <path d="M 518.868551 210.432328 
+L 524.177219 210.432328 
+L 524.177219 88.997026 
+L 518.868551 88.997026 
+z
+" clip-path="url(#pa4348097e3)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 44.804492 210.432328 
+L 44.804492 21.936328 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 44.804492 210.432328 
+L 547.004492 210.432328 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 76.921934 185.966609 
+Q 76.921934 188.123344 76.921934 190.280079 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="76.921934" y="180.281109" transform="rotate(-0 76.921934 180.281109)">#4: 1º TG inteiro</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 163.18779 165.976952 
+Q 163.18779 168.133675 163.18779 170.290398 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="163.18779" y="160.291418" transform="rotate(-0 163.18779 160.291418)">#7 (perfil alto)</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 382.170348 44.375454 
+Q 382.170348 46.532189 382.170348 48.688924 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="382.170348" y="38.689955" transform="rotate(-0 382.170348 38.689955)">1ª noite inteira da fila</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 468.436205 148.178382 
+Q 468.436205 150.335105 468.436205 152.491828 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="468.436205" y="142.492847" transform="rotate(-0 468.436205 142.492847)">ciclo light</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 521.522885 82.682525 
+Q 521.522885 84.83926 521.522885 86.995995 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="521.522885" y="76.997026" transform="rotate(-0 521.522885 76.997026)">PDFs do colaborador</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="44.804492" y="15.936328" transform="rotate(-0 44.804492 15.936328)">Consumo do gerador por dia (25/09 a 02/12)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa4348097e3">
+   <rect x="44.804492" y="21.936328" width="502.2" height="188.496"/>
+  </clipPath>
+ </defs>
+</svg>

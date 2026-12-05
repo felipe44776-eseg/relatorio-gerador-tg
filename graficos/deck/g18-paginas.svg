@@ -1,0 +1,326 @@
+<svg role="img" aria-label="Dispersão: páginas pedidas contra páginas do PDF final" xmlns:xlink="http://www.w3.org/1999/xlink" width="430.754805pt" height="251.15625pt" viewBox="0 0 430.754805 251.15625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T22:06:22.895168</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 251.15625 
+L 430.754805 251.15625 
+L 430.754805 -0 
+L -0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.706836 216.499725 
+L 299.850836 216.499725 
+L 299.850836 34.656525 
+L 38.706836 34.656525 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="38.706836" y="227.279998" transform="rotate(-0 38.706836 227.279998)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="91.272053" y="227.279998" transform="rotate(-0 91.272053 227.279998)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="143.837271" y="227.279998" transform="rotate(-0 143.837271 227.279998)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="196.402488" y="227.279998" transform="rotate(-0 196.402488 227.279998)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="248.967706" y="227.279998" transform="rotate(-0 248.967706 227.279998)">80</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="169.278836" y="240.664764" transform="rotate(-0 169.278836 240.664764)">páginas de texto pedidas</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 38.706836 216.499725 
+L 299.850836 216.499725 
+" clip-path="url(#p15546d790b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="m57b0b33787" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m57b0b33787" x="38.706836" y="216.499725" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="31.706836" y="220.139862" transform="rotate(-0 31.706836 220.139862)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 38.706836 179.896826 
+L 299.850836 179.896826 
+" clip-path="url(#p15546d790b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m57b0b33787" x="38.706836" y="179.896826" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="31.706836" y="183.536963" transform="rotate(-0 31.706836 183.536963)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 38.706836 143.293928 
+L 299.850836 143.293928 
+" clip-path="url(#p15546d790b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m57b0b33787" x="38.706836" y="143.293928" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="31.706836" y="146.934065" transform="rotate(-0 31.706836 146.934065)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 38.706836 106.691029 
+L 299.850836 106.691029 
+" clip-path="url(#p15546d790b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m57b0b33787" x="38.706836" y="106.691029" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="31.706836" y="110.331166" transform="rotate(-0 31.706836 110.331166)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 38.706836 70.088131 
+L 299.850836 70.088131 
+" clip-path="url(#p15546d790b)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m57b0b33787" x="38.706836" y="70.088131" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="31.706836" y="73.728268" transform="rotate(-0 31.706836 73.728268)">80</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="14.480273" y="125.578125" transform="rotate(-90 14.480273 125.578125)">páginas do PDF final (com pré-textuais e referências)</text>
+    </g>
+   </g>
+   <g id="tt0" class="marca"><title>#8 (versão final, pedido #49): 45 páginas de texto pedidas, PDF de 91 páginas (2,0×)</title>
+    <defs>
+     <path id="m964bba5b55" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#m964bba5b55" x="156.978575" y="49.956537" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt1" class="marca"><title>#10 (versão final, pedido #41): 10 páginas de texto pedidas, PDF de 28 páginas (2,8×)</title>
+    <defs>
+     <path id="ma0051fc8cc" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="64.989445" y="165.255667" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt2" class="marca"><title>#11 (versão final, pedido #42): 10 páginas de texto pedidas, PDF de 39 páginas (3,9×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="64.989445" y="145.124073" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt3" class="marca"><title>#12 (versão final, pedido #43): 15 páginas de texto pedidas, PDF de 38 páginas (2,5×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="78.130749" y="146.954218" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt4" class="marca"><title>#13 (versão final, pedido #44): 10 páginas de texto pedidas, PDF de 45 páginas (4,5×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#m964bba5b55" x="64.989445" y="134.143203" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt5" class="marca"><title>#14 (versão final, pedido #45): 15 páginas de texto pedidas, PDF de 37 páginas (2,5×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="78.130749" y="148.784363" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt6" class="marca"><title>#15 (versão final, pedido #46): 15 páginas de texto pedidas, PDF de 34 páginas (2,3×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="78.130749" y="154.274797" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt7" class="marca"><title>#16 (versão final, pedido #47): 10 páginas de texto pedidas, PDF de 29 páginas (2,9×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="64.989445" y="163.425522" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt8" class="marca"><title>#17 (versão final, pedido #48): 15 páginas de texto pedidas, PDF de 38 páginas (2,5×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="78.130749" y="146.954218" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt9" class="marca"><title>#18 (versão final, pedido #50): 10 páginas de texto pedidas, PDF de 42 páginas (4,2×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="64.989445" y="139.633638" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt10" class="marca"><title>#19 (versão final, pedido #52): 45 páginas de texto pedidas, PDF de 92 páginas (2,0×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#m964bba5b55" x="156.978575" y="48.126392" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt11" class="marca"><title>#21 (versão final, pedido #51): 10 páginas de texto pedidas, PDF de 28 páginas (2,8×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="64.989445" y="165.255667" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt12" class="marca"><title>#22 (versão final, pedido #53): 45 páginas de texto pedidas, PDF de 86 páginas (1,9×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#m964bba5b55" x="156.978575" y="59.107261" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt13" class="marca"><title>#23 (versão final, pedido #54): 15 páginas de texto pedidas, PDF de 30 páginas (2,0×)</title>
+    <g clip-path="url(#p15546d790b)">
+     <use xlink:href="#ma0051fc8cc" x="78.130749" y="161.595377" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 38.706836 216.499725 
+L 299.850836 34.656525 
+" clip-path="url(#p15546d790b)" style="fill: none; stroke-dasharray: 3,3; stroke-dashoffset: 0; stroke: #9c9c9c"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 38.706836 216.499725 
+L 38.706836 34.656525 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 38.706836 216.499725 
+L 299.850836 216.499725 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #666666" transform="translate(229.902613 96.754851) rotate(-33)">entregue = pedido</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; fill: #191919" transform="translate(38.706836 17.228341)">Extensão das 14 versões finais: PDF com 2,8× as páginas pedidas, em média</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; fill: #191919" transform="translate(38.706836 28.656525)">(extensão liberada pelos autores)</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_17">
+     <defs>
+      <path id="m0b427902dd" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #257de0"/>
+     </defs>
+     <g>
+      <use xlink:href="#m0b427902dd" x="230.528336" y="190.409041" style="fill: #257de0; stroke: #257de0"/>
+     </g>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="246.728336" y="193.559041" transform="rotate(-0 246.728336 193.559041)">Artigo</text>
+    </g>
+    <g id="line2d_18">
+     <defs>
+      <path id="m8f834e16b5" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #f47230"/>
+     </defs>
+     <g>
+      <use xlink:href="#m8f834e16b5" x="230.528336" y="203.355506" style="fill: #f47230; stroke: #f47230"/>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="246.728336" y="206.505506" transform="rotate(-0 246.728336 206.505506)">Monografia</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p15546d790b">
+   <rect x="38.706836" y="34.656525" width="261.144" height="181.8432"/>
+  </clipPath>
+ </defs>
+</svg>

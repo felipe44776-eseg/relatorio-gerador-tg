@@ -1,0 +1,680 @@
+<svg role="img" aria-label="Halteres: horas de relógio e horas de modelo de cada trabalho original" xmlns:xlink="http://www.w3.org/1999/xlink" width="530.830312pt" height="409.863235pt" viewBox="0 0 530.830312 409.863235" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T22:06:21.662289</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 409.863235 
+L 530.830312 409.863235 
+L 530.830312 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 153.218437 372.893704 
+L 474.626437 372.893704 
+L 474.626437 21.936328 
+L 153.218437 21.936328 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 185.694685 372.893704 
+L 185.694685 21.936328 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="mbd4b3ec76d" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mbd4b3ec76d" x="185.694685" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="185.694685" y="387.173978" transform="rotate(-0 185.694685 387.173978)">5</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 227.99578 372.893704 
+L 227.99578 21.936328 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mbd4b3ec76d" x="227.99578" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="227.99578" y="387.173978" transform="rotate(-0 227.99578 387.173978)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 270.296875 372.893704 
+L 270.296875 21.936328 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mbd4b3ec76d" x="270.296875" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="270.296875" y="387.173978" transform="rotate(-0 270.296875 387.173978)">15</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 312.59797 372.893704 
+L 312.59797 21.936328 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mbd4b3ec76d" x="312.59797" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="312.59797" y="387.173978" transform="rotate(-0 312.59797 387.173978)">20</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 354.899065 372.893704 
+L 354.899065 21.936328 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mbd4b3ec76d" x="354.899065" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="354.899065" y="387.173978" transform="rotate(-0 354.899065 387.173978)">25</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 397.20016 372.893704 
+L 397.20016 21.936328 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mbd4b3ec76d" x="397.20016" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="397.20016" y="387.173978" transform="rotate(-0 397.20016 387.173978)">30</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 439.501255 372.893704 
+L 439.501255 21.936328 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mbd4b3ec76d" x="439.501255" y="372.893704" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="439.501255" y="387.173978" transform="rotate(-0 439.501255 387.173978)">35</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="313.922438" y="400.558743" transform="rotate(-0 313.922438 400.558743)">horas</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="360.035212" transform="rotate(-0 149.718437 360.035212)">#6 Aumento da vigilância na in…</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_16"/>
+     <g id="text_10">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="344.082604" transform="rotate(-0 149.718437 344.082604)">#55 A importância da Responsabi…</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17"/>
+     <g id="text_11">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="328.129996" transform="rotate(-0 149.718437 328.129996)">#5 A aplicação da inteligência…</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18"/>
+     <g id="text_12">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="312.177388" transform="rotate(-0 149.718437 312.177388)">#4 Consumo de água e energia p…</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="296.22478" transform="rotate(-0 149.718437 296.22478)">#10 Fatores tecnologicos associ…</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_20"/>
+     <g id="text_14">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="280.272172" transform="rotate(-0 149.718437 280.272172)">#21 Avaliação Comparativa das t…</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_21"/>
+     <g id="text_15">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="264.319564" transform="rotate(-0 149.718437 264.319564)">#23 Estratégias de segurança da…</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_22"/>
+     <g id="text_16">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="248.366956" transform="rotate(-0 149.718437 248.366956)">#16 automação robótica de proce…</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_23"/>
+     <g id="text_17">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="232.414348" transform="rotate(-0 149.718437 232.414348)">#40 Estratégias de escoamento d…</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_24"/>
+     <g id="text_18">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="216.46174" transform="rotate(-0 149.718437 216.46174)">#13 Engenharia de Dados e o seu…</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_25"/>
+     <g id="text_19">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="200.509132" transform="rotate(-0 149.718437 200.509132)">#15 Resfriamento a ar e líquido…</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_26"/>
+     <g id="text_20">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="184.558932" transform="rotate(-0 149.718437 184.558932)">#18 Simulador de Operações Logí…</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_27"/>
+     <g id="text_21">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="168.603916" transform="rotate(-0 149.718437 168.603916)">#11 Desempenho de memória na vi…</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_28"/>
+     <g id="text_22">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="152.651308" transform="rotate(-0 149.718437 152.651308)">#14 A Kalshy prova a SELIC, um…</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_29"/>
+     <g id="text_23">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="136.6987" transform="rotate(-0 149.718437 136.6987)">#12 Aplicação de Inteligência A…</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_30"/>
+     <g id="text_24">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="120.746092" transform="rotate(-0 149.718437 120.746092)">#17 Energia nuclear e novas tec…</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_31"/>
+     <g id="text_25">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="104.793484" transform="rotate(-0 149.718437 104.793484)">#19 Estudo de estratégias para…</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_32"/>
+     <g id="text_26">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="88.840876" transform="rotate(-0 149.718437 88.840876)">#8 Segurança da Informação na…</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_33"/>
+     <g id="text_27">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="72.888268" transform="rotate(-0 149.718437 72.888268)">#9 Revisão bibliografica sobre…</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_34"/>
+     <g id="text_28">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="56.93566" transform="rotate(-0 149.718437 56.93566)">#22 Estudo de caso onde a Kalsh…</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_35"/>
+     <g id="text_29">
+      <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="149.718437" y="40.983052" transform="rotate(-0 149.718437 40.983052)">#7 Raizes linguisticas</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_36">
+    <path d="M 167.827892 356.941096 
+L 210.83323 356.941096 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 176.598892 340.988488 
+L 212.328082 340.988488 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 171.961395 325.03588 
+L 215.192729 325.03588 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 235.389984 309.083272 
+L 235.389984 309.083272 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 191.956521 293.130664 
+L 254.735113 293.130664 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 195.162244 277.178056 
+L 256.032135 277.178056 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 197.179654 261.225448 
+L 263.684338 261.225448 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 205.132187 245.27284 
+L 283.055435 245.27284 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 205.682888 229.320232 
+L 284.675607 229.320232 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_45">
+    <path d="M 204.151995 213.367624 
+L 288.940596 213.367624 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_46">
+    <path d="M 203.237112 197.415016 
+L 291.717205 197.415016 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_47">
+    <path d="M 207.177353 181.462408 
+L 296.216053 181.462408 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_48">
+    <path d="M 224.000635 165.5098 
+L 301.236401 165.5098 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_49">
+    <path d="M 208.76543 149.557192 
+L 301.599876 149.557192 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_50">
+    <path d="M 205.259593 133.604584 
+L 303.409103 133.604584 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_51">
+    <path d="M 210.970572 117.651976 
+L 316.074131 117.651976 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_52">
+    <path d="M 212.953349 101.699368 
+L 320.032909 101.699368 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_53">
+    <path d="M 220.980019 85.74676 
+L 336.361198 85.74676 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_54">
+    <path d="M 226.946683 69.794152 
+L 337.965944 69.794152 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 221.595159 53.841544 
+L 363.550245 53.841544 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_56">
+    <path d="M 244.480543 37.888936 
+L 460.016983 37.888936 
+" clip-path="url(#p72d428b118)" style="fill: none; stroke: #e6e6e6; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="tt0" class="marca"><title>#6: 2,9 h de relógio com chamada em andamento</title>
+    <defs>
+     <path id="m9a023e5670" d="M 0 3.708099 
+C 0.983399 3.708099 1.926654 3.317391 2.622022 2.622022 
+C 3.317391 1.926654 3.708099 0.983399 3.708099 0 
+C 3.708099 -0.983399 3.317391 -1.926654 2.622022 -2.622022 
+C 1.926654 -3.317391 0.983399 -3.708099 0 -3.708099 
+C -0.983399 -3.708099 -1.926654 -3.317391 -2.622022 -2.622022 
+C -3.317391 -1.926654 -3.708099 -0.983399 -3.708099 0 
+C -3.708099 0.983399 -3.317391 1.926654 -2.622022 2.622022 
+C -1.926654 3.317391 -0.983399 3.708099 0 3.708099 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="167.827892" y="356.941096" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt2" class="marca"><title>#55: 3,9 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="176.598892" y="340.988488" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt4" class="marca"><title>#5: 3,4 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="171.961395" y="325.03588" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt6" class="marca"><title>#4: 10,9 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="235.389984" y="309.083272" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt8" class="marca"><title>#10: 5,7 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="191.956521" y="293.130664" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt10" class="marca"><title>#21: 6,1 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="195.162244" y="277.178056" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt12" class="marca"><title>#23: 6,4 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="197.179654" y="261.225448" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt14" class="marca"><title>#16: 7,3 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="205.132187" y="245.27284" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt16" class="marca"><title>#40: 7,4 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="205.682888" y="229.320232" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt18" class="marca"><title>#13: 7,2 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="204.151995" y="213.367624" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt20" class="marca"><title>#15: 7,1 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="203.237112" y="197.415016" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt22" class="marca"><title>#18: 7,5 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="207.177353" y="181.462408" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt24" class="marca"><title>#11: 9,5 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="224.000635" y="165.5098" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt26" class="marca"><title>#14: 7,7 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="208.76543" y="149.557192" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt28" class="marca"><title>#12: 7,3 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="205.259593" y="133.604584" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt30" class="marca"><title>#17: 8,0 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="210.970572" y="117.651976" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt32" class="marca"><title>#19: 8,2 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="212.953349" y="101.699368" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt34" class="marca"><title>#8: 9,2 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="220.980019" y="85.74676" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt36" class="marca"><title>#9: 9,9 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="226.946683" y="69.794152" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt38" class="marca"><title>#22: 9,2 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="221.595159" y="53.841544" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt40" class="marca"><title>#7: 11,9 h de relógio com chamada em andamento</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#m9a023e5670" x="244.480543" y="37.888936" style="fill: #9c9c9c; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 153.218437 372.893704 
+L 474.626437 372.893704 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="tt1" class="marca"><title>#6: 8,0 h de modelo · paralelismo 2,8×</title>
+    <defs>
+     <path id="mf74b18d670" d="M 0 3.708099 
+C 0.983399 3.708099 1.926654 3.317391 2.622022 2.622022 
+C 3.317391 1.926654 3.708099 0.983399 3.708099 0 
+C 3.708099 -0.983399 3.317391 -1.926654 2.622022 -2.622022 
+C 1.926654 -3.317391 0.983399 -3.708099 0 -3.708099 
+C -0.983399 -3.708099 -1.926654 -3.317391 -2.622022 -2.622022 
+C -3.317391 -1.926654 -3.708099 -0.983399 -3.708099 0 
+C -3.708099 0.983399 -3.317391 1.926654 -2.622022 2.622022 
+C -1.926654 3.317391 -0.983399 3.708099 0 3.708099 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="210.83323" y="356.941096" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt3" class="marca"><title>#55: 8,1 h de modelo · paralelismo 2,1×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="212.328082" y="340.988488" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt5" class="marca"><title>#5: 8,5 h de modelo · paralelismo 2,5×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="215.192729" y="325.03588" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt7" class="marca"><title>#4: 10,9 h de modelo · paralelismo 1,0×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="235.389984" y="309.083272" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt9" class="marca"><title>#10: 13,2 h de modelo · paralelismo 2,3×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="254.735113" y="293.130664" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt11" class="marca"><title>#21: 13,3 h de modelo · paralelismo 2,2×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="256.032135" y="277.178056" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt13" class="marca"><title>#23: 14,2 h de modelo · paralelismo 2,2×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="263.684338" y="261.225448" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt15" class="marca"><title>#16: 16,5 h de modelo · paralelismo 2,3×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="283.055435" y="245.27284" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt17" class="marca"><title>#40: 16,7 h de modelo · paralelismo 2,3×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="284.675607" y="229.320232" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt19" class="marca"><title>#13: 17,2 h de modelo · paralelismo 2,4×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="288.940596" y="213.367624" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt21" class="marca"><title>#15: 17,5 h de modelo · paralelismo 2,5×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="291.717205" y="197.415016" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt23" class="marca"><title>#18: 18,1 h de modelo · paralelismo 2,4×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="296.216053" y="181.462408" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt25" class="marca"><title>#11: 18,7 h de modelo · paralelismo 2,0×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="301.236401" y="165.5098" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt27" class="marca"><title>#14: 18,7 h de modelo · paralelismo 2,4×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="301.599876" y="149.557192" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt29" class="marca"><title>#12: 18,9 h de modelo · paralelismo 2,6×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="303.409103" y="133.604584" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt31" class="marca"><title>#17: 20,4 h de modelo · paralelismo 2,6×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="316.074131" y="117.651976" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt33" class="marca"><title>#19: 20,9 h de modelo · paralelismo 2,5×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="320.032909" y="101.699368" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt35" class="marca"><title>#8: 22,8 h de modelo · paralelismo 2,5×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="336.361198" y="85.74676" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt37" class="marca"><title>#9: 23,0 h de modelo · paralelismo 2,3×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="337.965944" y="69.794152" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt39" class="marca"><title>#22: 26,0 h de modelo · paralelismo 2,8×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="363.550245" y="53.841544" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="tt41" class="marca"><title>#7: 37,4 h de modelo · paralelismo 3,1×</title>
+    <g clip-path="url(#p72d428b118)">
+     <use xlink:href="#mf74b18d670" x="460.016983" y="37.888936" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="153.218437" y="15.936328" transform="rotate(-0 153.218437 15.936328)">Agentes simultâneos: em média 2,4× mais trabalho que o relógio</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_57">
+     <defs>
+      <path id="m63597d5c15" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #9c9c9c"/>
+     </defs>
+     <g>
+      <use xlink:href="#m63597d5c15" x="292.258312" y="346.803196" style="fill: #9c9c9c; stroke: #9c9c9c"/>
+     </g>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="308.458312" y="349.953196" transform="rotate(-0 308.458312 349.953196)">Relógio (com chamada em andamento)</text>
+    </g>
+    <g id="line2d_58">
+     <defs>
+      <path id="m2a7f564fc4" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #257de0"/>
+     </defs>
+     <g>
+      <use xlink:href="#m2a7f564fc4" x="292.258312" y="359.749661" style="fill: #257de0; stroke: #257de0"/>
+     </g>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="308.458312" y="362.899661" transform="rotate(-0 308.458312 362.899661)">Soma do tempo de modelo</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p72d428b118">
+   <rect x="153.218437" y="21.936328" width="321.408" height="350.957376"/>
+  </clipPath>
+ </defs>
+</svg>

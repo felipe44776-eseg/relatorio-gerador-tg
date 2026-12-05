@@ -1,0 +1,91 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gerador de TG por agentes</title><style>
+:root{--marinho:#000653;--lav1:#E3E2FD;--lav2:#ECEDFF}*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 Arial,Helvetica,sans-serif;color:#191919;background:#fff}
+header{background:var(--marinho);color:#fff;padding:22px 16px}header div{max-width:980px;margin:0 auto}
+header h1{margin:0;font-size:26px}header p{margin:4px 0 0;opacity:.9;font-size:14px}
+main{max-width:980px;margin:0 auto;padding:12px 16px 64px}a{color:#1b2bb0}
+.cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:18px 0}
+.cartao{background:var(--lav2);border-left:5px solid var(--marinho);border-radius:8px;padding:12px 16px}
+.cartao h2{font-size:18px;margin:0 0 4px}.cartao p{margin:4px 0}
+table{border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid #e3e3ea;padding:5px 8px;text-align:left}th{background:var(--lav2)}
+code{background:var(--lav2);padding:1px 5px;border-radius:4px}pre{background:#f4f4fa;padding:10px;overflow:auto}
+.nota{color:#555;font-size:14px}
+</style><style>
+.destaque{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px;align-items:center;margin:22px 0 18px;padding:20px;
+ background:linear-gradient(135deg,var(--lav2),var(--lav1));border:1px solid var(--lav1);border-radius:14px}
+.miniatura{position:relative;display:block;border-radius:9px;overflow:hidden;box-shadow:0 8px 24px rgba(0,6,83,.22);transition:transform .15s,box-shadow .15s}
+.miniatura:hover,.miniatura:focus-visible{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,6,83,.3)}
+.miniatura img{display:block;width:100%;height:auto}
+.selo{position:absolute;right:10px;bottom:10px;background:#fff;color:var(--marinho);font-weight:bold;font-size:13px;padding:3px 11px;border-radius:14px}
+.chapeu{margin:0;font-size:13px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;color:var(--marinho)}
+.destaque h2{margin:2px 0 6px;font-size:28px;line-height:1.15;color:var(--marinho)}
+.destaque .linha{margin:0 0 14px}
+.botoes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.botao{display:inline-block;padding:9px 16px;border-radius:8px;border:2px solid var(--marinho);background:var(--marinho);color:#fff;font-weight:bold;text-decoration:none;font-size:15px;line-height:1.2}
+.botao.sec{background:#fff;color:var(--marinho)}
+.botao:hover,.botao:focus-visible{background:#1b2bb0;border-color:#1b2bb0;color:#fff}
+.dica{margin:0;font-size:13px;color:#444}
+kbd{display:inline-block;min-width:1.5em;padding:0 5px;border:1px solid #b9bce0;border-bottom-width:2px;border-radius:4px;background:#fff;font:12px/1.6 Arial,Helvetica,sans-serif;text-align:center;color:var(--marinho)}
+.escala-faixa{margin:0 0 20px;padding:14px 18px 12px;background:var(--marinho);color:#fff;border-radius:14px}
+.escala-faixa .chapeu{color:var(--lav1)}
+.numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:8px 0 6px}
+.num .v{display:block;font-size:26px;line-height:1.15;font-weight:bold;font-variant-numeric:tabular-nums}
+.num .r{display:block;font-size:13px;line-height:1.35;color:var(--lav1)}
+.num .c{display:block;margin-top:2px;font-size:11.5px;line-height:1.3;color:var(--lav1);opacity:.85}
+.escala-faixa .fator{margin:6px 0 0;font-size:12px;color:var(--lav1)}.escala-faixa a{color:#fff}
+@media(max-width:760px){.destaque{grid-template-columns:1fr;gap:16px;padding:14px}.destaque h2{font-size:24px}.numeros{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><header><div><h1>Gerador de TG por agentes</h1><p>Metodologia Científica · ESEG · Docente: Lina Cardona · Autores: Felipe Marins e Tadeu Graça</p></div></header>
+<main>
+<section class="destaque" aria-labelledby="destaque-titulo">
+<a class="miniatura" href="apresentacao-resumo/apresentacao-resumo-eseg.html" aria-label="Abrir a Apresentação Resumo ESEG"><img src="apresentacao-resumo/miniatura-slide-01.png" width="960" height="540"
+ alt="Slide 1 da Apresentação Resumo ESEG: título do trabalho, autores e disciplina"><span class="selo">▶ 10 slides</span></a>
+<div class="destaque-texto">
+<p class="chapeu">Comece por aqui</p>
+<h2 id="destaque-titulo">Apresentação Resumo ESEG</h2>
+<p class="linha">O trabalho em 10 slides: o que foi nosso projeto, SDD aplicado à metodologia, o que analisamos, os problemas que o juiz encontrou e os principais achados.</p>
+<p class="botoes"><a class="botao" href="apresentacao-resumo/apresentacao-resumo-eseg.html">Abrir apresentação</a><a class="botao sec" href="apresentacao-resumo/apresentacao-resumo-eseg.pdf">PDF</a><a class="botao sec" id="tela-cheia" href="apresentacao-resumo/apresentacao-resumo-eseg.html" title="Abre a apresentação em tela cheia; dentro dela, a tecla F liga e desliga a tela cheia">Tela cheia: tecla F</a></p>
+<p class="dica">Na apresentação: <kbd>←</kbd> <kbd>→</kbd> ou <kbd>espaço</kbd> navegam, <kbd>N</kbd> mostra as notas, <kbd>F</kbd> liga a tela cheia e <kbd>Esc</kbd> sai dela.</p>
+</div>
+</section>
+<section class="escala-faixa" aria-labelledby="escala-titulo">
+<p class="chapeu" id="escala-titulo">A escala do projeto</p>
+<div class="numeros"><div class="num"><span class="v">1,01 bilhão</span><span class="r">de tokens processados</span></div><div class="num"><span class="v">3,6 mil</span><span class="r">trabalhos inteiros: o equivalente só ao raciocínio</span><span class="c">0,353 palavra por token ÷ 15.376 palavras por trabalho</span></div><div class="num"><span class="v">18,1 dias</span><span class="r">de modelo sem parar</span></div><div class="num"><span class="v">12.167</span><span class="r">páginas lidas no texto integral</span></div></div>
+<p class="fator">Medido nos registros do projeto, sem fator de fora: <a href="relatorio.html#escala">as oito medidas, com o fator e a base de cada uma</a>.</p>
+</section>
+<p>Gerador local de trabalhos de graduação (TG) por agentes de IA, com etapas derivadas do método científico e da bibliografia da
+disciplina, humano no loop nas decisões de mérito e um juiz independente que avalia cada trabalho às cegas. Aqui estão o relatório
+de uso e criação, as apresentações e os dados das análises. Nenhum trabalho é atribuído a uma pessoa, e não há nome nem e-mail de estudante.</p>
+<div class="cartoes">
+<div class="cartao"><h2><a href="relatorio.html">Relatório de uso e criação</a></h2><p>Perguntas do projeto com respostas e gráficos interativos, jornada, consumo, resultado do juiz, cruzamentos e análise qualitativa de cada trabalho.</p></div>
+<div class="cartao"><h2><a href="software.html">O software</a></h2><p>O que é o gerador, as etapas por que passa cada trabalho (o que fazem, os agentes e o que entregam) e as telas de cada uma.</p></div>
+<div class="cartao"><h2><a href="apresentacao/sdd-gerador-tg.html">Deck completo: SDD na prática</a></h2><p>19 slides (setas navegam, <b>N</b> mostra as notas, <b>F</b> tela cheia). <a href="apresentacao/sdd-gerador-tg.pdf">PDF</a> · <a href="apresentacao/ROTEIRO-DECK.md">roteiro</a>.</p></div>
+<div class="cartao"><h2><a href="processo.html">Como a análise foi feita</a></h2><p>Fontes dos números, cruzamentos, correção das horas, análise qualitativa e limites.</p></div>
+<div class="cartao"><h2><a href="dados/">Dados</a></h2><p>21 tabelas em CSV para o Excel, os números do relatório em <a href="analises.json">analises.json</a> e <a href="perguntas.json">perguntas.json</a> e <a href="graficos/">19 gráficos em SVG</a>.</p></div>
+</div>
+<h2>Dados</h2>
+<p>Tabelas para o Excel (separador ";", vírgula decimal), os números do relatório em JSON e os gráficos em SVG.</p>
+<ul><li><a href="analises.json">analises.json</a> · <a href="perguntas.json">perguntas.json</a></li><li><a href="dados/avaliacoes-textos.csv">avaliacoes-textos.csv</a></li><li><a href="dados/avaliacoes.csv">avaliacoes.csv</a></li><li><a href="dados/consumo-por-agente.csv">consumo-por-agente.csv</a></li><li><a href="dados/consumo-por-dia.csv">consumo-por-dia.csv</a></li><li><a href="dados/consumo-por-etapa.csv">consumo-por-etapa.csv</a></li><li><a href="dados/consumo-por-modelo.csv">consumo-por-modelo.csv</a></li><li><a href="dados/correlacao-criterios.csv">correlacao-criterios.csv</a></li><li><a href="dados/cota-7d.csv">cota-7d.csv</a></li><li><a href="dados/cruzamentos.csv">cruzamentos.csv</a></li><li><a href="dados/evolucao.csv">evolucao.csv</a></li><li><a href="dados/juiz-execucoes.csv">juiz-execucoes.csv</a></li><li><a href="dados/pedidos.csv">pedidos.csv</a></li><li><a href="dados/perguntas-agentes.csv">perguntas-agentes.csv</a></li><li><a href="dados/perguntas-avaliacoes.csv">perguntas-avaliacoes.csv</a></li><li><a href="dados/perguntas-custo-componentes.csv">perguntas-custo-componentes.csv</a></li><li><a href="dados/perguntas-dificuldades-etapas.csv">perguntas-dificuldades-etapas.csv</a></li><li><a href="dados/perguntas-encomenda.csv">perguntas-encomenda.csv</a></li><li><a href="dados/perguntas-fontes.csv">perguntas-fontes.csv</a></li><li><a href="dados/perguntas-horas-corrigidas.csv">perguntas-horas-corrigidas.csv</a></li><li><a href="dados/perguntas-revisao-por-rodada.csv">perguntas-revisao-por-rodada.csv</a></li><li><a href="dados/perguntas-velocidade.csv">perguntas-velocidade.csv</a></li></ul>
+<p><a href="graficos/">Gráficos (SVG)</a>: um arquivo por gráfico; a versão com letra maior para projeção fica em <code>graficos/deck/</code>.</p>
+<h2>Análise qualitativa</h2><p>Uma ficha por trabalho (Markdown) e o roteiro de leitura.</p><ul><li><a href="qualitativa/0025.md">0025</a></li><li><a href="qualitativa/0040.md">0040</a></li><li><a href="qualitativa/0041.md">0041</a></li><li><a href="qualitativa/0042.md">0042</a></li><li><a href="qualitativa/0043.md">0043</a></li><li><a href="qualitativa/0044.md">0044</a></li><li><a href="qualitativa/0045.md">0045</a></li><li><a href="qualitativa/0046.md">0046</a></li><li><a href="qualitativa/0047.md">0047</a></li><li><a href="qualitativa/0048.md">0048</a></li><li><a href="qualitativa/0049.md">0049</a></li><li><a href="qualitativa/0050.md">0050</a></li><li><a href="qualitativa/0051.md">0051</a></li><li><a href="qualitativa/0052.md">0052</a></li><li><a href="qualitativa/0053.md">0053</a></li><li><a href="qualitativa/0054.md">0054</a></li><li><a href="qualitativa/0055.md">0055</a></li><li><a href="qualitativa/ROTEIRO.md">ROTEIRO.md</a> · <a href="qualitativa/qualitativa.json">qualitativa.json</a></li></ul>
+<p class="nota">Custos em US$ equivalentes ao preço de tabela da API; o gasto real foi a assinatura. Com 14 trabalhos avaliados pelo juiz, correlação é tendência, não prova.</p>
+</main><script>
+(function () {
+  var b = document.getElementById('tela-cheia');
+  if (!b || !document.fullscreenEnabled) return;
+  b.addEventListener('click', function (e) {
+    var f = document.createElement('iframe');
+    if (!f.requestFullscreen) return;
+    e.preventDefault();
+    f.src = b.getAttribute('href');
+    f.title = 'Apresentação Resumo ESEG';
+    f.setAttribute('allow', 'fullscreen');
+    f.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;border:0;z-index:99;background:#000653';
+    document.body.appendChild(f);
+    f.addEventListener('load', function () { f.contentWindow.focus(); });
+    function sair() { if (!document.fullscreenElement) { f.remove(); document.removeEventListener('fullscreenchange', sair); b.focus(); } }
+    document.addEventListener('fullscreenchange', sair);
+    f.requestFullscreen().catch(function () { f.remove(); location.href = f.src; });
+  });
+})();
+</script></body></html>
